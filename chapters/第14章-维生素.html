@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第十四章 维生素 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .textonly{border:1px dashed var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:#fafbfd;}
+  .textonly h4{margin:0 0 6px;color:#5b6470;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .t-info{background:var(--info-bg);color:var(--info-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第十四章 · 维生素</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Vitamins（全书最后一章）</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材两节）：
+  <ol>
+    <li>第一节 <b>脂溶性维生素</b>——维生素A类、D类、E类、K类，均需借助胆汁乳化吸收，体内可有一定储存</li>
+    <li>第二节 <b>水溶性维生素</b>——维生素B类(B1/B2/PP/B6/B7/B9/B12)、维生素C类，体内储存少、需持续摄入</li>
+  </ol>
+  <span class="note">⚠ 维生素D(9,10-开环甾体三烯结构)、维生素K1/K2/K4(长链脂溶性侧链)、叶酸(蝶啶稠环)、维生素B12(咕啉大环+钴)因结构复杂/连接关系易错、无网络核实，<b>仅文字记忆，不画结构</b>；本卡所画甾体/萜类结构均不标注立体化学，与全书惯例一致。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 脂溶性维生素</h2>
+
+<h3>一、维生素A类（Vitamin A）</h3>
+<p>母核为β-异戊烯醇环(三甲基环己烯)经聚异戊烯共轭多烯链连接末端含氧基团，末端C15位氧化态(醇/醛/酸)决定具体生理功能。</p>
+<div class="grid">
+  <div class="mol"><div class="name">维生素A(视黄醇)</div><div class="en">Retinol(Vitamin A1)</div>
+    <div class="paper"><canvas data-smiles="CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CCO)C)C" width="230" height="150"></canvas></div>
+    <div class="pt">维持暗视觉及上皮分化，缺乏致夜盲症；过量(尤孕期)致畸</div></div>
+  <div class="mol"><div class="name">维生素A醛(视黄醛)</div><div class="en">Retinal</div>
+    <div class="paper"><canvas data-smiles="CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC=O)C)C" width="230" height="150"></canvas></div>
+    <div class="pt">11-顺式与视蛋白结合形成视紫红质，暗视觉感光关键活性形式</div></div>
+  <div class="mol"><div class="name">维生素A酸(全反式视黄酸)</div><div class="en">Tretinoin</div>
+    <div class="paper"><canvas data-smiles="CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC(=O)O)C)C" width="230" height="150"></canvas></div>
+    <div class="pt">经RAR/RXR调节基因转录促上皮分化，不能逆转化为醇/醛，致畸性强</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">维生素A2(脱氢视黄醇)、视黄醇棕榈酸酯<span class="tag t-info">环上多一双键/长链脂肪酸酯，简化处理</span></h4>
+  <ul>
+    <li>维生素A2环上多一个双键(对比A1单个双键)，活性约为A1的40%，主要存在于淡水鱼；维生素A棕榈酸酯为长链脂肪酸酯，是体内及制剂中维生素A的主要储存/转运形式。</li>
+  </ul>
+</div>
+
+<h3>二、维生素D类（Vitamin D）</h3>
+<div class="textonly">
+  <h4 class="t-info">麦角钙化醇(D2)、胆钙化醇(D3)、钙三醇<span class="tag t-info">9,10-开环甾体三烯结构，仅文字记忆</span></h4>
+  <ul>
+    <li>维生素D3由皮肤7-脱氢胆固醇经紫外线开环异构化生成；维生素D2由植物麦角固醇经同样光化学反应生成，两者侧链略有差异，活性相近。</li>
+    <li>D2/D3均为前体药，须经肝脏25-羟化酶羟化为25-羟基维生素D(血中主要储存/检测形式)，再经肾脏1α-羟化酶羟化为活性形式<b>钙三醇</b>(1,25-二羟基维生素D)，才能完整发挥促钙吸收活性——"肝25-羟化+肾1α-羟化"两步活化是核心考点。</li>
+    <li>阿法骨化醇(1α-羟基维生素D3)仅需肝脏25-羟化即可活化，绕过肾脏羟化步骤，特别适用于肾功能不全患者；钙三醇直接作用于VDR，用于肾性骨病、甲状旁腺功能减退及骨质疏松。</li>
+  </ul>
+</div>
+
+<h3>三、维生素E类（Vitamin E）</h3>
+<p>色满(chroman)环2位为季碳连接饱和C16植基尾链，环上6位酚羟基为还原性活性基团，5/7/8位甲基取代数目决定亚型(α型取代齐全、活性最强)。</p>
+<div class="grid">
+  <div class="mol"><div class="name">维生素E(α-生育酚)</div><div class="en">α-Tocopherol</div>
+    <div class="paper"><canvas data-smiles="CC1=C(C)C2=C(C(=C1O)C)CCC(C)(CCCC(C)CCCC(C)CCCC(C)C)O2" width="230" height="150"></canvas></div>
+    <div class="pt">活性最强亚型，C6酚羟基为抗氧化基团，遇光/热不稳定</div></div>
+  <div class="mol"><div class="name">维生素E醋酸酯</div><div class="en">Tocopherol acetate</div>
+    <div class="paper"><canvas data-smiles="CC1=C(C)C2=C(C(=C1OC(=O)C)C)CCC(C)(CCCC(C)CCCC(C)CCCC(C)C)O2" width="230" height="150"></canvas></div>
+    <div class="pt">酚羟基酯化提高稳定性，口服水解释放α-生育酚，是制剂常用形式</div></div>
+</div>
+
+<h3>四、维生素K类（Vitamin K）</h3>
+<p>2-甲基-1,4-萘醌母核，3位侧链长度/饱和度决定天然(K1/K2，长链脂溶性)与合成(K3/K4，短链水溶性)亚型。</p>
+<div class="grid">
+  <div class="mol"><div class="name">维生素K3(甲萘醌)</div><div class="en">Menadione</div>
+    <div class="paper"><canvas data-smiles="O=C1C(C)=CC(=O)c2ccccc12" width="230" height="150"></canvas></div>
+    <div class="pt">不含侧链的水溶性合成代表，体内烷基化转化为活性甲基萘醌型</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">维生素K1(叶绿醌)、K2(甲基萘醌类)、K4(甲萘氢醌二乙酸酯)<span class="tag t-info">长链脂溶性侧链，简化处理</span></h4>
+  <ul>
+    <li>K1(植物来源，3位含1个双键的植基侧链)及K2(肠道细菌合成，3位为多个双键的聚异戊烯长侧链，链长不同分MK-4~MK-13等)均脂溶性，需借助胆汁乳化吸收；K4为甲萘醌的氢醌型二乙酸酯，水溶性更好、毒性更低。</li>
+    <li>维生素K类共同核心机制：作为γ-谷氨酰羧化酶辅酶，催化凝血因子Ⅱ/Ⅶ/Ⅸ/Ⅹ前体谷氨酸残基γ-羧化为Gla(γ-羧基谷氨酸)，使其能结合Ca²⁺附着磷脂膜；该反应伴随维生素K氢醌氧化为环氧化物，须经VKOR还原再生——<b>华法林</b>(第六章)正是抑制VKOR阻断此再生循环而抗凝，两章呼应记忆。</li>
+  </ul>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 水溶性维生素</h2>
+
+<h3>一、维生素B类（Vitamin B）</h3>
+<div class="grid">
+  <div class="mol"><div class="name">维生素B1(硫胺)</div><div class="en">Thiamine</div>
+    <div class="paper"><canvas data-smiles="CC1=C(CCO)SC=[N+]1CC1=CN=C(C)N=C1N" width="230" height="150"></canvas></div>
+    <div class="pt">活化为TPP，糖代谢脱羧酶辅酶，缺乏致脚气病/Wernicke脑病</div></div>
+  <div class="mol"><div class="name">维生素B2(核黄素)</div><div class="en">Riboflavin</div>
+    <div class="paper"><canvas data-smiles="CC1=CC2=C(C=C1C)N(CC(O)C(O)C(O)CO)C3=NC(=O)NC(=O)C3=N2" width="230" height="150"></canvas></div>
+    <div class="pt">转化为FMN/FAD呼吸链辅酶，遇光易分解，缺乏致口角炎</div></div>
+  <div class="mol"><div class="name">烟酸</div><div class="en">Nicotinic acid(Niacin)</div>
+    <div class="paper"><canvas data-smiles="OC(=O)c1cccnc1" width="230" height="150"></canvas></div>
+    <div class="pt">转化为NAD⁺/NADP⁺前体，大剂量调脂但致颜面潮红</div></div>
+  <div class="mol"><div class="name">烟酰胺</div><div class="en">Nicotinamide</div>
+    <div class="paper"><canvas data-smiles="NC(=O)c1cccnc1" width="230" height="150"></canvas></div>
+    <div class="pt">无烟酸的降脂作用及潮红反应，常作复合维生素首选形式</div></div>
+  <div class="mol"><div class="name">维生素B6(吡哆醇)</div><div class="en">Pyridoxine</div>
+    <div class="paper"><canvas data-smiles="Cc1ncc(CO)c(CO)c1O" width="230" height="150"></canvas></div>
+    <div class="pt">磷酸化为PLP，氨基酸代谢辅酶，预防异烟肼致周围神经炎</div></div>
+  <div class="mol"><div class="name">维生素B7(生物素)</div><div class="en">Biotin</div>
+    <div class="paper"><canvas data-smiles="C1C2C(C(S1)CCCCC(=O)O)NC(=O)N2" width="230" height="150"></canvas></div>
+    <div class="pt">羧化酶辅酶，生鸡蛋白中卵白素可强力结合阻止其吸收</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">维生素B9(叶酸)、维生素B12(钴胺素)<span class="tag t-info">蝶啶稠环/咕啉大环+钴，仅文字记忆</span></h4>
+  <ul>
+    <li>叶酸由蝶啶环、对氨基苯甲酸及谷氨酸构成，经DHFR还原为四氢叶酸，作为一碳单位转移辅酶，缺乏致巨幼细胞贫血及神经管畸形——<b>甲氨蝶呤</b>(第九章)竭争性抑制DHFR阻断叶酸活化，两章呼应记忆。</li>
+    <li>维生素B12结构核心为含钴的咕啉大环(与血红素卓啉环类似但少一个亚甲基桥)，辅酶形式分别参与甲硫氨酸合成酶及甲基丙二酰CoA变位酶反应，缺乏致恶性贫血及不可逆神经系统损害(亚急性联合变性)。</li>
+    <li>叶酸与B12缺乏均可致巨幼细胞贫血，但单纯补叶酸可掩盖B12缺乏的贫血表现而神经损害仍进展，临床鉴别及联合用药是易错点。</li>
+  </ul>
+</div>
+
+<h3>二、维生素C类（Vitamin C）</h3>
+<p>五元γ-内酯环，C2-C3位烯二醇结构为强还原性(抗氧化)活性基团，可逆性氧化为脱氢抗坏血酸。</p>
+<div class="grid">
+  <div class="mol"><div class="name">维生素C(抗坏血酸)</div><div class="en">Ascorbic acid</div>
+    <div class="paper"><canvas data-smiles="OC1=C(O)C(=O)OC1C(O)CO" width="230" height="150"></canvas></div>
+    <div class="pt">促胶原合成及肠道铁吸收，重要抗氧化剂，缺乏致坏血病</div></div>
+  <div class="mol"><div class="name">脱氢抗坏血酸</div><div class="en">Dehydroascorbic acid</div>
+    <div class="paper"><canvas data-smiles="O=C1OC(C(O)CO)C(=O)C1=O" width="230" height="150"></canvas></div>
+    <div class="pt">抗坏血酸可逆氧化产物，仍具部分活性，可被还原型谷胱甘肽复原</div></div>
+</div>
+
+<!-- ============ 易考点/易错点/难点 ============ -->
+<div class="box exam">
+  <h4>📌 易考点</h4>
+  <ul>
+    <li>维生素A三种氧化态(醇/醛/酸)对应不同生理功能(上皮分化/视觉感光/基因调控)且不能相互替代——视黄酸不能逆转化为视黄醇/视黄醛。</li>
+    <li>维生素D"肝25-羟化+肾1α-羟化"两步活化生成钙三醇；阿法骨化醇只需肝脏一步活化，适用于肾功能不全患者。</li>
+    <li>维生素E色满环5/7/8位甲基取代数目与活性强弱的对应关系(α型取代齐全活性最强)；维生素E醋酸酯酯化提高稳定性、口服水解复原活性。</li>
+    <li>维生素K作为γ-谷氨酰羧化酶辅酶促进凝血因子羧化；华法林抑制VKOR阻断维生素K再生循环而抗凝（与第六章呼应）。</li>
+    <li>叶酸经DHFR还原活化；甲氨蝶呤竭争性抑制DHFR（与第九章呼应）；维生素B6与异烟肼形成腙类复合物需加量补充（与第十一章呼应）。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点</h4>
+  <ul>
+    <li>维生素A1与A2的区别在环上双键数目(A2多一个)，不是侧链长度差异；A2活性仅为A1的40%。</li>
+    <li>维生素D2与D3均为前体药，本身均无完整活性，须经体内连续两步羟化才能生成有活性的钙三醇——不要误认为D2/D3本身即为活性形式。</li>
+    <li>烟酸大剂量有降血脂作用及致颜面潮红的不良反应，烟酰胺没有这两个特点——两者结构上是羧酸/酰胺之别，作用谱却不完全重叠，常设混淆陷阱。</li>
+    <li>叶酸与维生素B12缺乏均致巨幼细胞贫血，但单纯补充叶酸会掩盖B12缺乏的血液学表现而神经损害仍继续进展——临床上不能仅凭血常规纠正就停止排查B12缺乏。</li>
+    <li>维生素C的活性基团是C2-C3位烯二醇而非内酯环本身；脱氢抗坏血酸是可逆氧化产物（仍有部分活性），与不可逆水解生成的2,3-二酮古洛糖酸（完全失活）是两个不同阶段，不要混淆。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>🧠 难点解析</h4>
+  <p>本章维生素结构跨度很大（多烯链/开环甾体/色满环/萜类萘醌/含氮杂环/大环咕啉/内酯），表面上难以用统一框架记忆，但贯穿全章的考查逻辑其实高度一致：<b>绝大多数维生素本身是"辅酶前体"，须经体内特定酶活化后才能发挥真正生理功能</b>——维生素A须氧化为视黄醛/视黄酸，维生素D须经肝/肾两步羟化为钙三醇，维生素B1/B2/PP/B6/B7均须磷酸化/腺苷化为对应辅酶(TPP/FMN·FAD/NAD⁺/PLP/与羧化酶结合)，叶酸须经DHFR还原为四氢叶酸。抓住"哪一步活化、由哪个酶催化、缺少哪个环节会导致哪种疾病"这条主线，就能把各维生素的构效关系和临床意义统一串起来，而不是孤立记忆每个分子的结构细节。</p>
+  <p>另一个贯穿全章及与前几章呼应的考点群是"药物化学经典靶点关系在维生素类药物身上的复现"：维生素K再生循环被华法林阻断(第六章抗血栓药)、叶酸活化被甲氨蝶呤阻断(第九章抗肿瘤药)、维生素B6辅酶活性被异烟肼消耗(第十一章抗结核药)——这提示很多"药物"本质上正是通过干扰人体自身代谢通路中维生素/辅酶环节而起效，将维生素章节与全书前面具体药物的作用机制前后对照记忆，能极大提高理解深度和长期记忆效果。这也是本书安排维生素作为压轴章节、串联全书代谢通路考点的用意所在。</p>
+</div>
+
+<!-- ============ 自测题 ============ -->
+<h2>自测题（18题）</h2>
+<p class="note">说明：先独立答题再看答案。</p>
+<ol class="quiz">
+  <li>维生素A的三种氧化态(醇/醛/酸)分别对应的关键生理功能是：
+    <div class="opts"><span>A. 三者功能完全相同可互相替代</span><span>B. 醇/酸维持上皮分化，醛是视觉感光关键活性形式</span><span>C. 仅醛有活性，醇和酸均无活性</span><span>D. 仅酸能转化为醇和醛</span></div></li>
+  <li>视黄酸(维生素A酸)能否在体内逆转化为视黄醇或视黄醛：
+    <div class="opts"><span>A. 可以自由相互转化</span><span>B. 不能，末端氧化为羧酸是不可逆的</span><span>C. 只能转化为视黄醛</span><span>D. 只能在肝脏中转化为视黄醇</span></div></li>
+  <li>维生素D2与维生素D3的来源及活性关系是：
+    <div class="opts"><span>A. D2来自皮肤光照，D3来自植物</span><span>B. D3由皮肤7-脱氢胆固醇光照生成，D2由植物麦角固醇生成，活性相近</span><span>C. 二者均为活性形式可直接起效</span><span>D. D2活性远高于D3</span></div></li>
+  <li>维生素D转化为活性形式钙三醇需经过的两步关键活化是：
+    <div class="opts"><span>A. 肠道乙酰化+肾脏甲基化</span><span>B. 肝脏25-羟化+肾脏1α-羟化</span><span>C. 皮肤光解+肝脏磷酸化</span><span>D. 仅需肾脏1α-羟化一步</span></div></li>
+  <li>阿法骨化醇适用于肾功能不全患者的结构/代谢原因是：
+    <div class="opts"><span>A. 已是1α-羟基化产物，仅需肝脏25-羟化即可活化，绕开肾脏羟化</span><span>B. 完全不需要任何活化</span><span>C. 仅在肾脏代谢，对肝病患者更安全</span><span>D. 与钙三醇结构无关</span></div></li>
+  <li>维生素E色满环上甲基取代数目与活性强弱的关系是：
+    <div class="opts"><span>A. 取代基越少活性越强</span><span>B. 5,7,8位甲基取代齐全的α型活性最强</span><span>C. 甲基数目与活性无关</span><span>D. 仅2位甲基决定活性</span></div></li>
+  <li>维生素E醋酸酯相对游离α-生育酚的优势及活性发挥前提是：
+    <div class="opts"><span>A. 化学性质更稳定，但须经酯酶水解释放游离酚羟基才具抗氧化活性</span><span>B. 酯化后活性立即增强</span><span>C. 不需要水解即有活性</span><span>D. 仅提高水溶性</span></div></li>
+  <li>维生素K3(甲萘醌)与维生素K1/K2在结构上的主要区别是：
+    <div class="opts"><span>A. K3的萘醌环不同</span><span>B. K3的3位不含长链侧链(水溶性)，K1/K2含长链脂溶性侧链</span><span>C. K3不含甲基</span><span>D. K3是水溶性维生素B类</span></div></li>
+  <li>维生素K作为辅酶参与的关键羧化反应及与华法林的关系是：
+    <div class="opts"><span>A. 促进凝血因子谷氨酸残基γ-羧化，华法林抑制其再生循环(VKOR)而抗凝</span><span>B. 维生素K直接抑制凝血因子合成</span><span>C. 华法林促进维生素K再生</span><span>D. 二者作用机制无关</span></div></li>
+  <li>维生素B1缺乏的典型临床表现及其活性辅酶形式是：
+    <div class="opts"><span>A. 活化为TPP，缺乏致脚气病及Wernicke脑病</span><span>B. 活化为FAD，缺乏致口角炎</span><span>C. 活化为PLP，缺乏致周围神经炎</span><span>D. 不需要活化即有辅酶活性</span></div></li>
+  <li>烟酸与烟酰胺在临床应用上的关键差异是：
+    <div class="opts"><span>A. 二者完全等同，无任何差异</span><span>B. 烟酸大剂量有调血脂作用但致颜面潮红，烟酰胺无此作用及不良反应</span><span>C. 烟酰胺才有调血脂作用</span><span>D. 烟酸不能转化为NAD⁺</span></div></li>
+  <li>维生素B6与异烟肼合用时的相互作用机制及处理原则是：
+    <div class="opts"><span>A. 异烟肼增强维生素B6活性，无需调整剂量</span><span>B. 异烟肼与磷酸吡哆醛形成腙类复合物消耗维生素B6，需加量补充</span><span>C. 二者无相互作用</span><span>D. 维生素B6拮抗异烟肼的抗结核作用</span></div></li>
+  <li>叶酸的活化过程及甲氨蝶呤的作用关系是：
+    <div class="opts"><span>A. 叶酸经DHFR还原为四氢叶酸，甲氨蝶呤竭争性抑制DHFR阻断此活化</span><span>B. 叶酸不需要活化即可使用</span><span>C. 甲氨蝶呤促进叶酸活化</span><span>D. 二者作用靶点完全不同</span></div></li>
+  <li>单纯补充叶酸而存在维生素B12缺乏时的潜在风险是：
+    <div class="opts"><span>A. 完全无风险，叶酸可替代B12全部功能</span><span>B. 可掩盖贫血的血液学表现，但神经系统损害仍继续进展</span><span>C. 会加重贫血</span><span>D. 会直接导致恶性贫血</span></div></li>
+  <li>维生素B12结构的核心特征是：
+    <div class="opts"><span>A. 蝶啶环+谷氨酸</span><span>B. 含钴的咕啉(corrin)大环，体内唯一含金属钴的维生素</span><span>C. 色满环+饱和侧链</span><span>D. 萘醌环</span></div></li>
+  <li>维生素C发挥抗氧化活性的关键结构基团及其氧化产物是：
+    <div class="opts"><span>A. 内酯环本身，氧化生成草酸</span><span>B. C2-C3位烯二醇结构，可逆氧化为脱氢抗坏血酸</span><span>C. 侧链羟基，不可逆氧化</span><span>D. 与活性无关的次要基团</span></div></li>
+  <li>维生素C促进铁吸收的机制是：
+    <div class="opts"><span>A. 直接与铁结合形成螯合物排出体外</span><span>B. 将肠道Fe³⁺还原为更易吸收的Fe²⁺</span><span>C. 抑制铁的吸收</span><span>D. 与铁吸收机制无关</span></div></li>
+  <li>生物素(维生素B7)缺乏常见诱因及其结构-机制关系是：
+    <div class="opts"><span>A. 长期大量食用生鸡蛋白，因卵白素强力结合生物素阻止其吸收</span><span>B. 仅因肠道细菌不能合成所致</span><span>C. 与脲基双环结构无关</span><span>D. 加热鸡蛋白会加重缺乏</span></div></li>
+</ol>
+
+<h2>参考答案与解析</h2>
+<div class="answers">
+  <div><b>1. B</b>　视黄醇/视黄酸维持上皮组织正常分化，视黄醛(11-顺式)是视紫红质的关键感光活性形式，三者功能不能相互替代。</div>
+  <div><b>2. B</b>　视黄酸末端为不可逆氧化的羧基，不能逆转化为视黄醇或视黄醛。</div>
+  <div><b>3. B</b>　维生素D3由皮肤7-脱氢胆固醇经紫外线开环异构化生成，D2由植物麦角固醇经同样反应生成，两者活性相近。</div>
+  <div><b>4. B</b>　维生素D须经肝脏25-羟化酶及肾脏1α-羟化酶连续两步羟化才能生成活性形式钙三醇。</div>
+  <div><b>5. A</b>　阿法骨化醇已是1α-羟基化产物，仅需肝脏25-羟化即可活化，绕开肾脏羟化步骤，适用于肾功能不全患者。</div>
+  <div><b>6. B</b>　色满环5,7,8位甲基取代齐全的α型生育酚活性最强，取代基越少活性越低。</div>
+  <div><b>7. A</b>　维生素E醋酸酯化学性质更稳定，但须经肠道酯酶水解释放出游离酚羟基才具有抗氧化活性。</div>
+  <div><b>8. B</b>　维生素K3(甲萘醌)3位不含侧链(水溶性合成代表)，维生素K1/K2的3位均含长链脂溶性侧链(植基/聚异戊烯链)。</div>
+  <div><b>9. A</b>　维生素K促进凝血因子谷氨酸残基γ-羧化，反应伴随其氧化为环氧化物须经VKOR还原再生，华法林正是通过抑制VKOR阻断此再生循环而抗凝。</div>
+  <div><b>10. A</b>　维生素B1活化为焦磷酸硫胺素(TPP)，作为脱羧酶辅酶参与糖代谢，缺乏致脚气病及Wernicke脑病。</div>
+  <div><b>11. B</b>　烟酸大剂量有调节血脂作用但常致颜面潮红等不良反应，烟酰胺转化为NAD⁺但无此降脂作用及潮红反应。</div>
+  <div><b>12. B</b>　异烟肼可与磷酸吡哆醛形成腙类复合物从而消耗/拮抗维生素B6的辅酶活性，长期应用需常规加量补充维生素B6。</div>
+  <div><b>13. A</b>　叶酸须经二氢叶酸还原酶(DHFR)还原为四氢叶酸才具活性，甲氨蝶呤竭争性抑制DHFR从而阻断叶酸活化。</div>
+  <div><b>14. B</b>　单纯补充叶酸可使巨幼细胞贫血的血液学表现得到纠正而掩盖诊断，但维生素B12缺乏引起的神经系统损害(亚急性联合变性)仍会继续进展甚至不可逆。</div>
+  <div><b>15. B</b>　维生素B12结构核心为含钴离子的咕啉(corrin)大环，是体内唯一含金属钴的维生素。</div>
+  <div><b>16. B</b>　维生素C的C2-C3位烯二醇结构是其强还原性(抗氧化)活性基团，可逆性氧化为仍具部分活性的脱氢抗坏血酸。</div>
+  <div><b>17. B</b>　维生素C可将肠道内的Fe³⁺还原为更易被吸收的Fe²⁺，从而促进铁的吸收，临床常与铁剂同服。</div>
+  <div><b>18. A</b>　生鸡蛋白中的卵白素(avidin)能与生物素发生几乎不可逆的强力结合，阻止其被肠道吸收，长期大量食用生鸡蛋白可致生物素缺乏；加热可使卵白素变性失去此结合能力。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素，线段交点为碳；本卡涉及甾体/萜类结构均不标注立体化学，仅示平面连接关系，与全书惯例一致。本卡按《药物化学》第9版第十四章两节编排，维生素D(9,10-开环甾体三烯结构)、维生素K1/K2/K4(长链脂溶性侧链)、维生素B9(叶酸，蝶啶稠环)、维生素B12(钴胺素，咕啉大环+钴)因结构复杂/连接关系易错、无网络核实未画出具体结构式，重点记忆其活化机制、构效关系与临床定位即可。<b>本章为全书最后一章</b>，至此《药物化学》第9版全部十四章内容已系统整理完毕。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

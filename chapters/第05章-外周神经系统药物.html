@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第五章 外周神经系统药物 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第五章 · 外周神经系统药物</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Peripheral Nervous System Drugs</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材五节，主线＝胆碱能 vs 肾上腺素能两大系统的激动与拮抗）：
+  <ol>
+    <li>第一节 <b>拟胆碱药物</b>——直接激动剂 + 抗胆碱酯酶药（间接）</li>
+    <li>第二节 <b>抗胆碱药物</b>——M 受体拮抗剂、N 受体拮抗剂</li>
+    <li>第三节 <b>肾上腺素受体激动药</b>——苯乙胺类构效关系</li>
+    <li>第四节 <b>组胺 H₁ 受体拮抗剂</b>——抗过敏药，一代 vs 二代</li>
+    <li>第五节 <b>局部麻醉药</b>——酯型 vs 酰胺型</li>
+  </ol>
+  <span class="note">⚠ 全章最易混的两个名字：<b>抗胆碱药</b>（拮抗胆碱受体，如阿托品）和<b>抗胆碱酯酶药</b>（抑制酶、使 ACh 堆积，属<b>拟</b>胆碱，如新斯的明）——作用方向相反，务必分清。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 拟胆碱药物</h2>
+
+<h3>一、乙酰胆碱受体激动剂（直接作用）</h3>
+<ul>
+  <li><span class="core">乙酰胆碱（ACh）</span>：胆碱的乙酸酯，<b>季铵正离子</b>结构。易被胆碱酯酶水解→作用短、对 M/N 无选择性，故<b>不作药用</b>，是构效研究的母体。</li>
+  <li><span class="key">卡巴胆碱（氨甲酰胆碱）</span>：把酯基换成<b>氨基甲酸酯</b>，<b>不被胆碱酯酶水解</b>→作用持久。贝胆碱（选择性 M）同理。</li>
+  <li><span class="key">毛果芸香碱（匹鲁卡品）</span>：咪唑环生物碱，<b>M 受体激动</b>，缩瞳、降眼压——治<b>青光眼</b>。</li>
+  <li>构效：阳离子季铵头 + 适当距离的酯基（氢键受体），符合"五原子规则"。</li>
+</ul>
+
+<h3>二、乙酰胆碱酯酶抑制剂（抗胆碱酯酶药，间接作用）</h3>
+<ul>
+  <li><span class="core">可逆性</span>（氨基甲酸酯类，氨基甲酰化酶可水解恢复）：<b>新斯的明</b>（季铵，不入中枢，治重症肌无力）、<b>毒扁豆碱（依色林）</b>（叔胺，<b>能入中枢</b>）、吡斯的明；<span class="info">多奈哌齐</span>（中枢 AChE 抑制，治阿尔茨海默病）。</li>
+  <li><span class="core">不可逆性</span>：<b>有机磷酸酯类</b>（农药、神经毒剂），<b>磷酰化</b> AChE 且会"老化"。<br>
+    解毒：<span class="key">碘解磷定（PAM）等胆碱酯酶复活剂</span> + 阿托品。</li>
+  <li>机制：抑制 AChE → ACh 在突触堆积 → 拟胆碱效应。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">乙酰胆碱</div><div class="en">Acetylcholine（母体）</div>
+    <div class="paper"><canvas data-smiles="CC(=O)OCC[N+](C)(C)C" width="230" height="150"></canvas></div>
+    <div class="pt">季铵 + 酯基；易水解，不作药用</div></div>
+  <div class="mol"><div class="name">卡巴胆碱</div><div class="en">Carbachol</div>
+    <div class="paper"><canvas data-smiles="NC(=O)OCC[N+](C)(C)C" width="230" height="150"></canvas></div>
+    <div class="pt">氨基甲酸酯→不被酯酶水解，作用持久</div></div>
+  <div class="mol"><div class="name">毛果芸香碱</div><div class="en">Pilocarpine</div>
+    <div class="paper"><canvas data-smiles="CCC1C(COC1=O)Cc1cncn1C" width="230" height="150"></canvas></div>
+    <div class="pt">咪唑生物碱；M 激动，治青光眼</div></div>
+  <div class="mol"><div class="name">新斯的明</div><div class="en">Neostigmine</div>
+    <div class="paper"><canvas data-smiles="C[N+](C)(C)c1cccc(OC(=O)N(C)C)c1" width="230" height="150"></canvas></div>
+    <div class="pt">季铵+氨基甲酸酯；可逆抗胆碱酯酶，不入中枢</div></div>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 抗胆碱药物（胆碱受体拮抗剂）</h2>
+
+<h3>一、M 受体拮抗剂 <span class="tag t-core">本节重点</span></h3>
+<ul>
+  <li><span class="core">阿托品</span>：莨菪烷类生物碱，结构＝<b>莨菪醇（氨基醇）+ 托品酸酯</b>（消旋体）。外周抗 M：解痉、散瞳、抑制腺体。</li>
+  <li><span class="key">东莨菪碱</span>（含 6,7-环氧，中枢作用强）、<span class="key">山莨菪碱（654-2）</span>。</li>
+  <li><span class="key">季铵类（不入中枢、外周为主）</span>：异丙托溴铵（平喘）、溴丙胺太林（解痉）。<span class="info">合成叔胺：苯海索（抗帕金森）、哌仑西平（选择性 M₁）。</span></li>
+</ul>
+
+<h3>二、N 受体拮抗剂</h3>
+<ul>
+  <li><span class="key">神经肌肉阻断剂（N_M）</span>：筒箭毒碱、泮库溴铵、维库溴铵（<b>非去极化型</b>，竞争性）；<b>琥珀胆碱</b>（<span class="core">去极化型</span>，机制相反）。</li>
+  <li><span class="info">神经节阻断剂（N_N）：美卡拉明等（现少用）。</span></li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">阿托品</div><div class="en">Atropine</div>
+    <div class="paper"><canvas data-smiles="CN1C2CCC1CC(C2)OC(=O)C(CO)c1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">莨菪烷 + 托品酸酯；M 受体拮抗</div></div>
+  <div class="mol"><div class="name">琥珀胆碱</div><div class="en">Succinylcholine</div>
+    <div class="paper"><canvas data-smiles="C[N+](C)(C)CCOC(=O)CCC(=O)OCC[N+](C)(C)C" width="230" height="150"></canvas></div>
+    <div class="pt">双季铵；去极化型肌松药</div></div>
+  <div class="mol"><div class="name">苯海索</div><div class="en">Trihexyphenidyl</div>
+    <div class="paper"><canvas data-smiles="OC(CCN1CCCCC1)(c1ccccc1)C1CCCCC1" width="230" height="150"></canvas></div>
+    <div class="pt">中枢抗 M，抗帕金森</div></div>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 肾上腺素受体激动药 <span class="tag t-core">构效高频考</span></h2>
+<ul>
+  <li><span class="core">基本药效团：β-苯乙胺</span>（儿茶酚胺＝3,4-二羟基苯 + 乙胺侧链）。</li>
+  <li>分类：α+β 激动（肾上腺素、去甲肾上腺素、多巴胺）；α 激动（去氧肾上腺素、可乐定α₂）；β 激动（异丙肾上腺素、沙丁胺醇β₂、多巴酚丁胺β₁）。</li>
+  <li><span class="core">构效关系（核心）：</span>
+    <ul>
+      <li><b>儿茶酚（3,4-二羟基）</b>：直接激动强，但<b>易被 COMT 代谢→口服无效、作用短</b>。</li>
+      <li>结构改造：<b>3-羟基改为羟甲基（–CH₂OH）→沙丁胺醇</b>，避开 COMT，<b>口服有效、持久</b>。</li>
+      <li><b>N 取代基大小决定 α/β 选择性</b>：N–H/小→偏 α（去甲肾上腺素）；N-异丙基/大基团→偏 β（异丙肾上腺素、沙丁胺醇）。</li>
+      <li>β-碳羟基（R 构型活性高）；α-碳引入甲基→抗 MAO、口服有效、中枢兴奋（麻黄碱）。</li>
+    </ul>
+  </li>
+  <li><span class="key">间接作用类——麻黄碱</span>：无儿茶酚结构，促进 NE 释放，口服有效、中枢兴奋。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">去甲肾上腺素</div><div class="en">Norepinephrine</div>
+    <div class="paper"><canvas data-smiles="NCC(O)c1ccc(O)c(O)c1" width="230" height="150"></canvas></div>
+    <div class="pt">儿茶酚 + 伯胺；偏 α</div></div>
+  <div class="mol"><div class="name">肾上腺素</div><div class="en">Epinephrine</div>
+    <div class="paper"><canvas data-smiles="CNCC(O)c1ccc(O)c(O)c1" width="230" height="150"></canvas></div>
+    <div class="pt">N-甲基；α、β 均激动</div></div>
+  <div class="mol"><div class="name">沙丁胺醇</div><div class="en">Salbutamol</div>
+    <div class="paper"><canvas data-smiles="CC(C)(C)NCC(O)c1ccc(O)c(CO)c1" width="230" height="150"></canvas></div>
+    <div class="pt">3-OH→羟甲基避开 COMT；N-叔丁基→β₂</div></div>
+  <div class="mol"><div class="name">麻黄碱</div><div class="en">Ephedrine</div>
+    <div class="paper"><canvas data-smiles="CC(NC)C(O)c1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">无儿茶酚；间接促 NE 释放，口服有效</div></div>
+</div>
+
+<!-- ============ 第四节 ============ -->
+<h2>第四节 组胺 H₁ 受体拮抗剂（抗过敏药）</h2>
+<ul>
+  <li><span class="core">通式</span>：两个芳环（Ar₂CH–）— <b>连接原子 X</b> — 乙胺侧链（–CH₂CH₂–NR₂）。按 X 分类：</li>
+  <li><span class="key">乙二胺类</span>（X=N）：曲吡那敏。</li>
+  <li><span class="core">氨基醚类</span>（X=O）：<b>苯海拉明</b>、茶苯海明。</li>
+  <li><span class="core">丙胺类</span>（X=C）：<b>氯苯那敏（扑尔敏）</b>、曲普利啶。</li>
+  <li>哌嗪类：西替利嗪；哌啶/三环类：<b>氯雷他定</b>、阿司咪唑。</li>
+  <li><span class="core">一代 vs 二代（必考）：</span>一代脂溶性高、易入中枢→<b>嗜睡</b>（苯海拉明、氯苯那敏）；二代不易入中枢→<b>无/少嗜睡</b>（氯雷他定、西替利嗪、非索非那定）。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">苯海拉明</div><div class="en">Diphenhydramine</div>
+    <div class="paper"><canvas data-smiles="CN(C)CCOC(c1ccccc1)c1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">氨基醚类（X=O）；一代，嗜睡</div></div>
+  <div class="mol"><div class="name">氯苯那敏</div><div class="en">Chlorpheniramine（扑尔敏）</div>
+    <div class="paper"><canvas data-smiles="CN(C)CCC(c1ccc(Cl)cc1)c1ccccn1" width="230" height="150"></canvas></div>
+    <div class="pt">丙胺类（X=C）；一代</div></div>
+  <div class="mol"><div class="name">氯雷他定</div><div class="en">Loratadine</div>
+    <div class="paper"><canvas data-smiles="CCOC(=O)N1CCC(=C2c3ccc(Cl)cc3CCc3cccnc32)CC1" width="230" height="150"></canvas></div>
+    <div class="pt">三环/哌啶类；二代，不嗜睡</div></div>
+</div>
+
+<!-- ============ 第五节 ============ -->
+<h2>第五节 局部麻醉药 <span class="tag t-core">酯/酰胺对比必考</span></h2>
+<ul>
+  <li><span class="core">通式</span>：<b>亲脂芳环 — 中间链（酯键或酰胺键）— 亲水叔胺</b>。中间键类型是分类与考点核心。</li>
+  <li><span class="core">酯型（苯甲酸酯类）</span>：普鲁卡因、丁卡因、苯佐卡因。<b>酯键易被血浆酯酶水解→作用短；代谢产生 PABA→过敏较多</b>。</li>
+  <li><span class="core">酰胺型</span>：利多卡因、布比卡因、罗哌卡因。<b>酰胺键稳定→作用持久、过敏少</b>。</li>
+  <li>经典改造：<b>普鲁卡因（酯）→利多卡因（酰胺）</b>，更稳定持久。</li>
+  <li>机制：阻断神经细胞膜 <b>Na⁺ 通道</b>，阻止动作电位传导。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">普鲁卡因</div><div class="en">Procaine（酯型）</div>
+    <div class="paper"><canvas data-smiles="CCN(CC)CCOC(=O)c1ccc(N)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">对氨基苯甲酸酯；酯酶水解→PABA，作用短</div></div>
+  <div class="mol"><div class="name">利多卡因</div><div class="en">Lidocaine（酰胺型）</div>
+    <div class="paper"><canvas data-smiles="CCN(CC)CC(=O)Nc1c(C)cccc1C" width="230" height="150"></canvas></div>
+    <div class="pt">酰胺键稳定→持久、过敏少；兼抗心律失常</div></div>
+  <div class="mol"><div class="name">丁卡因</div><div class="en">Tetracaine（酯型）</div>
+    <div class="paper"><canvas data-smiles="CCCCNc1ccc(C(=O)OCCN(C)C)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">酯型，强效长效</div></div>
+</div>
+
+<!-- ============ 考点盒 ============ -->
+<h2>易考点 · 易错点 · 难点</h2>
+
+<div class="box exam">
+  <h4>★ 易考点（最常出）</h4>
+  <ul>
+    <li>拟肾上腺素药<b>构效关系</b>：儿茶酚被 COMT 代谢→口服无效；3-OH→羟甲基（沙丁胺醇）；N 取代基大小决定 α/β 选择性。</li>
+    <li>局麻药<b>酯型 vs 酰胺型</b>：代谢、作用时间、过敏差异；普鲁卡因→利多卡因。</li>
+    <li>拟胆碱药：直接激动剂（ACh、卡巴胆碱、毛果芸香碱）vs 抗胆碱酯酶药（新斯的明、毒扁豆碱、有机磷）；可逆 vs 不可逆 + 解毒（碘解磷定）。</li>
+    <li>抗组胺药<b>通式与分类</b>（乙二胺/氨基醚/丙胺/哌嗪/哌啶）+ 一代 vs 二代（嗜睡）。</li>
+    <li>阿托品＝莨菪烷 + 托品酸酯；季铵类（异丙托溴铵、溴丙胺太林）不入中枢、外周为主。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点（容易混）</h4>
+  <ul>
+    <li><b>抗胆碱药 ≠ 抗胆碱酯酶药！</b>前者拮抗受体（阿托品，减弱胆碱效应）；后者抑制酶使 ACh 堆积（新斯的明，<b>增强</b>胆碱效应，属拟胆碱）。方向相反。</li>
+    <li>局麻药<b>酯型过敏多</b>（代谢出 PABA）、<b>酰胺型过敏少</b>，别记反。</li>
+    <li>N 取代基<b>越大越偏 β</b>（异丙肾、沙丁胺醇），<b>越小/无取代越偏 α</b>（去甲肾上腺素）。</li>
+    <li>二代抗组胺药不是"更强"，而是<b>不易入中枢、嗜睡少</b>。</li>
+    <li>琥珀胆碱是<b>去极化型</b>肌松药，与筒箭毒碱（非去极化、竞争型）机制相反。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>◆ 难点解析</h4>
+  <ul>
+    <li><b>可逆 vs 不可逆抗胆碱酯酶：</b>氨基甲酸酯类使酶<b>氨基甲酰化</b>，可缓慢水解恢复（可逆）；有机磷使酶<b>磷酰化</b>并"老化"（不可逆），须用碘解磷定在老化前复活。</li>
+    <li><b>拟肾上腺素药多因素构效：</b>苯环取代决定代谢与作用时间、β-碳羟基决定立体活性、α-碳取代决定抗 MAO 与中枢作用、N 取代基决定 α/β 选择性——四处分别记。</li>
+    <li><b>局麻药 pKa 与起效：</b>分子型（非解离）脂溶性大、易透过神经膜；进入后<b>解离出的阳离子型</b>从胞内侧阻滞 Na⁺ 通道。炎症（酸性）环境下解离增多、起效差。</li>
+    <li><b>抗组胺药构效：</b>两个芳环提供亲脂性与受体结合，连接原子 X 与乙胺链长影响 H₁ 选择性；引入极性/增大分子（二代）降低入脑。</li>
+  </ul>
+</div>
+
+<h2>自测题（15 题）</h2>
+<p class="note">建议：先盖住答案做完，再对照解析。错题回看对应小节。</p>
+<ol class="quiz">
+  <li>下列拟胆碱药中，因不被胆碱酯酶水解而作用持久的是：
+    <div class="opts"><span>A. 乙酰胆碱</span><span>B. 卡巴胆碱</span><span>C. 普鲁卡因</span><span>D. 肾上腺素</span></div></li>
+  <li>毛果芸香碱临床主要用于：
+    <div class="opts"><span>A. 抗心律失常</span><span>B. 治疗青光眼（缩瞳降眼压）</span><span>C. 平喘</span><span>D. 抗过敏</span></div></li>
+  <li>"抗胆碱酯酶药"的作用本质是：
+    <div class="opts"><span>A. 拮抗 M 受体</span><span>B. 抑制乙酰胆碱酯酶使 ACh 堆积</span><span>C. 阻断 Na⁺ 通道</span><span>D. 促进 NE 释放</span></div></li>
+  <li>有机磷中毒时用于复活胆碱酯酶的药物是：
+    <div class="opts"><span>A. 碘解磷定（PAM）</span><span>B. 纳洛酮</span><span>C. 新斯的明</span><span>D. 毛果芸香碱</span></div></li>
+  <li>阿托品的化学结构是：
+    <div class="opts"><span>A. 苯乙胺类</span><span>B. 莨菪烷 + 托品酸酯</span><span>C. 苯并二氮䓬</span><span>D. 氨基甲酸酯</span></div></li>
+  <li>下列属于去极化型神经肌肉阻断剂的是：
+    <div class="opts"><span>A. 筒箭毒碱</span><span>B. 维库溴铵</span><span>C. 琥珀胆碱</span><span>D. 泮库溴铵</span></div></li>
+  <li>儿茶酚胺类（如肾上腺素）口服无效、作用短，主要因被哪种酶代谢：
+    <div class="opts"><span>A. 胆碱酯酶</span><span>B. 儿茶酚氧位甲基转移酶 COMT</span><span>C. 血浆酯酶</span><span>D. 二氢叶酸还原酶</span></div></li>
+  <li>沙丁胺醇相比异丙肾上腺素口服有效、作用持久，结构原因是：
+    <div class="opts"><span>A. 引入卤素</span><span>B. 苯环 3-OH 改为羟甲基，避开 COMT</span><span>C. 去掉氨基</span><span>D. 引入酯键</span></div></li>
+  <li>拟肾上腺素药中，N 取代基越大（如异丙基、叔丁基），选择性趋向：
+    <div class="opts"><span>A. 偏 α 受体</span><span>B. 偏 β 受体</span><span>C. 无影响</span><span>D. 只作用于多巴胺受体</span></div></li>
+  <li>麻黄碱口服有效且有中枢兴奋作用，主要因为：
+    <div class="opts"><span>A. 含儿茶酚结构</span><span>B. 无儿茶酚结构、间接促 NE 释放</span><span>C. 季铵结构</span><span>D. 酯型易水解</span></div></li>
+  <li>苯海拉明按连接原子分类属于：
+    <div class="opts"><span>A. 乙二胺类</span><span>B. 氨基醚类</span><span>C. 丙胺类</span><span>D. 哌嗪类</span></div></li>
+  <li>第二代抗组胺药相比第一代的主要优势是：
+    <div class="opts"><span>A. 抗组胺作用更强</span><span>B. 不易入中枢、嗜睡副作用小</span><span>C. 起效更快</span><span>D. 可口服</span></div></li>
+  <li>下列属于酯型局部麻醉药的是：
+    <div class="opts"><span>A. 利多卡因</span><span>B. 布比卡因</span><span>C. 普鲁卡因</span><span>D. 罗哌卡因</span></div></li>
+  <li>酰胺型局麻药相比酯型，特点是：
+    <div class="opts"><span>A. 作用更短、过敏更多</span><span>B. 更稳定、作用持久、过敏少</span><span>C. 不能注射</span><span>D. 代谢产生 PABA</span></div></li>
+  <li>局部麻醉药产生麻醉作用的机制是：
+    <div class="opts"><span>A. 阻断 M 受体</span><span>B. 阻断神经细胞膜 Na⁺ 通道</span><span>C. 激动 GABA 受体</span><span>D. 抑制 COMT</span></div></li>
+</ol>
+
+<h3>参考答案与解析</h3>
+<div class="answers">
+  <div><b>1. B</b>　卡巴胆碱为氨基甲酸酯，不被胆碱酯酶水解，作用持久。</div>
+  <div><b>2. B</b>　毛果芸香碱（M 激动）缩瞳降眼压，治青光眼。</div>
+  <div><b>3. B</b>　抗胆碱酯酶药抑制 AChE，使 ACh 堆积，属拟胆碱（增强胆碱效应）。</div>
+  <div><b>4. A</b>　碘解磷定为胆碱酯酶复活剂；中毒还需配合阿托品。</div>
+  <div><b>5. B</b>　阿托品＝莨菪醇（莨菪烷）与托品酸成酯。</div>
+  <div><b>6. C</b>　琥珀胆碱为去极化型；筒箭毒碱、维库/泮库溴铵为非去极化型。</div>
+  <div><b>7. B</b>　COMT 甲基化儿茶酚羟基使其失活，故口服无效、作用短。</div>
+  <div><b>8. B</b>　3-OH→–CH₂OH 后不再是儿茶酚，避开 COMT，口服有效持久。</div>
+  <div><b>9. B</b>　N 取代基增大→选择性偏 β（异丙肾、沙丁胺醇）；小/无→偏 α。</div>
+  <div><b>10. B</b>　麻黄碱无儿茶酚结构，间接促 NE 释放，口服有效、中枢兴奋。</div>
+  <div><b>11. B</b>　苯海拉明连接原子为氧，属氨基醚类（一代）。</div>
+  <div><b>12. B</b>　二代不易透过血脑屏障，嗜睡等中枢副作用明显减少。</div>
+  <div><b>13. C</b>　普鲁卡因为对氨基苯甲酸酯（酯型）；利多卡因等为酰胺型。</div>
+  <div><b>14. B</b>　酰胺键稳定，不易被酯酶水解，作用持久、过敏少。</div>
+  <div><b>15. B</b>　局麻药阻断神经膜 Na⁺ 通道，阻止动作电位传导。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），线段交点为碳。本卡按《药物化学》第9版第五章五节编排；如某节老师没要求或有补充，告诉我增删。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

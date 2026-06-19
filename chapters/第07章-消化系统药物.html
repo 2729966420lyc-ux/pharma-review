@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第七章 消化系统药物 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第七章 · 消化系统药物</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Digestive System Drugs</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材四节）：
+  <ol>
+    <li>第一节 <b>抗溃疡药</b>——H₂受体拮抗剂、质子泵抑制剂</li>
+    <li>第二节 <b>镭吐药</b>——5-HT₃受体拮抗剂、NK₁受体拮抗剂</li>
+    <li>第三节 <b>胃肠促动药</b>——多巴胺D₂受体拮抗剂、5-HT₄受体激动剂</li>
+    <li>第四节 <b>肝胆疾病辅助治疗药物</b>——肝脏辅助治疗药物、胆道辅助治疗药物</li>
+  </ol>
+  <span class="note">⚠ 最易混的两个："质子泵抑制剂"为<b>不可逆</b>抑制（与H₂拮抗剂的可逆竞争性抑制不同）；"胃肠促动药"中莫沙必利安全，<b>西沙必利因QT延长已撤市</b>，结构相似但安全性截然不同。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 抗溃疡药 <span class="tag t-core">PPI机制必考</span></h2>
+
+<h3>一、H₂受体拮抗剂</h3>
+<ul>
+  <li><span class="core">杂环演进</span>：咪唑（西咪替丁）→呋喃（雷尼替丁）→噻唑（法莫替丁），效价与安全性逐步提升。</li>
+  <li>侧链末端为<b>氰基亚胍/硝基烯二胺/磺酰胍</b>等极性基团，模拟组胺侧链末端的胍基。</li>
+  <li><span class="key">西咪替丁抑制肝药酶CYP</span>，易致药物相互作用；雷尼替丁、法莫替丁该作用弱很多。</li>
+</ul>
+
+<h3>二、质子泵抑制剂（PPIs）</h3>
+<ul>
+  <li><span class="core">母核＝苯并咪唑–CH₂–S(=O)–吡啶</span>三段式，亚磺酰基为药效团。</li>
+  <li>弱碱性吡啶氮在胃酸（pH&lt;3）中质子化，分子内重排生成<b>次磺酰胺活性体</b>，与壁细胞 H⁺/K⁺-ATP 酶上<b>半胱氨酸残基</b>形成<b>不可逆</b>二硫键。</li>
+  <li>苯并咪唑5位、吡啶3/4位取代基不同→各代PPI差异（脂溶性、起效快慢）。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">西咪替丁</div><div class="en">Cimetidine</div>
+    <div class="paper"><canvas data-smiles="Cc1nc[nH]c1CSCCNC(=NC#N)NC" width="230" height="150"></canvas></div>
+    <div class="pt">咪唑环+氰基亚胍；抑制肝CYP酶</div></div>
+  <div class="mol"><div class="name">雷尼替丁</div><div class="en">Ranitidine</div>
+    <div class="paper"><canvas data-smiles="CNC=C([N+](=O)[O-])NCCSCc1ccc(CN(C)C)o1" width="230" height="150"></canvas></div>
+    <div class="pt">呋喃环；2020年因NDMA多国撤市</div></div>
+  <div class="mol"><div class="name">法莫替丁</div><div class="en">Famotidine</div>
+    <div class="paper"><canvas data-smiles="NC(=N)Nc1nc(CSCCC(N)=NS(N)(=O)=O)cs1" width="230" height="150"></canvas></div>
+    <div class="pt">噻唑环，第三代，安全性最高</div></div>
+  <div class="mol"><div class="name">奥美拉唑</div><div class="en">Omeprazole</div>
+    <div class="paper"><canvas data-smiles="COc1ccc2[nH]c(nc2c1)S(=O)Cc1ncc(C)c(OC)c1C" width="230" height="150"></canvas></div>
+    <div class="pt">第一个上市PPI，CYP2C9代谢</div></div>
+  <div class="mol"><div class="name">兰索拉唑</div><div class="en">Lansoprazole</div>
+    <div class="paper"><canvas data-smiles="Cc1c(OCC(F)(F)F)ccnc1CS(=O)c1nc2ccccc2[nH]1" width="230" height="150"></canvas></div>
+    <div class="pt">三氟乙氧基侧链，起效较快</div></div>
+  <div class="mol"><div class="name">泮托拉唑</div><div class="en">Pantoprazole</div>
+    <div class="paper"><canvas data-smiles="COc1ccnc(CS(=O)c2[nH]c3cc(OC(F)F)ccc3n2)c1OC" width="230" height="150"></canvas></div>
+    <div class="pt">对CYP酶影响最小</div></div>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 镭吐药</h2>
+<h3>一、5-HT₃受体拮抗剂</h3>
+<ul>
+  <li><span class="core">5-HT₃受体拮抗剂</span>：母核多为<b>四氢咔唑酮</b>（昂丹司琼）或吲哚类似环系，模拟5-HT分子构象；侧链含<b>咪唑/吲唑</b>等芳杂环。</li>
+  <li>对化疗、放疗及术后呕吐的中枢及外周5-HT₃受体均有拮抗。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">昂丹司琼</div><div class="en">Ondansetron</div>
+    <div class="paper"><canvas data-smiles="CN1c2ccccc2c2c1CCC(=O)C2Cn1ccnc1C" width="230" height="150"></canvas></div>
+    <div class="pt">四氢咔唑酮+2-甲基咪唑甲基</div></div>
+  <div class="mol"><div class="name">格拉司琼</div><div class="en">Granisetron</div>
+    <div class="paper"><canvas data-smiles="CN1c2ccccc2c(C(=O)NC3CC4CCC(C3)N4C)n1" width="230" height="150"></canvas></div>
+    <div class="pt">吲唑甲酰胺+氮杂双环胺</div></div>
+  <div class="mol"><div class="name">托烷司琼</div><div class="en">Tropisetron</div>
+    <div class="paper"><canvas data-smiles="O=C(OC1CC2CCC(C1)N2C)c1c[nH]c2ccccc12" width="230" height="150"></canvas></div>
+    <div class="pt">吲哚-3-甲酸的托烷醇酯</div></div>
+</div>
+
+<h3>二、NK₁受体拮抗剂</h3>
+<ul>
+  <li>P物质(Substance P)与中枢/外周<span class="core">NK₁受体</span>结合是化疗呕吐(尤其<b>延迟性呕吐</b>)的重要通路，与5-HT₃机制互补——临床常<b>三联用药</b>(NK₁拮抗剂+5-HT₃拮抗剂+地塞米松)。</li>
+  <li>母核为<b>吗啉环</b>：2位连双三氟甲基苯基乙氧基、3位连4-氟苯基，氮上接1,2,4-三氮唑-3-酮(4-苯基)侧链。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">阿瑞匹坦</div><div class="en">Aprepitant</div>
+    <div class="paper"><canvas data-smiles="O1C(OC(C)c2cc(C(F)(F)F)cc(C(F)(F)F)c2)C(c2ccc(F)cc2)N(CC3=NNC(=O)N3c4ccccc4)CC1" width="230" height="150"></canvas></div>
+    <div class="pt">选择性NK₁拮抗剂，对延迟性化疗呕吐效果突出</div></div>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 胃肠促动药 <span class="tag t-key">西沙必利撤市易考</span></h2>
+<ul>
+  <li><span class="core">多巴胺D₂受体拮抗剂</span>：苯环邻位OMe、4位NH₂、5位Cl取代的苯甲酰胺，拮抗中枢催吐化学感受区及胃肠D₂受体→促胃肠动力+中枢镇吐。<b>甲氧氯普胺</b>可透过血脑屏障，长期/大剂量可致<b>锥体外系反应</b>；<b>多潘立酮</b>极性大、几乎不透过血脑屏障，中枢副作用少。</li>
+  <li><span class="core">5-HT₄受体激动剂</span>：苯甲酰胺母核相似，但侧链含<b>哌啶/吗啉环</b>转而激动5-HT₄受体；<b>西沙必利</b>因<b>阻断hERG钾通道、致QT延长及致命性心律失常已撤市</b>。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">甲氧氯普胺</div><div class="en">Metoclopramide</div>
+    <div class="paper"><canvas data-smiles="CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC" width="230" height="150"></canvas></div>
+    <div class="pt">可入中枢，长期大剂量致锥体外系反应</div></div>
+  <div class="mol"><div class="name">多潘立酮</div><div class="en">Domperidone</div>
+    <div class="paper"><canvas data-smiles="O=C1Nc2cc(Cl)ccc2N1C1CCN(CCCN2C(=O)Nc3ccccc23)CC1" width="230" height="150"></canvas></div>
+    <div class="pt">不易入脑，中枢副作用少</div></div>
+  <div class="mol"><div class="name">莫沙必利</div><div class="en">Mosapride</div>
+    <div class="paper"><canvas data-smiles="CCOc1cc(N)c(Cl)cc1C(=O)NCC1CN(Cc2ccc(F)cc2)CCO1" width="230" height="150"></canvas></div>
+    <div class="pt">吗啉环侧链，几乎不阻断钾通道，安全</div></div>
+  <div class="mol"><div class="name">西沙必利</div><div class="en">Cisapride（已撤市）</div>
+    <div class="paper"><canvas data-smiles="COc1cc(N)c(Cl)cc1C(=O)NC1CCN(CCCOc2ccc(F)cc2)CC1OC" width="230" height="150"></canvas></div>
+    <div class="pt">哌啶环侧链，阻断hERG致QT延长已撤市</div></div>
+</div>
+
+<!-- ============ 第四节 ============ -->
+<h2>第四节 肝胆疾病辅助治疗药物</h2>
+
+<h3>一、肝脏辅助治疗药物</h3>
+<ul>
+  <li>机制多样：<b>降转氨酶(ALT)、抗氧化清除自由基、保护肝细胞膜、促进肝细胞再生</b>等，无统一构效关系，俗称"保肝药"。</li>
+  <li><span class="core">联苯双酯(DDB)</span>由<b>五味子木脂素结构简化</b>而来；<b>双环醇＝联苯双酯一侧甲酯还原为羟甲基</b>的结构优化物，降酶疗效更优、停药反跳更少。</li>
+  <li>天然产物类(齐墩果酸、甘草酸、水飞蓟宾)分别为五环三萜、三萜皂苷、黄酮木脂素，结构复杂，机制以保护肝细胞膜及抗炎抗纤维化为主(本卡不展开结构，以教材为准)。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">联苯双酯</div><div class="en">Bifendate</div>
+    <div class="paper"><canvas data-smiles="COC(=O)c1cc2OCOc2c(OC)c1-c1cc2OCOc2c(OC)c1C(=O)OC" width="230" height="150"></canvas></div>
+    <div class="pt">全合成联苯双酯类似物，降ALT，停药易反跳</div></div>
+  <div class="mol"><div class="name">双环醇</div><div class="en">Bicyclol</div>
+    <div class="paper"><canvas data-smiles="COC(=O)c1cc2OCOc2c(OC)c1-c1cc2OCOc2c(OC)c1CO" width="230" height="150"></canvas></div>
+    <div class="pt">联苯双酯一侧甲酯→羟甲基，疗效更优</div></div>
+  <div class="mol"><div class="name">葡醛内酯</div><div class="en">Glucurolactone</div>
+    <div class="paper"><canvas data-smiles="OCC1OC(=O)C(O)C1O" width="230" height="150"></canvas></div>
+    <div class="pt">葡萄糖醛酸内酯，属糖类，增强肝解毒</div></div>
+  <div class="mol"><div class="name">硫普罗宁</div><div class="en">Tiopronin</div>
+    <div class="paper"><canvas data-smiles="CC(S)C(=O)NCC(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">含游离巡基的氨基酸衍生物，清除自由基</div></div>
+</div>
+
+<h3>二、胆道辅助治疗药物</h3>
+<ul>
+  <li>以<b>胆烷酸</b>甾体骨架为母核；<span class="core">熊去氧胆酸(3α,7β-二羟基)</span>与鹅去氧胆酸(3α,7α-二羟基)互为7位构型异构体。</li>
+  <li>可溶解胆固醇型结石、改善胆汁淤积、保护肝细胞膜。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">熊去氧胆酸</div><div class="en">Ursodeoxycholic acid (UDCA)</div>
+    <div class="paper"><canvas data-smiles="CC(CCC(O)=O)C1CCC2C1(C)C(O)CC3C2CCC4C3(C)CCC(O)C4" width="230" height="150"></canvas></div>
+    <div class="pt">溶解胆固醇结石、治PBC、改善胆汁淤积</div></div>
+</div>
+
+<!-- ============ 考点盒 ============ -->
+<h2>易考点 · 易错点 · 难点</h2>
+
+<div class="box exam">
+  <h4>★ 易考点（最常出）</h4>
+  <ul>
+    <li>H₂拮抗剂杂环演进：咪唑(西咪替丁)→呋喃(雷尼替丁)→噻唑(法莫替丁)，效价与肝酶抑制强弱的对比。</li>
+    <li>PPI 作用机制：弱碱→胃酸中质子化→分子内重排为次磺酰胺活性体→与H⁺/K⁺-ATP酶半胱氨酸<b>不可逆</b>结合。</li>
+    <li>D₂拮抗剂甲氧氯普胺（入脑、致锥体外系）vs 多潘立酮（不入脑、安全）。</li>
+    <li>5-HT₄激动剂莫沙必利（安全）vs 西沙必利（致QT延长已撤市）。</li>
+    <li>NK₁拮抗剂阿瑞匹坦对<b>延迟性化疗呕吐</b>效果突出于5-HT₃拮抗剂，临床常与5-HT₃拮抗剂+地塞米松<b>三联</b>止吐。</li>
+    <li>熊去氧胆酸与鹅去氧胆酸是<b>7位α/β构型异构体</b>，前者7β、后者7α。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点（容易混）</h4>
+  <ul>
+    <li>H₂受体拮抗剂是<b>可逆竞争性</b>抑制胃酸分泌；PPI 是<b>不可逆共价结合</b>抑制质子泵，两者机制本质不同，别混。</li>
+    <li>西咪替丁<b>抑制肝CYP酶</b>易致药物相互作用，雷尼替丁/法莫替丁该作用弱很多，不要张冠李戴。</li>
+    <li>甲氧氯普胺与抗精神病药氟哌啶醇都可致锥体外系反应，但<b>机制不同</b>（前者拮抗外周/中枢D₂受体促动力为主，后者中枢D₂拮抗抗精神病为主）。</li>
+    <li>双环醇是联苯双酯的<b>结构优化物</b>而非天然提取物，别误以为是天然保肝药。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>◆ 难点解析</h4>
+  <ul>
+    <li><b>PPI 活化机制：</b>PPI 本身无活性，需在胃壁细胞分泌小管的强酸环境中质子化、分子内环化重排为次磺酰胺/次磺酸活性体，才能与质子泵半胱氨酸残基形成不可逆二硫键——这是为什么 PPI 需要<b>肠溶制剂</b>保护其在到达靶部位前不被胃酸破坏。</li>
+    <li><b>QT 延长机制：</b>西沙必利因阻断心脏 hERG（IKr）钾通道延迟复极、QT间期延长诱发尖端扭转型室速，与该章节胃肠促动药"促动力"作用机制无关，是脱靶毒性，需与莫沙必利对比记忆。</li>
+  </ul>
+</div>
+
+<h2>自测题（15 题）</h2>
+<p class="note">建议：先盖住答案做完，再对照解析。错题回看对应小节。</p>
+<ol class="quiz">
+  <li>H₂受体拮抗剂中第一代药物含有的杂环是：
+    <div class="opts"><span>A. 噻唑环</span><span>B. 咪唑环</span><span>C. 呋喃环</span><span>D. 吡啶环</span></div></li>
+  <li>对肝药酶CYP抑制作用最明显的H₂受体拮抗剂是：
+    <div class="opts"><span>A. 西咪替丁</span><span>B. 雷尼替丁</span><span>C. 法莫替丁</span><span>D. 尼扎替丁</span></div></li>
+  <li>质子泵抑制剂的通用母核结构是：
+    <div class="opts"><span>A. 苯并咪唑-CH₂-S(=O)-吡啶</span><span>B. 香豆素环</span><span>C. 二氢吡啶环</span><span>D. 甾体核</span></div></li>
+  <li>质子泵抑制剂抑制H⁺/K⁺-ATP酶的方式是：
+    <div class="opts"><span>A. 可逆竞争性抑制</span><span>B. 与半胱氨酸残基形成不可逆二硫键</span><span>C. 变构抑制</span><span>D. 抑制酶的合成</span></div></li>
+  <li>第一个上市的质子泵抑制剂是：
+    <div class="opts"><span>A. 兰索拉唑</span><span>B. 奥美拉唑</span><span>C. 泮托拉唑</span><span>D. 雷贝拉唑</span></div></li>
+  <li>埃索美拉唑与奥美拉唑的关系是：
+    <div class="opts"><span>A. 完全不同的药物</span><span>B. 奥美拉唑的S-异构体</span><span>C. 奥美拉唑的代谢物</span><span>D. 奥美拉唑的前药</span></div></li>
+  <li>5-HT₃受体拮抗剂昂丹司琼的母核结构是：
+    <div class="opts"><span>A. 四氢咔唑酮</span><span>B. 苯并咪唑</span><span>C. 二氢吡啶</span><span>D. 香豆素</span></div></li>
+  <li>5-HT₃受体拮抗剂主要用于：
+    <div class="opts"><span>A. 消化性溃疡</span><span>B. 化疗/放疗及术后呕吐</span><span>C. 高血压</span><span>D. 心律失常</span></div></li>
+  <li>甲氧氯普胺长期或大剂量使用容易引起的不良反应是：
+    <div class="opts"><span>A. 锥体外系反应</span><span>B. 干咳</span><span>C. QT延长</span><span>D. 肌无力</span></div></li>
+  <li>多潘立酮中枢副作用少于甲氧氯普胺的原因是：
+    <div class="opts"><span>A. 作用更弱</span><span>B. 极性大，不易透过血脑屏障</span><span>C. 经肾排泄快</span><span>D. 选择性作用于5-HT受体</span></div></li>
+  <li>已因QT间期延长、致命性心律失常而在多国撤市的胃肠促动药是：
+    <div class="opts"><span>A. 莫沙必利</span><span>B. 多潘立酮</span><span>C. 西沙必利</span><span>D. 甲氧氯普胺</span></div></li>
+  <li>西沙必利导致心律失常的机制是：
+    <div class="opts"><span>A. 阻断钠通道</span><span>B. 阻断hERG钾通道，延迟复极</span><span>C. 激动β受体</span><span>D. 抑制ACE</span></div></li>
+  <li>莫沙必利的作用靶点是：
+    <div class="opts"><span>A. D₂受体拮抗</span><span>B. 5-HT₄受体激动</span><span>C. H₂受体拮抗</span><span>D. M受体拮抗</span></div></li>
+  <li>雷尼替丁因检出何种致癌物质而多国撤市：
+    <div class="opts"><span>A. NDMA</span><span>B. 苯</span><span>C. 黄曲霉素</span><span>D. 二氧化硫</span></div></li>
+  <li>PPI类药物需要做成肠溶制剂的主要原因是：
+    <div class="opts"><span>A. 提高口感</span><span>B. 防止药物在胃酸中被破坏，到达小肠吸收</span><span>C. 延缓吸收速度</span><span>D. 降低成本</span></div></li>
+  <li>阿瑞匹坦的作用靶点是：
+    <div class="opts"><span>A. 5-HT₃受体</span><span>B. D₂受体</span><span>C. NK₁受体</span><span>D. H₂受体</span></div></li>
+  <li>NK₁受体拮抗剂临床常与5-HT₃受体拮抗剂、地塞米松三联使用，主要针对：
+    <div class="opts"><span>A. 急性呕吐</span><span>B. 延迟性化疗呕吐</span><span>C. 晕动病</span><span>D. 妊娠呕吐</span></div></li>
+  <li>双环醇与联苯双酯的结构关系是：
+    <div class="opts"><span>A. 完全无关的两类药物</span><span>B. 联苯双酯一侧甲酯还原为羟甲基的优化物</span><span>C. 双环醇是联苯双酯的代谢前体</span><span>D. 二者是同一药物的不同盐型</span></div></li>
+  <li>熊去氧胆酸与鹅去氧胆酸的结构关系是：
+    <div class="opts"><span>A. 完全不同的两类药物</span><span>B. 7位α/β构型异构体</span><span>C. 同分异构体但骨架不同</span><span>D. 前药与活性体关系</span></div></li>
+</ol>
+
+<h3>参考答案与解析</h3>
+<div class="answers">
+  <div><b>1. B</b>　西咪替丁含咪唑环，为第一代H₂受体拮抗剂。</div>
+  <div><b>2. A</b>　西咪替丁对肝CYP酶抑制最明显，易致药物相互作用。</div>
+  <div><b>3. A</b>　PPI通用母核为苯并咪唑-CH₂-S(=O)-吡啶三段式结构。</div>
+  <div><b>4. B</b>　PPI活化后与H⁺/K⁺-ATP酶半胱氨酸残基形成不可逆二硫键。</div>
+  <div><b>5. B</b>　奥美拉唑是第一个上市的质子泵抑制剂。</div>
+  <div><b>6. B</b>　埃索美拉唑是奥美拉唑的单一S-异构体。</div>
+  <div><b>7. A</b>　昂丹司琼母核为四氢咔唑酮，连接2-甲基咪唑甲基侧链。</div>
+  <div><b>8. B</b>　5-HT₃受体拮抗剂主要用于化疗/放疗及术后恶心呕吐。</div>
+  <div><b>9. A</b>　甲氧氯普胺可入脑，长期大剂量易致锥体外系反应。</div>
+  <div><b>10. B</b>　多潘立酮极性大几乎不透过血脑屏障，中枢副作用少。</div>
+  <div><b>11. C</b>　西沙必利因QT延长致心律失常已多国撤市。</div>
+  <div><b>12. B</b>　西沙必利阻断心脏hERG钾通道，延迟复极致QT延长。</div>
+  <div><b>13. B</b>　莫沙必利为选择性5-HT₄受体激动剂，促胃肠动力。</div>
+  <div><b>14. A</b>　雷尼替丁因检出NDMA（一种亚硝胺类致癌物）而撤市。</div>
+  <div><b>15. B</b>　肠溶衣保护PPI不被胃酸提前破坏，到小肠碱性环境吸收入血再起效。</div>
+  <div><b>16. C</b>　阿瑞匹坦为选择性NK₁受体拮抗剂。</div>
+  <div><b>17. B</b>　NK₁拮抗剂对延迟性化疗呕吐效果突出，常与5-HT₃拮抗剂+地塞米松三联使用。</div>
+  <div><b>18. B</b>　双环醇是联苯双酯一侧甲酯还原为羟甲基的结构优化物。</div>
+  <div><b>19. B</b>　熊去氧胆酸(3α,7β-二羟基)与鹅去氧胆酸(3α,7α-二羟基)互为7位构型异构体。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），线段交点为碳。本卡按《药物化学》第9版第七章四节编排；如某节老师没要求或有补充，告诉我增删。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

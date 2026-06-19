@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第十三章 激素类药物 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .textonly{border:1px dashed var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:#fafbfd;}
+  .textonly h4{margin:0 0 6px;color:#5b6470;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .t-info{background:var(--info-bg);color:var(--info-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第十三章 · 激素类药物</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Hormone Drugs</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材三节）：
+  <ol>
+    <li>第一节 <b>前列腺素类</b>——局部激素，花生四烯酸经COX途径生成的不稳定脂肪酸衍生物</li>
+    <li>第二节 <b>肽类激素</b>——缩宫素、绒促性素(hCG)、生长激素抑制素等基因表达类多肽激素</li>
+    <li>第三节 <b>甾体激素</b>——甾体雌激素/非甾体雌激素及SERM/SERD、雄激素蛋白同化激素及抗雄激素、孕激素、甾体避孕药物、孕激素拮抗剂、肾上腺皮质激素（共7小节）</li>
+  </ol>
+  <span class="note">⚠ 本章是全书甾体结构最密集的一章。前列腺素（立体化学极复杂、多手性中心）及肽类激素（多肽链）因无网络核实，<b>仅文字记忆，不画结构</b>；甾体激素部分按"教材展示的母核及最具代表性的简单衍生物画结构，复杂的多取代/特殊环系衍生物（5α-还原酶抑制剂、环丙孕酮乙酸酯、米非司酮、地塞米松等含氟多取代皮质激素）仅文字记忆"的一贯策略处理，本卡所画甾体结构均不标注立体化学（与全书惯例一致，仅示平面连接关系）。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 前列腺素类</h2>
+<div class="textonly">
+  <h4 class="t-info">前列腺素类(PGs)及其类似物药物<span class="tag t-info">多手性中心环状结构，仅文字记忆</span></h4>
+  <ul>
+    <li>磷脂酶A2(PLA2)从膜磷脂释放花生四烯酸后，经环氧化酶(COX)生成环内过氧化物中间体PGG2/PGH2，再经不同合成酶生成PGE2、PGF2α、前列环素PGI2及血栓素TXA2；各亚型在五元环氧化/取代方式及侧链双键位置上彼此不同。</li>
+    <li>天然PG的C15位烯丙醇羟基及C1位游离羧基化学性质很不稳定，故上市药物均经结构改造提高稳定性：<b>米索前列醇</b>（PGE1类似物）C1羧基甲酯化+C16甲基化，二者共同提高代谢/化学稳定性，用于保护胃黏膜及促子宫颈成熟/引产；<b>前列地尔</b>（即天然PGE1）多制成脂微球载体注射剂用于肺动脉高压/勃起功能障碍/糖尿病足；<b>地诺前列酮</b>（PGE2）用于促子宫颈成熟引产；<b>卡前列素</b>（PGF2α的15-甲基化衍生物）用于产后出血。</li>
+    <li>因前列腺素含多个连续手性中心、环状立体化学关系极为关键（差一个构型活性/选择性即完全不同），无网络核实难以保证绘制准确，本节所有前列腺素类药物均仅文字记忆其结构特点与临床用途。</li>
+  </ul>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 肽类激素</h2>
+<div class="textonly">
+  <h4 class="t-info">缩宫素、绒促性素(hCG)、生长激素抑制素等<span class="tag t-info">多肽/蛋白结构，仅文字记忆</span></h4>
+  <ul>
+    <li>缩宫素为9个氨基酸组成的环状多肽(含1对二硫键)，促进子宫收缩及催乳，用于催产、引产及产后出血防治。</li>
+    <li>人绒促性素(hCG)为糖蛋白激素，作用类似黄体生成素(LH)，用于诱导排卵及辅助生殖；生长激素抑制素(somatostatin)为14肽，其长效类似物(奥曲肽)用于肢端肥大症及神经内分泌肿瘤。</li>
+    <li>肽类激素易被体内肽酶降解、半衰期短，常见稳定化策略：N端/C端修饰、关键位点氨基酸替换、D型氨基酸替代、连接脂肪酸链促白蛋白结合延长半衰期（与第十二章胰岛素类似物地特胰岛素策略一脉相承）。</li>
+  </ul>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 甾体激素</h2>
+<p>甾体激素核心为环戊烷并多氢菲(A/B/C/D四环)骨架，其基本构架可类比记忆：<b>雌烷(estrane)</b>=A环芳香化的18碳骨架；<b>雄烷(androstane)</b>=19碳骨架(含C19角甲基)；<b>孕烷(pregnane)</b>=21碳骨架(C17侧链为乙酰基)；肾上腺皮质激素以孕烷母核C11/C17/C21位含氧官能团为活性基础。</p>
+
+<h3>一、甾体雌激素</h3>
+<p>天然雌二醇口服首过效应显著、生物利用度极低，C3酚羟基及C17醇羟基均可成酯延效；C17α引入乙炔基(炔基化)可阻断肝脏氧化代谢、获得口服活性。</p>
+<div class="grid">
+  <div class="mol"><div class="name">雌二醇</div><div class="en">Estradiol</div>
+    <div class="paper"><canvas data-smiles="CC12CCC3C(C1CCC2O)CCC4=CC(=CC=C34)O" width="230" height="150"></canvas></div>
+    <div class="pt">天然雌激素活性最强者，A环芳香化(C3酚羟基)+C17醇羟基</div></div>
+  <div class="mol"><div class="name">苯甲酸雌二醇</div><div class="en">Estradiol benzoate</div>
+    <div class="paper"><canvas data-smiles="CC12CCC3C(C1CCC2O)CCC4=CC(=CC=C34)OC(=O)c1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">C3酚羟基成酯，肌注后水解释放，起效较快</div></div>
+  <div class="mol"><div class="name">戊酸雌二醇</div><div class="en">Estradiol valerate</div>
+    <div class="paper"><canvas data-smiles="CC12CCC3C(C1CCC2OC(=O)CCCC)CCC4=CC(=CC=C34)O" width="230" height="150"></canvas></div>
+    <div class="pt">C17成长链脂肪酸酯，缓慢释放、作用持续更久</div></div>
+  <div class="mol"><div class="name">炔雌醇</div><div class="en">Ethinyl estradiol</div>
+    <div class="paper"><canvas data-smiles="CC12CCC3C(C1CCC2(O)C#C)CCC4=CC(=CC=C34)O" width="230" height="150"></canvas></div>
+    <div class="pt">C17α引入乙炔基，阻断肝脏氧化代谢，口服有效，复方避孕药常用雌激素组分</div></div>
+  <div class="mol"><div class="name">炔雌醚</div><div class="en">Quinestrol</div>
+    <div class="paper"><canvas data-smiles="CC12CCC3C(C1CCC2(O)C#C)CCC4=CC(=CC=C34)OC1CCCC1" width="230" height="150"></canvas></div>
+    <div class="pt">炔雌醇C3成环戊醚，脂溶性增、脂肪蓄积缓释，长效制剂</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">结合雌激素(妊马雌酮)、氟维司群(SERD)<span class="tag t-info">天然混合物/复杂侧链，仅文字记忆</span></h4>
+  <ul>
+    <li>结合雌激素(Premarin)为孕马尿中提取的多种雌激素硫酸盐混合物，口服水解释放活性雌激素，用于绝经期激素补充。</li>
+    <li>氟维司群为雌二醇C7位引入长链含氟烷基侧链的衍生物，与ER结合后既阻断激动作用又促进受体降解("下调")，用于他莫昔芬耐药的转移性乳腺癌。</li>
+  </ul>
+</div>
+
+<h3>二、非甾体雌激素及SERM/SERD</h3>
+<p>非甾体结构同样可与ER结合产生雌激素或抗雌激素活性，提示活性主要取决于关键官能团空间排布而非甾体骨架本身。</p>
+<div class="grid">
+  <div class="mol"><div class="name">己烯雌酚</div><div class="en">Diethylstilbestrol(DES)</div>
+    <div class="paper"><canvas data-smiles="CCC(=C(CC)c1ccc(O)cc1)c1ccc(O)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">二苯乙烯结构模拟雌二醇酚羟基空间距离；曾用于先兆流产，因致后代生殖系统肿瘤已淘汰</div></div>
+  <div class="mol"><div class="name">他莫昔芬</div><div class="en">Tamoxifen</div>
+    <div class="paper"><canvas data-smiles="CCC(=C(c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">三苯乙烯类SERM，乳腺组织拮抗ER(用于ER阳性乳腺癌)，子宫内膜部分激动(致内膜癌风险)</div></div>
+  <div class="mol"><div class="name">氯米芬</div><div class="en">Clomiphene</div>
+    <div class="paper"><canvas data-smiles="CCC(=C(c1ccccc1)c1ccc(OCCN(CC)CC)cc1)c1ccc(Cl)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">下丘脑-垂体拮抗ER负反馈，促性腺激素释放增加，用于诱导排卵</div></div>
+  <div class="mol"><div class="name">托瑞米芬</div><div class="en">Toremifene</div>
+    <div class="paper"><canvas data-smiles="ClCCC(=C(c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">他莫昔芬侧链氯代衍生物，作用相似，子宫内膜增生风险略低</div></div>
+</div>
+
+<h3>三、雄激素、蛋白同化激素及抗雄激素</h3>
+<p>睾酮C17β-羟基为活性基团；C17酯化延长作用时间，C17α-烷基化获得口服活性但增加肝毒性；C19角甲基缺失("19-去甲")使蛋白同化/雄激素化活性比值提高。</p>
+<div class="grid">
+  <div class="mol"><div class="name">睾酮</div><div class="en">Testosterone</div>
+    <div class="paper"><canvas data-smiles="CC12CCC3C(C1CCC2O)CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">天然雄激素，口服首过效应显著，临床多用酯类或经皮制剂</div></div>
+  <div class="mol"><div class="name">丙酸睾酮</div><div class="en">Testosterone propionate</div>
+    <div class="paper"><canvas data-smiles="CC12CCC3C(C1CCC2OC(=O)CC)CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">C17成丙酸酯，肌注缓慢释放延效</div></div>
+  <div class="mol"><div class="name">甲睾酮</div><div class="en">Methyltestosterone</div>
+    <div class="paper"><canvas data-smiles="CC12CCC3C(C1CCC2(C)O)CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">C17α引入甲基，阻断首过氧化获口服活性，但肝毒性风险增加</div></div>
+  <div class="mol"><div class="name">苯丙酸诺龙</div><div class="en">Nandrolone phenylpropionate</div>
+    <div class="paper"><canvas data-smiles="C12CCC3C(C1CCC2OC(=O)CCc1ccccc1)CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">19-去甲睾酮苯丙酸酯，蛋白同化/雄激素化比值高，用于消耗性疾病</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">5α-还原酶抑制剂、环丙孕酮乙酸酯<span class="tag t-info">含氮杂环/环丙烷并环，仅文字记忆</span></h4>
+  <ul>
+    <li>非那雄胺、度他雄胺抑制5α-还原酶阻断睾酮转化为双氢睾酮(DHT)，用于良性前列腺增生及男性型脱发。</li>
+    <li>环丙孕酮乙酸酯为竭争性抗雄激素(兼弱孕激素活性)，含罕见的环丙烷并环及6位氯取代。</li>
+  </ul>
+</div>
+<div class="grid">
+  <div class="mol"><div class="name">氟他胺</div><div class="en">Flutamide</div>
+    <div class="paper"><canvas data-smiles="CC(C)C(=O)Nc1ccc(cc1[N+](=O)[O-])C(F)(F)F" width="230" height="150"></canvas></div>
+    <div class="pt">第一代非甾体抗雄激素，竭争性拮抗雄激素受体，用于前列腺癌联合治疗</div></div>
+  <div class="mol"><div class="name">比卡鲁胺</div><div class="en">Bicalutamide</div>
+    <div class="paper"><canvas data-smiles="CC(CS(=O)(=O)c1ccc(F)cc1)(O)C(=O)Nc1ccc(C#N)cc1C(F)(F)F" width="230" height="150"></canvas></div>
+    <div class="pt">第二代，每日一次给药、受体选择性更优，前列腺癌内分泌治疗常用</div></div>
+</div>
+
+<h3>四、孕激素</h3>
+<p>孕烷母核C17为乙酰基侧链；C6位甲基/氯/脱氢修饰可显著增强孕激素活性并降低雄激素样不良反应。</p>
+<div class="grid">
+  <div class="mol"><div class="name">黄体酮</div><div class="en">Progesterone</div>
+    <div class="paper"><canvas data-smiles="CC(=O)C1CCC2C1(C)CCC3C2CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">天然孕激素，口服首过效应显著，多注射或微粒化口服给药</div></div>
+  <div class="mol"><div class="name">17α-羟基黄体酮(己酸羟孕酮)</div><div class="en">Hydroxyprogesterone caproate</div>
+    <div class="paper"><canvas data-smiles="CC(=O)C1(O)CCC2C1(C)CCC3C2CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">C17α羟基+己酸长链酯，肌注缓释1-2周，用于先兆流产保胎</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">甲羟孕酮、甲地孕酮、氯地孕酮<span class="tag t-info">C6位修饰细节多样，仅文字记忆</span></h4>
+  <ul>
+    <li>均在黄体酮母核基础上经C6/C17修饰大幅提高孕激素活性(可达数十至数百倍)并降低雄激素样活性，用于黄体功能不足、子宫内膜异位症及长效避孕针/药组分。</li>
+  </ul>
+</div>
+
+<h3>五、甾体避孕药物</h3>
+<p>1956年Pincus首先用炔诺孕酮与己烯雌酚复方进行避孕临床试验并获成功；现代复方口服避孕药多用炔雌醇与19-去甲睾酮类孕激素配伍。</p>
+<div class="grid">
+  <div class="mol"><div class="name">炔诺酮</div><div class="en">Norethindrone</div>
+    <div class="paper"><canvas data-smiles="C12CCC3C(C1CCC2(O)C#C)CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">19-去甲睾酮17α-乙炔基衍生物，经典复方口服避孕药孕激素组分</div></div>
+  <div class="mol"><div class="name">左炔诺孕酮</div><div class="en">Levonorgestrel</div>
+    <div class="paper"><canvas data-smiles="C12CCC3C(C1CCC2(O)C#C)CCC4=CC(=O)CCC34CC" width="230" height="150"></canvas></div>
+    <div class="pt">炔诺酮C13甲基替换为乙基，孕激素活性显著增强，广泛用于复方避孕药/紧急避孕药/宫内系统</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">炔诺孕酮二醋酸酯、去氧孕烯、孕三烯酮、米非司酮<span class="tag t-info">特殊环系/多取代修饰，仅文字记忆</span></h4>
+  <ul>
+    <li>去氧孕烯、孕三烯酮等"第三代"孕激素在19-去甲睾酮骨架上进一步修饰，雄激素样不良反应更低，但去氧孕烯类增加静脉血栓栓塞风险。</li>
+    <li>炔诺孕酮二醋酸酯为3β,17β-双醋酸酯化的19-去甲睾酮Δ5(10)烯衍生物，口服水解为炔诺酮发挥作用。</li>
+    <li>米非司酮为11β-苯基取代的19-去甲睾酮衍生物，竭争性拮抗孕激素受体(及糖皮质激素受体)，与米索前列醇序贯使用是药物流产的经典方案。</li>
+  </ul>
+</div>
+
+<h3>六、肾上腺皮质激素</h3>
+<p>孕烷母核C11/C17/C21三位含氧是糖皮质激素活性的最低结构要求；缺失C17/C11羟基则转为以盐皮质激素活性为主。</p>
+<div class="grid">
+  <div class="mol"><div class="name">可的松</div><div class="en">Cortisone</div>
+    <div class="paper"><canvas data-smiles="CC12CC(=O)C3C(C1CCC2(O)C(=O)CO)CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">C11酮基的前体药，须经肝脏还原为氢化可的松才有活性，肝功能不全者效果不可靠</div></div>
+  <div class="mol"><div class="name">氢化可的松</div><div class="en">Hydrocortisone</div>
+    <div class="paper"><canvas data-smiles="CC12CC(O)C3C(C1CCC2(O)C(=O)CO)CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">天然糖皮质激素(皮质醇)，C11β-羟基为活性形式所必需，可直接发挥活性</div></div>
+  <div class="mol"><div class="name">11-去氧皮质酮</div><div class="en">Deoxycorticosterone</div>
+    <div class="paper"><canvas data-smiles="CC12CCC3C(C1CCC2C(=O)CO)CCC4=CC(=O)CCC34C" width="230" height="150"></canvas></div>
+    <div class="pt">缺失C11/C17羟基，糖皮质活性弱而盐皮质(保钠排钾)活性突出</div></div>
+  <div class="mol"><div class="name">醛固酮</div><div class="en">Aldosterone</div>
+    <div class="paper"><canvas data-smiles="CC12CC(O)C3C(C1CCC2C(=O)CO)CCC4=CC(=O)CCC34C=O" width="230" height="150"></canvas></div>
+    <div class="pt">体内最强盐皮质激素，C18为醛基(可与C11β-OH形成环状半缩醇)，本卡示开链醛式</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">地塞米松、曲安奈德等高效糖皮质激素<span class="tag t-info">多位点氟代/缩酮修饰，仅文字记忆</span></h4>
+  <ul>
+    <li>地塞米松在氢化可的松母核基础上同时引入C1,2位双键、C9α-氟及C16α-甲基：C1,2双键及C9-氟大幅增强抗炎活性，C16-甲基抵消C9-氟引起的钠潴留，三处修饰协同设计使抗炎活性约为氢化可的松的25-30倍而几乎无钠潴留活性——"氟代+甲基化"组合策略是活性与不良反应分离设计的经典范例。</li>
+    <li>表13-9总结的取代位点规律：C1,2双键(抗炎↑、钠潴留不变)；C6氟代/甲基化(抗炎↑2-5倍)；C9氟代(抗炎及钠潴留同时↑，需配合C16修饰抵消)；C16甲基化/羟基化(消除C9氟代的钠潴留增加同时保留抗炎增强)。</li>
+  </ul>
+</div>
+
+<!-- ============ 易考点/易错点/难点 ============ -->
+<div class="box exam">
+  <h4>📌 易考点</h4>
+  <ul>
+    <li>米索前列醇"C1甲酯化+C16甲基化"两处稳定化修饰；前列地尔/地诺前列酮/卡前列素分别对应PGE1/PGE2/PGF2α类似物及其临床用途。</li>
+    <li>雌二醇、睾酮、黄体酮三种甾体母核(雌烷/雄烷/孕烷)的结构区别及C17侧链特征；成酯位置(C3 vs C17)及链长决定起效快慢与作用持续时间。</li>
+    <li>炔基化(C17α-乙炔基)是雌/孕激素获得口服活性的共同结构策略；C17α-烷基化(甲基)是雄激素获得口服活性的策略，但伴随肝毒性风险。</li>
+    <li>他莫昔芬"乳腺拮抗、子宫部分激动"的组织选择性双重活性；氯米芬"下丘脑-垂体拮抗促排卵"与他莫昔芬乳腺癌治疗用途的对比。</li>
+    <li>糖皮质激素C11/C17/C21三位含氧的活性结构基础；可的松须肝脏活化为氢化可的松才有效；地塞米松"C9氟+C16甲基"协同设计提高抗炎/钠潴留分离度。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点</h4>
+  <ul>
+    <li>"19-去甲"睾酮衍生物(炔诺酮/左炔诺孕酮/苯丙酸诺龙)指C19角甲基缺失而非C17，不要与"17α-烷基化"混淆——两者是不同位置的不同修饰目的(前者降低雄激素化、后者获得口服活性)。</li>
+    <li>氯米芬用于诱导排卵(下丘脑-垂体部位拮抗)，他莫昔芬用于乳腺癌治疗(乳腺组织拮抗)——结构相似但临床定位因受体拮抗部位不同而完全不同，常设混淆陷阱。</li>
+    <li>可的松与氢化可的松并非同一活性强度："可的松"需肝脏11β-羟基类固醇脱氢酶还原为氢化可的松才具活性，肝功能不全患者不应首选可的松。</li>
+    <li>醛固酮C18为醛基(非甲基)，是其区别于皮质醇/可的松角甲基结构的关键差异点，亦是其与第十二章螺内酯/依普利酮天然拮抗关系的结构呼应。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>🧠 难点解析</h4>
+  <p>本章贯穿的核心方法论是"甾体母核固定、取代基位置与氧化态决定激素类别及活性强弱"：雌烷(A环芳香化)→雌激素活性；雄烷(C19角甲基+C17β-OH)→雄激素活性；孕烷(C17乙酰基侧链)→孕激素活性；孕烷C11/C17/C21三位含氧→糖皮质激素活性；孕烷缺失C17羟基(仅C21含氧)→以盐皮质激素活性为主。理解了"骨架决定激素大类、取代基位置精细调节具体活性谱"这一框架，才能把雌/雄/孕/肾上腺皮质激素四大类繁多的代表药纳入统一逻辑记忆，而不是孤立背诵每个药名。</p>
+  <p>另一难点是"成酯/烷基化策略"在雌、雄、孕三类激素中反复出现且原理相通：C3或C17羟基成酯均为延长肌注后释放时间(链越长越慢)；C17α-炔基化(雌/孕激素)或C17α-甲基化(雄激素)均为阻断肝脏C17位氧化代谢、获得口服活性，但雄激素的甲基化策略额外带来肝毒性代价——这与第十二章双膀酸盐"中心碳/侧链修饰逐代提高活性"、磺脲类"苯环取代基增大逐代提高效价"的设计思路同属"骨架不变、局部官能团微调"的普遍药物化学范式，可前后呼应记忆。</p>
+</div>
+
+<!-- ============ 自测题 ============ -->
+<h2>自测题（20题）</h2>
+<p class="note">说明：先独立答题再看答案。</p>
+<ol class="quiz">
+  <li>米索前列醇相对天然PGE1在结构上的两处稳定化修饰是：
+    <div class="opts"><span>A. C1羧基甲酯化+C16甲基化</span><span>B. C15去羟基化+C1脱羧</span><span>C. 引入磺酰胺基</span><span>D. 五元环开环</span></div></li>
+  <li>前列地尔、地诺前列酮、卡前列素分别对应的天然前列腺素类型是：
+    <div class="opts"><span>A. 均为PGE2</span><span>B. PGE1、PGE2、PGF2α类似物</span><span>C. 均为TXA2</span><span>D. PGI2、PGE1、PGF2α</span></div></li>
+  <li>缩宫素属于哪一类激素结构：
+    <div class="opts"><span>A. 甾体激素</span><span>B. 9个氨基酸的环状多肽</span><span>C. 前列腺素衍生物</span><span>D. 非甾体雌激素</span></div></li>
+  <li>雌二醇A环芳香化对应的甾体母核名称是：
+    <div class="opts"><span>A. 雄烷</span><span>B. 孕烷</span><span>C. 雌烷</span><span>D. 胆烷</span></div></li>
+  <li>戊酸雌二醇相对苯甲酸雌二醇作用持续时间更长的原因是：
+    <div class="opts"><span>A. 成酯位置为C17且链长更长，释放更慢</span><span>B. 分子量更小</span><span>C. 含氟取代</span><span>D. 不经肝脏代谢</span></div></li>
+  <li>炔雌醇C17α引入乙炔基的主要意义是：
+    <div class="opts"><span>A. 增强解热作用</span><span>B. 阻断C17位肝脏氧化代谢，获得口服活性</span><span>C. 降低受体亲和力</span><span>D. 增加水溶性以便注射</span></div></li>
+  <li>己烯雌酚的结构特点及历史教训是：
+    <div class="opts"><span>A. 甾体结构，安全性良好</span><span>B. 非甾体二苯乙烯结构，曾致后代生殖系统肿瘤已淘汰</span><span>C. 多肽结构，半衰期短</span><span>D. 强效孕激素</span></div></li>
+  <li>他莫昔芬在乳腺与子宫内膜表现出的受体活性分别是：
+    <div class="opts"><span>A. 均为激动</span><span>B. 均为拮抗</span><span>C. 乳腺拮抗、子宫内膜部分激动</span><span>D. 乳腺激动、子宫内膜拮抗</span></div></li>
+  <li>氯米芬的临床用途及其受体作用部位是：
+    <div class="opts"><span>A. 乳腺癌治疗，乳腺组织拮抗ER</span><span>B. 诱导排卵，下丘脑-垂体拮抗ER负反馈</span><span>C. 骨质疏松治疗，骨组织激动ER</span><span>D. 避孕，子宫内膜拮抗</span></div></li>
+  <li>睾酮C17α引入甲基(甲睾酮)带来的双重影响是：
+    <div class="opts"><span>A. 获得口服活性但肝毒性风险增加</span><span>B. 失去全部活性</span><span>C. 仅能注射给药</span><span>D. 转化为雌激素</span></div></li>
+  <li>"19-去甲"睾酮衍生物(如苯丙酸诺龙)缺失的是哪个位置的取代基：
+    <div class="opts"><span>A. C17β-羟基</span><span>B. C19角甲基(A/B环交界)</span><span>C. C3酮基</span><span>D. C21羟基</span></div></li>
+  <li>氟他胺、比卡鲁胺作为非甾体抗雄激素的作用特点是：
+    <div class="opts"><span>A. 须先转化为甾体结构才能起效</span><span>B. 不依赖甾体骨架即可竭争性拮抗雄激素受体</span><span>C. 仅作用于5α-还原酶</span><span>D. 为雄激素受体激动剂</span></div></li>
+  <li>非那雄胺、度他雄胺的作用机制是：
+    <div class="opts"><span>A. 拮抗雄激素受体</span><span>B. 抑制5α-还原酶，阻断睾酮转化为双氢睾酮(DHT)</span><span>C. 激活ER</span><span>D. 抑制芳香化酶</span></div></li>
+  <li>黄体酮母核(孕烷)与雄烷母核的主要结构区别在于：
+    <div class="opts"><span>A. 孕烷C17侧链为乙酰基，雄烷C17为β-羟基</span><span>B. 孕烷无A/B/C/D四环</span><span>C. 孕烷A环芳香化</span><span>D. 二者完全相同</span></div></li>
+  <li>1956年Pincus首次避孕临床试验所用的复方组合是：
+    <div class="opts"><span>A. 炔诺孕酮+己烯雌酚</span><span>B. 黄体酮+雌三醇</span><span>C. 米非司酮+米索前列醇</span><span>D. 睾酮+炔雌醇</span></div></li>
+  <li>左炔诺孕酮相对炔诺酮的结构差异及活性变化是：
+    <div class="opts"><span>A. C13甲基替换为乙基，孕激素活性显著增强</span><span>B. 去除C17乙炔基，活性减弱</span><span>C. 引入C6氯代，无活性变化</span><span>D. 分子量不变、活性相同</span></div></li>
+  <li>米非司酮的作用机制及经典临床序贯用药方案是：
+    <div class="opts"><span>A. 拮抗雌激素受体，单独用于避孕</span><span>B. 竭争性拮抗孕激素受体，与米索前列醇序贯用于药物流产</span><span>C. 激活孕激素受体，用于保胎</span><span>D. 抑制5α-还原酶，用于脱发</span></div></li>
+  <li>"可的松"与"氢化可的松"活性关系的正确表述是：
+    <div class="opts"><span>A. 二者活性完全相同可互换</span><span>B. 可的松为C11酮基前体药，须经肝脏还原为氢化可的松才有活性</span><span>C. 氢化可的松是可的松的前体药</span><span>D. 二者均无糖皮质激素活性</span></div></li>
+  <li>11-去氧皮质酮缺失C11/C17羟基后表现出的活性特点是：
+    <div class="opts"><span>A. 糖皮质激素活性强，盐皮质激素活性弱</span><span>B. 糖皮质激素活性弱，盐皮质激素活性突出</span><span>C. 完全无活性</span><span>D. 转变为雄激素活性</span></div></li>
+  <li>地塞米松"C9α-氟+C16α-甲基"组合修饰设计的药理学意义是：
+    <div class="opts"><span>A. 单纯增加分子量</span><span>B. C9氟增强抗炎及钠潴留，C16甲基抵消钠潴留同时保留抗炎增强，实现活性与不良反应分离</span><span>C. 二者均降低抗炎活性</span><span>D. 仅影响溶解度，不影响活性</span></div></li>
+</ol>
+
+<h2>参考答案与解析</h2>
+<div class="answers">
+  <div><b>1. A</b>　米索前列醇C1羧基甲酯化、C16甲基化，二者共同提高代谢及化学稳定性。</div>
+  <div><b>2. B</b>　前列地尔即天然PGE1，地诺前列酮即天然PGE2，卡前列素为PGF2α的15-甲基化衍生物。</div>
+  <div><b>3. B</b>　缩宫素为9个氨基酸组成的环状多肽(含1对二硫键)。</div>
+  <div><b>4. C</b>　雌烷(estrane)母核A环芳香化，是雌激素活性的结构基础。</div>
+  <div><b>5. A</b>　戊酸雌二醇在C17成长链脂肪酸酯，链长且位置为C17，肌注后释放更慢、作用持续更久。</div>
+  <div><b>6. B</b>　C17α乙炔基阻断肝脏对C17位的氧化代谢，使炔雌醇获得口服活性。</div>
+  <div><b>7. B</b>　己烯雌酚为非甾体二苯乙烯结构，曾因致后代生殖系统肿瘤等严重不良反应被淘汰。</div>
+  <div><b>8. C</b>　他莫昔芬在乳腺组织表现ER拮抗作用(用于乳腺癌)，在子宫内膜表现部分激动作用(增加内膜癌风险)。</div>
+  <div><b>9. B</b>　氯米芬在下丘脑-垂体拮抗ER负反馈、促进促性腺激素释放，临床用于诱导排卵。</div>
+  <div><b>10. A</b>　C17α甲基化使甲睾酮获得口服活性，但17α-烷基化雄激素类肝毒性风险增加。</div>
+  <div><b>11. B</b>　"19-去甲"指C19角甲基(A/B环交界处)缺失，提高蛋白同化/雄激素化活性比值。</div>
+  <div><b>12. B</b>　非甾体抗雄激素不依赖甾体骨架相似性即可竭争性拮抗雄激素受体。</div>
+  <div><b>13. B</b>　非那雄胺、度他雄胺抑制5α-还原酶，阻断睾酮转化为活性更强的双氢睾酮(DHT)。</div>
+  <div><b>14. A</b>　孕烷母核C17侧链为乙酰基(-COCH3)，区别于雄烷母核的C17β-羟基。</div>
+  <div><b>15. A</b>　1956年Pincus用炔诺孕酮与己烯雌酚复方进行避孕临床试验并获得成功。</div>
+  <div><b>16. A</b>　左炔诺孕酮为炔诺酮C13甲基替换为乙基的衍生物，孕激素活性显著增强。</div>
+  <div><b>17. B</b>　米非司酮竭争性拮抗孕激素受体，与前列腺素类药物米索前列醇序贯使用是药物流产经典方案。</div>
+  <div><b>18. B</b>　可的松为C11酮基的糖皮质激素前体药，须经肝脏11β-羟基类固醇脱氢酶还原为氢化可的松才具活性。</div>
+  <div><b>19. B</b>　11-去氧皮质酮缺失C11/C17羟基，糖皮质激素活性很弱而盐皮质激素活性突出。</div>
+  <div><b>20. B</b>　C9α-氟增强抗炎及钠潴留活性，C16α-甲基抵消钠潴留增加同时保留抗炎增强，实现活性与不良反应分离的协同设计。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），线段交点为碳；本卡甾体结构均不标注立体化学，仅示平面连接关系，与全书惯例一致。本卡按《药物化学》第9版第十三章三节编排，前列腺素类（多手性中心环状结构）、肽类激素（多肽链）及部分复杂甾体衍生物（5α-还原酶抑制剂、环丙孕酮乙酸酯、米非司酮、去氧孕烯/孕三烯酮、地塞米松等含氟多取代皮质激素）因无网络核实未画出具体结构式，重点记忆其机制、构效关系与临床定位即可。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

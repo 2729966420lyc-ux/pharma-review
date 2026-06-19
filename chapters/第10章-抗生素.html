@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第十章 抗生素 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .textonly{border:1px dashed var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:#fafbfd;}
+  .textonly h4{margin:0 0 6px;color:#5b6470;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .t-info{background:var(--info-bg);color:var(--info-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第十章 · 抗生素</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Antibiotics</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材五节）：
+  <ol>
+    <li>第一节 <b>β-内酰胺类抗生素</b>——青霉素类、头孢菌素类、非经典β-内酰胺类</li>
+    <li>第二节 <b>四环素类抗生素</b></li>
+    <li>第三节 <b>氨基糖苷类抗生素</b></li>
+    <li>第四节 <b>大环内酯类抗生素</b></li>
+    <li>第五节 <b>氯霉素类抗生素</b></li>
+  </ol>
+  <span class="note">⚠ 第二、三、四节（四环素类/氨基糖苷类/大环内酯类）均为多环、多羟基、多立体中心的天然或半合成糖苷/大环内酯结构，因无网络核实，本卡<b>仅以文字记忆其结构特征与构效关系，不强行画出原子级结构式以避免画错</b>；第一节β-内酰胺类与第五节氯霉素类结构相对简单明确，均配有结构式。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 β-内酰胺类抗生素</h2>
+<p>共同机制：四元β-内酰胺环结构与细菌细胞壁合成所需的D-Ala-D-Ala末端结构相似，竭争性抑制转肽酶（青霉素结合蛋白PBP），阻断细胞壁交联合成而杀菌；β-内酰胺环也是其共同的过敏原结构基础。</p>
+
+<h3>一、青霉素类（Penicillins）</h3>
+<ul>
+  <li>母核为6-氨基青霉烷酸（6-APA），<b>[6]位酰胺侧链</b>决定抗菌谱/耐酸/耐酶，<b>[3]位羧基</b>影响成盐及溶解性。</li>
+  <li>天然青霉素（青霉素G）由产黄青霉发酵产生：抗革兰阳性菌强，但<b>不耐酸</b>（口服易被胃酸破坏）、<b>不耐酶</b>（易被β-内酰胺酶水解）、<b>易致过敏</b>（须皮试）。</li>
+  <li>半合成青霉素通过改造[6]位侧链解决上述缺陷：耐酸（苯氧基类）、耐酶（异噁唑基等大体积侧链屏蔽酶接近）、广谱（引入氨基/羟基增强革兰阴性菌穿透）、抗假单胞菌（引入羧基/酰脲基）。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">青霉素母核</div><div class="en">6-APA</div>
+    <div class="paper"><canvas data-smiles="CC1(C)SC2C(N)C(=O)N2C1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">[6]位NH₂为酰胺侧链连接点，[3]位为羧基</div></div>
+  <div class="mol"><div class="name">苄青霉素（青霉素G）</div><div class="en">Benzylpenicillin</div>
+    <div class="paper"><canvas data-smiles="CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">天然青霉素代表；不耐酸不耐酶易过敏</div></div>
+  <div class="mol"><div class="name">苯唑西林</div><div class="en">Oxacillin</div>
+    <div class="paper"><canvas data-smiles="CC1(C)SC2C(NC(=O)c3c(C)onc3-c3ccccc3)C(=O)N2C1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">异噁唑侧链体积大，耐青霉素酶</div></div>
+  <div class="mol"><div class="name">氨苄西林</div><div class="en">Ampicillin</div>
+    <div class="paper"><canvas data-smiles="CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">α-氨基增强革兰阴性菌穿透，广谱代表</div></div>
+  <div class="mol"><div class="name">阿莫西林</div><div class="en">Amoxicillin</div>
+    <div class="paper"><canvas data-smiles="CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">较氨苄西林多一对位羟基，口服吸收更佳</div></div>
+  <div class="mol"><div class="name">哌拉西林</div><div class="en">Piperacillin</div>
+    <div class="paper"><canvas data-smiles="CCN1CCN(C(=O)NC(c2ccccc2)C(=O)NC3C(=O)N4C(C(=O)O)C(C)(C)SC34)C(=O)C1=O" width="230" height="150"></canvas></div>
+    <div class="pt">哌嗪二酮酰脲侧链，抗假单胞菌</div></div>
+</div>
+
+<h3>二、头孢菌素类（Cephalosporins）</h3>
+<ul>
+  <li>母核为7-氨基头孢烷酸（7-ACA），来自天然头孢菌素C水解产物；<b>[7]位酰胺侧链</b>与青霉素[6]位地位相同（决定抗菌谱），<b>[3]位取代基</b>影响药代动力学，比青霉素多一个环上双键，相对更耐酸耐酶。</li>
+  <li>按发现先后及抗菌谱分一、二、三、四代：代数升高总体趋势为<b>革兰阴性菌活性增强、革兰阳性菌活性相对减弱</b>；三代可透过血脑屏障（如头孢噫肟），三代头孢他啶抗铜绿假单胞菌最强。</li>
+  <li>[7]位侧链引入<b>甲氧亚胺基（顺式）</b>是二、三代头孢提高对β-内酰胺酶稳定性的共同结构特征。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">头孢菌素母核</div><div class="en">7-ACA</div>
+    <div class="paper"><canvas data-smiles="CC1=C(N2C(=O)C(N)C2SC1)C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">[7]位NH₂为侧链连接点，[3]位甲基可被取代</div></div>
+  <div class="mol"><div class="name">头孢氨苄（一代）</div><div class="en">Cephalexin</div>
+    <div class="paper"><canvas data-smiles="CC1=C(N2C(=O)C(NC(=O)C(N)c3ccccc3)C2SC1)C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">侧链同氨苄西林，可口服，以阳性菌为主</div></div>
+  <div class="mol"><div class="name">头孢呋辛（二代）</div><div class="en">Cefuroxime</div>
+    <div class="paper"><canvas data-smiles="NC(=O)OCC1=C(N2C(=O)C(NC(=O)/C(=N\OC)c3ccco3)C2SC1)C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">甲氧亚胺基（顺式），对β-内酰胺酶稳定</div></div>
+  <div class="mol"><div class="name">头孢噫肟（三代）</div><div class="en">Cefotaxime</div>
+    <div class="paper"><canvas data-smiles="CC(=O)OCC1=C(N2C(=O)C(NC(=O)/C(=N\OC)c3csc(N)n3)C2SC1)C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">2-氨基噻唑基+甲氧亚胺基；可透血脑屏障</div></div>
+</div>
+
+<h3>三、非经典β-内酰胺类抗生素</h3>
+<ul>
+  <li>克拉维酸、舒巴坦本身抗菌活性很弱，但能与细菌β-内酰胺酶活性中心丝氨酸不可逆结合（自杀性抑制），与青霉素类复方使用以保护其不被酶水解（如阿莫西林克拉维酸钾）。</li>
+  <li>氨曲南是唯一的单环β-内酰胺类（monobactam），N1磺酸基取代了二环结构的稳定作用；仅对革兰阴性菌有效，<b>与青霉素/头孢菌素无交叉过敏</b>，可用于青霉素过敏患者。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">克拉维酸</div><div class="en">Clavulanic acid</div>
+    <div class="paper"><canvas data-smiles="OC(=O)C1N2C(=O)CC2OC1=CCO" width="230" height="150"></canvas></div>
+    <div class="pt">氧青霉烷结构，β-内酰胺酶抑制剂</div></div>
+  <div class="mol"><div class="name">舒巴坦</div><div class="en">Sulbactam</div>
+    <div class="paper"><canvas data-smiles="CC1(C)S(=O)(=O)C2CC(=O)N2C1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">青霉烷酸砜类酶抑制剂，常与氨苄西林复方</div></div>
+  <div class="mol"><div class="name">氨曲南</div><div class="en">Aztreonam</div>
+    <div class="paper"><canvas data-smiles="CC1N(S(=O)(=O)O)C(=O)C1NC(=O)/C(=N\OC(C)(C)C(=O)O)c1nc(N)cs1" width="230" height="150"></canvas></div>
+    <div class="pt">唯一单环β-内酰胺类，与青霉素无交叉过敏</div></div>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 四环素类抗生素</h2>
+<span class="tag t-info">结构复杂仅文字记忆</span>
+<div class="textonly">
+  <h4>四环素 / 土霉素 / 金霉素 / 多西环素 / 米诺环素</h4>
+  <ul>
+    <li>母核为四个线性融合六元环（A、B、C、D环）的氢化并四苯结构。A环的[C1]-[C2]-[C3]烯醇化三酰基/酰胺体系、[C4]二甲氨基，连同邻近多个羰基/羟基共同构成与Ca²⁺/Mg²⁺等金属离子螫合的活性中心。</li>
+    <li><b>[C4]位二甲氨基</b>在酸性条件下易发生构型转化（4-epi-四环素），活性显著下降；<b>[C6]位羟基</b>在酸性条件下易脱水生成脱水四环素，毒性增加且活性丧失——多西环素、米诺环素通过去除/改造[C6]位羟基提高稳定性与半衰期。</li>
+    <li>因可螫合金属离子，本类药物可与体内Ca²⁺结合沉积于骨骼牙齿，致儿童<b>牙齿黄染</b>及骨发育抑制——<b>8岁以下儿童及孕妇禁用</b>；同一机制也是其与含钙/镁/铁制剂、奶制品同服降低吸收的原因。</li>
+    <li>天然四环素（四环素/土霉素/金霉素）抗菌谱广（革兰阳性、阴性菌、立克次体、支原体、衣原体均有效），但口服吸收一般、半衰期短；半合成的多西环素、米诺环素脂溶性更高，吸收好、半衰期长，是目前临床主流。</li>
+  </ul>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 氨基糖苷类抗生素</h2>
+<span class="tag t-info">结构复杂仅文字记忆</span>
+<div class="textonly">
+  <h4>链霉素 / 庆大霉素 / 卡那霉素 / 阿米卡星</h4>
+  <ul>
+    <li>由氨基环醇（链霉胍醇/2-脱氧链霉胍）与一至多个氨基糖经苷键连接而成，分子中多个氨基（胺基/胍基）在生理pH下高度质子化带正电（多阳离子）。</li>
+    <li>依靠静电作用强力结合细菌核糖体<b>30S亚基16S rRNA</b>，使mRNA密码子被错误识读、抑制蛋白质合成起始并损伤细菌膜——是少数能直接杀菌（不依赖细菌分裂）的蛋白质合成抑制剂，对静止期细菌也有效（浓度依赖性杀菌）。</li>
+    <li>共同的剂量限制性毒性为<b>耳毒性</b>（损伤内耳毛细胞，不可逆）和<b>肾毒性</b>（近曲小管蓄积），临床需监测血药浓度及听力/肾功能。</li>
+    <li>链霉素最早应用、曾为抗结核一线药，因耳毒性突出现少用；庆大霉素、卡那霉素抗菌谱更广；<b>阿米卡星[1]位氨基经酰化（1-N-酰化）</b>后空间屏蔽细菌氨基糖苷修饰酶作用位点，对多数耐药菌仍有效，抗菌谱最广（经典考点）。</li>
+  </ul>
+</div>
+
+<!-- ============ 第四节 ============ -->
+<h2>第四节 大环内酯类抗生素</h2>
+<span class="tag t-info">结构复杂仅文字记忆</span>
+<div class="textonly">
+  <h4>红霉素 / 克拉霉素 / 阿奇霉素 / 罗红霉素</h4>
+  <ul>
+    <li>以12~16元大环内酯（macrolactone）为母核、环上连接一至两个氨基糖/中性糖，按环原子数分<b>14元环</b>（红霉素类）、<b>15元环</b>（阿奇霉素，氮杂内酯azalide）、<b>16元环</b>（螺旋霉素类）。</li>
+    <li>通过结合核糖体<b>50S亚基</b>、阻断肽链延伸中的转位（translocation）反应而抑制蛋白质合成，为快速抑菌剂（高浓度可杀菌），主要用于革兰阳性菌及支原体/衣原体/军团菌等非典型病原体。</li>
+    <li><b>红霉素酸不稳定性</b>的结构基础：[C6]-羟基酸催化下进攻[C9]酮基形成半缩酮，[C12]-羟基继续进攻形成螺缩酮，使分子失活并刺激胃肠蠕动（胃肠道不良反应）。</li>
+    <li>克拉霉素将[C6]-羟基甲基化（6-OCH₃），阻断该分子内成酮反应，提高酸稳定性与口服生物利用度；阿奇霉素经Beckmann重排在[C9a]插入氮原子形成15元氮杂内酯，半衰期长（可一日一次/3日疗程）；罗红霉素将[C9]酮基改为甲氧亚胺肟醚，同样提高酸稳定性。</li>
+  </ul>
+</div>
+
+<!-- ============ 第五节 ============ -->
+<h2>第五节 氯霉素类抗生素</h2>
+<p>共同机制：结合核糖体50S亚基肽酰转移酶，抑制蛋白质合成（抑菌）。</p>
+<ul>
+  <li>分子有2个手性中心，理论上4个立体异构体，<b>仅D-苏式（D-threo）构型有抗菌活性</b>，其余三种基本无效——立体化学与药效关系的经典考点。</li>
+  <li>分子中的二氯乙酰胺基是与肽酰转移酶结合的关键药效结构；苯环对位的硝基可在体内被肠道菌群还原为有毒芳香胺代谢物，是其严重不良反应的结构基础。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">氯霉素母核</div><div class="en">骨架</div>
+    <div class="paper"><canvas data-smiles="O=C(C(Cl)Cl)NC(CO)C(O)c1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">对位取代苯丙二醇二氯乙酰胺骨架</div></div>
+  <div class="mol"><div class="name">氯霉素</div><div class="en">Chloramphenicol</div>
+    <div class="paper"><canvas data-smiles="O=C(C(Cl)Cl)NC(CO)C(O)c1ccc([N+](=O)[O-])cc1" width="230" height="150"></canvas></div>
+    <div class="pt">对位硝基苯；严重不良反应为再生障碍性贫血、新生儿灰婴综合征</div></div>
+  <div class="mol"><div class="name">甲砜霉素</div><div class="en">Thiamphenicol</div>
+    <div class="paper"><canvas data-smiles="O=C(C(Cl)Cl)NC(CO)C(O)c1ccc(S(C)(=O)=O)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">甲基磺酰基代替硝基，骨髓抑制风险显著降低</div></div>
+</div>
+
+<!-- ============ 易考点/易错点/难点 ============ -->
+<div class="box exam">
+  <h4>📌 易考点</h4>
+  <ul>
+    <li>青霉素[6]位/头孢菌素[7]位酰胺侧链是决定抗菌谱、耐酸性、耐酶性的核心结构变量；[3]位羧基/取代基主要影响成盐溶解性与药代动力学。</li>
+    <li>苯唑西林靠异噁唑大体积侧链耐酶；氨苄西林/阿莫西林靠α-氨基/对羟基广谱；哌拉西林靠酰脲基抗假单胞菌——侧链结构与抗菌谱的对应关系是高频考点。</li>
+    <li>头孢菌素代数与抗菌谱的总体趋势：代数升高，阴性菌活性增强、阳性菌活性相对减弱；三代头孢可透过血脑屏障。</li>
+    <li>氨曲南是唯一单环β-内酰胺类，与青霉素/头孢无交叉过敏，可用于青霉素过敏患者治疗革兰阴性菌感染。</li>
+    <li>四环素[C4]位差向异构化、[C6]位脱水是其酸降解失活的两条经典途径；金属螫合致儿童牙齿黄染/骨发育抑制是其禁忌核心考点。</li>
+    <li>阿米卡星1-N-酰化抗多数氨基糖苷修饰酶，是抗菌谱最广的氨基糖苷类；氨基糖苷类共同的剂量限制性毒性为耳毒性+肾毒性。</li>
+    <li>红霉素酸降解机制（C6-OH进攻C9酮基→半缩酮→C12-OH进一步成螺缩酮）及克拉霉素/阿奇霉素的结构改造逻辑（6-OMe封闭/15元氮杂内酯）。</li>
+    <li>氯霉素仅D-苏式构型有效，对位硝基苯被肠道菌群还原产生毒性代谢物，致再生障碍性贫血及新生儿灰婴综合征。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点</h4>
+  <ul>
+    <li>青霉素与头孢菌素位号容易混淆：青霉素决定抗菌谱的侧链在<b>[6]位</b>，头孢菌素在<b>[7]位</b>，二者地位相同但编号不同。</li>
+    <li>头孢菌素与青霉素并非零交叉过敏——青霉素过敏者使用头孢菌素仍有部分交叉过敏风险（仅氨曲南与青霉素无交叉过敏）。</li>
+    <li>克拉维酸/舒巴坦本身几乎无抗菌活性，是不可逆的β-内酰胺酶"自杀性抑制剂"而非传统抑菌/杀菌药，不可单用。</li>
+    <li>氯霉素与甲砜霉素的区别仅在硝基→甲基磺酰基，但安全性显著不同（甲砜霉素无硝基还原致再障风险）；不要把两者混为同一致病机制。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>🧠 难点解析</h4>
+  <p>本章五类抗生素的作用机制可按"细胞壁合成抑制 vs 蛋白质合成抑制"分为两大阵营：β-内酰胺类（青霉素/头孢菌素/非经典β-内酰胺）通过模拟D-Ala-D-Ala结构竭争性抑制转肽酶，作用于<b>细胞壁合成</b>，对增殖期细菌效果最佳（静止期细菌细胞壁合成弱，疗效下降）；四环素类、氨基糖苷类、大环内酯类、氯霉素类均作用于<b>细菌核糖体</b>抑制蛋白质合成，但结合位点不同（四环素/氨基糖苷结合30S小亚基，大环内酯/氯霉素结合50S大亚基），且氨基糖苷类是其中唯一能直接杀菌的蛋白质合成抑制剂（因其多阳离子结构对菌体膜也有非特异性损伤作用，而非单纯抑制翻译）。</p>
+  <p>另一组易混淆的难点是"分子内可逆环化失活"现象：四环素[C4]差向异构化、红霉素[C6]-OH/[C9]酮基成缩酮，本质都是分子内羟基对邻近羰基/胺基的亲核进攻所致的可逆构型转化或环化，在酸性环境（如口服后胃酸）下尤为显著；半合成药物的结构改造思路高度一致——都是通过化学修饰（甲基化、酰化、环大小改变）"封闭"该反应活性羟基或基团，从而提高酸稳定性、生物利用度与半衰期，这一设计逻辑可与第九章烷化剂前药"系统失活+局部活化"的策略相呼应，体现药物化学"先找失活机制、再针对性修饰"的共同方法论。</p>
+</div>
+
+<!-- ============ 自测题 ============ -->
+<h2>自测题（17题）</h2>
+<p class="note">说明：先独立答题再看答案。</p>
+<ol class="quiz">
+  <li>青霉素决定抗菌谱、耐酸耐酶性的关键侧链位于：
+    <div class="opts"><span>A. [3]位</span><span>B. [5]位</span><span>C. [6]位</span><span>D. [7]位</span></div></li>
+  <li>头孢菌素中与青霉素[6]位地位相同的位置是：
+    <div class="opts"><span>A. [3]位</span><span>B. [4]位</span><span>C. [6]位</span><span>D. [7]位</span></div></li>
+  <li>苯唑西林耐青霉素酶的结构基础是：
+    <div class="opts"><span>A. 引入羧基</span><span>B. 体积较大的异噁唑侧链空间屏蔽</span><span>C. 引入氨基</span><span>D. 苯氧基取代</span></div></li>
+  <li>下列哪个药物口服吸收最好、属于广谱青霉素：
+    <div class="opts"><span>A. 青霉素G</span><span>B. 阿莫西林</span><span>C. 苯唑西林</span><span>D. 哌拉西林</span></div></li>
+  <li>下列哪种抗生素与青霉素/头孢菌素无交叉过敏，可用于青霉素过敏患者：
+    <div class="opts"><span>A. 头孢噫肟</span><span>B. 氨曲南</span><span>C. 苯唑西林</span><span>D. 阿莫西林</span></div></li>
+  <li>克拉维酸的主要药理学特点是：
+    <div class="opts"><span>A. 强效抗菌</span><span>B. 不可逆抑制β-内酰胺酶</span><span>C. 抑制细菌蛋白质合成</span><span>D. 抗病毒</span></div></li>
+  <li>头孢菌素代数升高的总体抗菌谱变化趋势是：
+    <div class="opts"><span>A. 阳性菌增强，阴性菌减弱</span><span>B. 阴性菌增强，阳性菌相对减弱</span><span>C. 两者同时增强</span><span>D. 两者同时减弱</span></div></li>
+  <li>四环素类禁用于8岁以下儿童的主要原因是：
+    <div class="opts"><span>A. 肝毒性</span><span>B. 与钙螫合致牙齿黄染及骨发育抑制</span><span>C. 耳毒性</span><span>D. 致畸</span></div></li>
+  <li>四环素分子在酸性条件下发生构型转化、活性下降的位置是：
+    <div class="opts"><span>A. [C4]</span><span>B. [C6]</span><span>C. [C9]</span><span>D. [C12]</span></div></li>
+  <li>氨基糖苷类抗生素的共同剂量限制性毒性是：
+    <div class="opts"><span>A. 肝毒性+骨髓抑制</span><span>B. 耳毒性+肾毒性</span><span>C. 心脏毒性+皮疹</span><span>D. 光敏+牙齿黄染</span></div></li>
+  <li>阿米卡星抗菌谱最广的结构基础是：
+    <div class="opts"><span>A. 6-OCH₃</span><span>B. 1-N-酰化抗修饰酶</span><span>C. 15元氮杂内酯</span><span>D. 异噁唑侧链</span></div></li>
+  <li>红霉素口服易失活、胃肠道反应明显的结构基础是：
+    <div class="opts"><span>A. 对位硝基苯被还原</span><span>B. C6/C12-OH酸催化分子内成缩酮</span><span>C. β-内酰胺环水解</span><span>D. 4位差向异构化</span></div></li>
+  <li>阿奇霉素相对红霉素的结构改造是：
+    <div class="opts"><span>A. 6-OH甲基化</span><span>B. 9位酮基改为甲氧亚胺基</span><span>C. Beckmann重排插入氮原子形成15元氮杂内酯</span><span>D. 16元环扩大</span></div></li>
+  <li>氯霉素仅哪种立体构型有抗菌活性：
+    <div class="opts"><span>A. L-苏式</span><span>B. D-苏式</span><span>C. D-红式</span><span>D. L-红式</span></div></li>
+  <li>氯霉素引起新生儿灰婴综合征的原因是：
+    <div class="opts"><span>A. 肾排泄过快</span><span>B. 新生儿肝脏葡糖醛酸结合能力不足致药物蓄积</span><span>C. 过敏反应</span><span>D. 耳毒性</span></div></li>
+  <li>甲砜霉素相对氯霉素更安全的结构原因是：
+    <div class="opts"><span>A. 去除二氯乙酰胺基</span><span>B. 甲基磺酰基取代硝基，避免硝基还原毒性</span><span>C. 改变立体构型</span><span>D. 引入羧基</span></div></li>
+  <li>β-内酰胺类抗生素与氨基糖苷类抗生素作用机制的根本区别是：
+    <div class="opts"><span>A. 前者抑制细胞壁合成，后者抑制蛋白质合成</span><span>B. 两者都抑制蛋白质合成</span><span>C. 两者都抑制细胞壁合成</span><span>D. 前者抑制DNA合成</span></div></li>
+</ol>
+
+<h2>参考答案与解析</h2>
+<div class="answers">
+  <div><b>1. C</b>　青霉素[6]位酰胺侧链决定抗菌谱、耐酸耐酶性。</div>
+  <div><b>2. D</b>　头孢菌素[7]位与青霉素[6]位地位相同。</div>
+  <div><b>3. B</b>　异噁唑环体积大，空间屏蔽β-内酰胺环不被酶接近。</div>
+  <div><b>4. B</b>　阿莫西林对位羟基使口服吸收率显著优于氨苄西林等。</div>
+  <div><b>5. B</b>　氨曲南是唯一单环β-内酰胺类，与青霉素/头孢无交叉过敏。</div>
+  <div><b>6. B</b>　克拉维酸与β-内酰胺酶活性中心丝氨酸不可逆结合（自杀性抑制）。</div>
+  <div><b>7. B</b>　代数升高，阴性菌活性增强、阳性菌活性相对减弱。</div>
+  <div><b>8. B</b>　螫合钙离子沉积牙齿骨骼，致牙齿黄染及骨发育抑制。</div>
+  <div><b>9. A</b>　[C4]位二甲氨基酸性条件下差向异构化失活。</div>
+  <div><b>10. B</b>　氨基糖苷类共同毒性为耳毒性（不可逆）及肾毒性。</div>
+  <div><b>11. B</b>　1-N-酰化屏蔽细菌氨基糖苷修饰酶作用位点。</div>
+  <div><b>12. B</b>　C6-OH进攻C9酮基成半缩酮，C12-OH再成螺缩酮失活。</div>
+  <div><b>13. C</b>　Beckmann重排在9a位插入氮原子，形成15元氮杂内酯（azalide）。</div>
+  <div><b>14. B</b>　仅D-苏式（D-threo）构型具有抗菌活性。</div>
+  <div><b>15. B</b>　新生儿肝脏葡糖醛酸结合能力不足，药物蓄积致循环衰竭（灰婴综合征）。</div>
+  <div><b>16. B</b>　甲基磺酰基替代硝基，避免硝基在体内还原产生毒性芳香胺代谢物。</div>
+  <div><b>17. A</b>　β-内酰胺类作用于细胞壁合成（转肽酶），氨基糖苷/大环内酯/四环素/氯霉素作用于核糖体蛋白质合成。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），线段交点为碳。本卡按《药物化学》第9版第十章五节编排，第二、三、四节（四环素类/氨基糖苷类/大环内酯类）因结构复杂（多环糖苷/大环内酯）未画出具体结构式，重点记忆机制、构效关系与特征性毒性即可。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

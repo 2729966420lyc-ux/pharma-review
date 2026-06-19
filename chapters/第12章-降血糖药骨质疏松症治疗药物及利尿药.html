@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第十二章 降血糖药、骨质疏松症治疗药物及利尿药 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .textonly{border:1px dashed var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:#fafbfd;}
+  .textonly h4{margin:0 0 6px;color:#5b6470;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .t-info{background:var(--info-bg);color:var(--info-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第十二章 · 降血糖药、骨质疏松症治疗药物及利尿药</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Antidiabetics, Anti-osteoporosis Drugs &amp; Diuretics</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材三节13小节）：
+  <ol>
+    <li>第一节 <b>降血糖药</b>——胰岛素及其类似物、胰岛素分泌促进剂(磺脲类/格列奈类)、胰岛素增敏剂(TZD类/双胍类)、α-葡萄糖苷酶抑制剂、DPP-4抑制剂、SGLT2抑制剂（共6小节）</li>
+    <li>第二节 <b>骨质疏松症治疗药物</b>——骨吸收抑制剂(双膀酸盐类/降钙素/SERM)、骨形成促进剂(甲状旁腺素类)（共2小节）</li>
+    <li>第三节 <b>利尿药</b>——碳酸酐酶抑制剂、Na⁺-Cl⁻协转运抑制剂(噻嗪类)、Na⁺-K⁺-2Cl⁻协转运抑制剂(袢利尿药)、肾小管Na⁺通道阻滞剂(保钾利尿药)、盐皮质激素受体拮抗剂（共5小节）</li>
+  </ol>
+  <span class="note">⚠ 本章涉及的多肽类激素（胰岛素及其类似物、降钙素、甲状旁腺素/特立帕肽）、复杂寡糖/糖苷类（阿卡波糖、伏格列波糖、米格列醇、SGLT2抑制剂、DPP-4抑制剂）及多环甾体类（雷洛昔芬、巴多昔芬、螺内酯、依普利酮）因结构复杂或无网络核实，<b>本卡延续前几章策略，仅以文字记忆描述其结构特征与构效关系，不强行画出原子级结构式</b>（甾体核心将在第十三章激素类药物中系统讲解）；其余结构相对简单明确的代表药均配有结构式。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 降血糖药</h2>
+<h3>一、胰岛素及其类似物</h3>
+<div class="textonly">
+  <h4 class="t-info">胰岛素及基因重组类似物<span class="tag t-info">多肽，仅文字记忆</span></h4>
+  <ul>
+    <li>胰岛素为A链(21个氨基酸)、B链(30个氨基酸)经2对链间二硫键及A链内1对链内二硫键交联组成的51个氨基酸多肽激素，结合胰岛素受体促进葡萄糖摄取利用、抑制糖原分解及糖异生。</li>
+    <li>门冬胰岛素、赖谷胰岛素（B28位氨基酸替换）为<b>速效</b>类似物，皮下注射后迅速解聚为单体快速吸收，餐时注射；甘精胰岛素（A21位替换+B链末端加2个精氨酸）、地特胰岛素（B29位连接十四酸侧链促白蛋白结合）为<b>长效</b>类似物，缓慢吸收提供基础血糖控制——"改变B链末端氨基酸序列即可大幅改变起效时间"是经典考点。</li>
+    <li>低血糖反应为最常见、最重要的不良反应，需鉴别"黎明现象"与"苏木杰效应"。</li>
+  </ul>
+</div>
+
+<h3>二、胰岛素分泌促进剂</h3>
+<p><b>(一)磺脲类</b>：与胰岛β细胞膜KATP通道的磺脲受体(SUR1)结合，阻断K⁺外流致细胞膜去极化、促进Ca²⁺通道开放及胰岛素释放（需患者尚有一定β细胞功能储备）。</p>
+<ul>
+  <li>第一代（甲苯磺丁脲、氯磺丙脲）效价低，现已少用；第二代（格列本脲、格列吡嗪、格列齐特）苯环取代基增大、效价提高百倍；第三代（格列美脲）兼具促泌+胰外增敏双重作用，每日一次给药。</li>
+  <li>格列本脲半衰期长、活性代谢物经肾排出，老年人/肾功能不全者低血糖风险高且持续久——经典易考点。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">磺脲类母核</div><div class="en">骨架</div>
+    <div class="paper"><canvas data-smiles="Cc1ccc(cc1)S(=O)(=O)NC(=O)NC" width="230" height="150"></canvas></div>
+    <div class="pt">芳基磺酰脲，脲基(-NH-CO-NH-)为活性必需基团</div></div>
+  <div class="mol"><div class="name">甲苯磺丁脲</div><div class="en">Tolbutamide</div>
+    <div class="paper"><canvas data-smiles="CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">第一代，效价低、半衰期短，已少用</div></div>
+  <div class="mol"><div class="name">格列本脲(优降糖)</div><div class="en">Glibenclamide</div>
+    <div class="paper"><canvas data-smiles="COc1ccc(Cl)cc1C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1" width="230" height="150"></canvas></div>
+    <div class="pt">第二代代表，效价高但低血糖风险高、持续久</div></div>
+  <div class="mol"><div class="name">格列美脲</div><div class="en">Glimepiride</div>
+    <div class="paper"><canvas data-smiles="CCC1=C(C)C(=O)N(C1)C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCC(C)CC1" width="230" height="150"></canvas></div>
+    <div class="pt">第三代，促泌+增敏双重作用，每日一次</div></div>
+</div>
+<p><b>(二)格列奈类</b>：非磺脲结构，作用于SUR1不同结合位点，起效更快、作用时间更短，专门降低餐后血糖峰值，需餐前服用、不进餐不服。</p>
+<div class="grid">
+  <div class="mol"><div class="name">那格列奈</div><div class="en">Nateglinide</div>
+    <div class="paper"><canvas data-smiles="CC(C)C1CCC(CC1)C(=O)NC(Cc1ccccc1)C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">D-苯丙氨酸衍生物，起效快、专降餐后血糖</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">瑞格列奈<span class="tag t-info">侧链结构较复杂，仅文字记忆</span></h4>
+  <ul><li>同类格列奈类，作用机制与那格列奈相同，起效更快、作用时间略长，侧链含苯甲酸衍生物结构未画出。</li></ul>
+</div>
+
+<h3>三、胰岛素增敏剂</h3>
+<p><b>(一)噻唑烷二酮类(TZD)</b>：激活PPARγ核受体，促进脂肪细胞分化及葡萄糖转运体表达，改善外周组织胰岛素敏感性，起效慢、不直接刺激胰岛素分泌、单用不致低血糖。</p>
+<div class="grid">
+  <div class="mol"><div class="name">TZD母核</div><div class="en">骨架</div>
+    <div class="paper"><canvas data-smiles="O=C1NC(=O)SC1Cc1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">噻唑烷二酮环，PPARγ激动剂药效基团</div></div>
+  <div class="mol"><div class="name">罗格列酮</div><div class="en">Rosiglitazone</div>
+    <div class="paper"><canvas data-smiles="O=C1NC(=O)SC1Cc1ccc(OCCN(C)c2ccccn2)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">PPARγ激动剂，心血管安全性争议致处方受限</div></div>
+  <div class="mol"><div class="name">吡格列酮</div><div class="en">Pioglitazone</div>
+    <div class="paper"><canvas data-smiles="O=C1NC(=O)SC1Cc1ccc(OCCc2ccc(CC)cn2)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">同类PPARγ激动剂，体液潴留/骨折风险需关注</div></div>
+</div>
+<p><b>(二)双胍类</b>：不经PPARγ途径，主要抑制肝糖原异生、增加外周组织葡萄糖利用，几乎不刺激胰岛素分泌。</p>
+<div class="grid">
+  <div class="mol"><div class="name">二甲双胍</div><div class="en">Metformin</div>
+    <div class="paper"><canvas data-smiles="CN(C)C(=N)NC(=N)N" width="230" height="150"></canvas></div>
+    <div class="pt">2型糖尿病一线首选，不致低血糖；肾功能不全者蓄积可致乳酸酸中毒</div></div>
+</div>
+
+<h3>四、α-葡萄糖苷酶抑制剂</h3>
+<div class="textonly">
+  <h4 class="t-info">阿卡波糖、伏格列波糖、米格列醇<span class="tag t-info">寡糖/糖苷结构，仅文字记忆</span></h4>
+  <ul>
+    <li>竭争性抑制小肠刷状缘α-葡萄糖苷酶，延缓淀粉/双糖分解为单糖速度，降低餐后血糖峰值，需第一口饭嚼服；特征不良反应为腹胀/腹泻/排气增多（结肠细菌发酵未消化糖类产气）。</li>
+    <li>若发生低血糖须用<b>葡萄糖</b>纠正（蔗糖/淀粉类食物因吸收延缓纠正效果差）——经典用药指导考点。</li>
+  </ul>
+</div>
+
+<h3>五、DPP-4抑制剂　六、SGLT2抑制剂</h3>
+<div class="textonly">
+  <h4 class="t-info">西格列汀、维格列汀（DPP-4抑制剂）<span class="tag t-info">含氮杂环复杂，仅文字记忆</span></h4>
+  <ul><li>抑制二肽基肽酶-4，减少GLP-1降解、提高GLP-1水平，葡萄糖依赖性促进胰岛素分泌、抑制胰高血糖素分泌，低血糖风险低、不增重。</li></ul>
+</div>
+<div class="textonly">
+  <h4 class="t-info">达格列净、卡格列净、恩格列净（SGLT2抑制剂）<span class="tag t-info">C-芳基葡萄糖苷结构，仅文字记忆</span></h4>
+  <ul>
+    <li>抑制肾近曲小管SGLT2，减少葡萄糖重吸收、促进尿糖排出，不依赖胰岛素，兼有减重、降压及心肾保护获益。</li>
+    <li>特征不良反应：泌尿生殖道感染（尿糖增多利于病原繁殖）、罕见正常血糖性酮症酸中毒。</li>
+  </ul>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 骨质疏松症治疗药物</h2>
+<h3>一、骨吸收抑制剂</h3>
+<p><b>(一)双膀酸盐类</b>：P-C-P骨架（区别于天然焦磷酸的P-O-P）不被磷酸酶水解，对骨矿化羟磷灰石有高亲和力，长期稳定蓄积骨基质发挥持久抗骨吸收作用。</p>
+<ul>
+  <li>中心碳引入羟基（依替膦酸、阿仑膦酸）增强对羟磷灰石亲和力；侧链引入氨基（阿仑膦酸的氨丙基）可进一步增强活性百倍至千倍——从第一代(氯屈膦酸，无羟基无氨基，活性最弱)到第三代(含氮)的构效演变是核心考点。</li>
+  <li>口服生物利用度普遍&lt;1%，与食物/钙剂同服螫合后吸收几乎为零，须<b>晨起空腹、大量白水送服、保持直立30分钟以上</b>（防食管炎/食管溃疡）；长期使用需警惕颌骨坏死及非典型股骨骨折。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">双膀酸盐母核</div><div class="en">骨架</div>
+    <div class="paper"><canvas data-smiles="OC(P(=O)(O)O)P(=O)(O)O" width="230" height="150"></canvas></div>
+    <div class="pt">中心C连2个磷酸基(P-C-P)，不被磷酸酶水解</div></div>
+  <div class="mol"><div class="name">氯屈膦酸</div><div class="en">Clodronate</div>
+    <div class="paper"><canvas data-smiles="OP(=O)(O)C(Cl)(Cl)P(=O)(O)O" width="230" height="150"></canvas></div>
+    <div class="pt">第一代，中心C无羟基，活性最弱</div></div>
+  <div class="mol"><div class="name">依替膦酸</div><div class="en">Etidronate</div>
+    <div class="paper"><canvas data-smiles="CC(O)(P(=O)(O)O)P(=O)(O)O" width="230" height="150"></canvas></div>
+    <div class="pt">第二代，引入羟基增强活性</div></div>
+  <div class="mol"><div class="name">阿仑膦酸(钠)</div><div class="en">Alendronate</div>
+    <div class="paper"><canvas data-smiles="NCCCC(O)(P(=O)(O)O)P(=O)(O)O" width="230" height="150"></canvas></div>
+    <div class="pt">第三代含氨基，活性提高百倍以上，每周一次口服</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">降钙素、雷洛昔芬/巴多昔芬(SERM)<span class="tag t-info">肽链/多环结构，仅文字记忆</span></h4>
+  <ul>
+    <li>降钙素为32个氨基酸多肽，直接抑制破骨细胞活性，兼中枢镇痛作用（用于骨质疏松性骨痛）。</li>
+    <li>选择性雌激素受体调节剂(SERM)在骨组织表现雌激素受体激动作用(抑制骨吸收)，在乳腺/子宫组织表现拮抗作用(不增加乳腺癌/子宫内膜癌风险)——"组织选择性"雌激素调节经典代表，但增加静脉血栓栓塞风险。</li>
+  </ul>
+</div>
+
+<h3>二、骨形成促进剂</h3>
+<div class="textonly">
+  <h4 class="t-info">甲状旁腺素(PTH)/特立帕肽<span class="tag t-info">多肽，仅文字记忆</span></h4>
+  <ul>
+    <li>特立帕肽为重组人PTH 1-34活性片段，<b>间歇性</b>(每日一次皮下注射)给药主要激活成骨细胞、促进新骨形成；<b>持续</b>给药则反而促进骨吸收——"间歇促成骨、持续促破骨"是经典悖论考点。</li>
+    <li>用于骨折风险极高的重度骨质疏松，疗程通常限2年内（动物实验提示长期骨肉瘤风险）。</li>
+  </ul>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 利尿药</h2>
+<h3>一、碳酸酐酶抑制剂</h3>
+<ul>
+  <li>乙酰唑胺抑制肾近曲小管碳酸酐酶，减少H⁺生成、间接减少HCO₃⁻重吸收，利尿作用弱，现已少作利尿药使用，主要用于<b>青光眼</b>降眼压及急性高山病预防——"适应证已转移"经典考点；含游离磺酰胺基，对磺胺过敏者交叉过敏需警惕。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">乙酰唑胺</div><div class="en">Acetazolamide</div>
+    <div class="paper"><canvas data-smiles="CC(=O)Nc1nnc(s1)S(N)(=O)=O" width="230" height="150"></canvas></div>
+    <div class="pt">碳酸酐酶抑制剂，弱利尿，现主要用于青光眼</div></div>
+</div>
+
+<h3>二、Na⁺-Cl⁻协转运抑制剂(噻嗪类)</h3>
+<ul>
+  <li>氢氯噻嗪抑制远曲小管近端Na⁺-Cl⁻共转运体，中等强度利尿，是原发性高血压基础用药之一；长期不良反应：低血钾、低血钠、高尿酸血症（可诱发痛风）、血糖/血脂轻度升高。</li>
+  <li>吲达帕胺、美托拉宗为"噻嗪样利尿药"（非噻嗪结构但机制相同），结构较复杂未画出，仅画氢氯噻嗪代表该类。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">氢氯噻嗪</div><div class="en">Hydrochlorothiazide</div>
+    <div class="paper"><canvas data-smiles="NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O" width="230" height="150"></canvas></div>
+    <div class="pt">苯并噻二嗪母核，[7]位磺酰胺基为活性必需基团</div></div>
+</div>
+
+<h3>三、Na⁺-K⁺-2Cl⁻协转运抑制剂(袢利尿药)</h3>
+<ul>
+  <li>呋塞米抑制髓袢升支粗段Na⁺-K⁺-2Cl⁻共转运体，是<b>利尿作用最强</b>的一类，对肾功能严重受损者仍有效，用于急性肺水肿/严重水肿及高血钾急症；不良反应（低钾/低钠/低镁/代谢性碱中毒、耳毒性）远比噻嗪类显著，与氨基糖苷类合用风险叠加。</li>
+  <li>布美他尼、托拉塞米机制相同效价更高；依他尼酸为非磺胺结构袢利尿药（磺胺过敏者可选），结构差异较大未画出，仅画呋塞米代表该类。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">呋塞米</div><div class="en">Furosemide</div>
+    <div class="paper"><canvas data-smiles="OC(=O)c1cc(Cl)c(cc1NCc1ccco1)S(N)(=O)=O" width="230" height="150"></canvas></div>
+    <div class="pt">袢利尿药代表，作用最强，水电解质紊乱+耳毒性显著</div></div>
+</div>
+
+<h3>四、肾小管上皮Na⁺通道阻滞剂(保钾利尿药)</h3>
+<ul>
+  <li>氨苯蝶啶、阿米洛利均直接阻滞远曲小管末端/集合管Na⁺通道(ENaC)，利尿同时保钾，作用均较弱，常与噻嗪类/袢利尿药联合使用抵消其低血钾不良反应——"保钾"+"排钾"联合是经典配伍考点；与ACEI/ARB/补钾药联用易致高血钾，需监测血钾。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">氨苯蝶啶</div><div class="en">Triamterene</div>
+    <div class="paper"><canvas data-smiles="Nc1nc2nc(N)c(-c3ccccc3)nc2c(N)n1" width="230" height="150"></canvas></div>
+    <div class="pt">蝶啉类，阻滞集合管Na⁺通道，常与噻嗪类联合</div></div>
+  <div class="mol"><div class="name">阿米洛利</div><div class="en">Amiloride</div>
+    <div class="paper"><canvas data-smiles="NC(=N)NC(=O)c1nc(Cl)c(N)nc1N" width="230" height="150"></canvas></div>
+    <div class="pt">酰胺嘧啶类，机制同氨苯蝶啶，常与氢氯噻嗪复方</div></div>
+</div>
+
+<h3>五、盐皮质激素受体拮抗剂(醛固酮拮抗剂)</h3>
+<div class="textonly">
+  <h4 class="t-info">螺内酯、依普利酮<span class="tag t-info">甾体多环结构，仅文字记忆</span></h4>
+  <ul>
+    <li>螺内酯结构模拟醛固酮、竭争性拮抗盐皮质激素受体，阻断Na⁺重吸收/K⁺分泌而利尿保钾，起效慢、作用弱；因对雄激素/孕激素受体有交叉亲和力，可致男性乳房发育、女性月经紊乱——经典不良反应考点。</li>
+    <li>依普利酮为螺内酯结构基础上引入9,11-环氧桥优化的第二代选择性醛固酮受体拮抗剂，对雄激素/孕激素受体亲和力大幅降低，内分泌不良反应显著减少，适应证已扩展至原发性高血压及心梗后心衰。</li>
+  </ul>
+</div>
+
+<!-- ============ 易考点/易错点/难点 ============ -->
+<div class="box exam">
+  <h4>📌 易考点</h4>
+  <ul>
+    <li>胰岛素类似物通过改变B链末端/A21位氨基酸序列调节起效快慢（速效vs长效）；磺脲类从第一代到第三代的活性演变及格列本脲低血糖风险。</li>
+    <li>双胍类（不刺激胰岛素分泌，不致低血糖，肾功能不全致乳酸酸中毒）vs磺脲类/格列奈类（刺激胰岛素分泌，可致低血糖）的机制区分。</li>
+    <li>双膀酸盐类P-C-P骨架不被磷酸酶水解、晨起空腹大量水送服并直立30分钟的用药交代。</li>
+    <li>噻嗪类(低血钾+高尿酸血症)vs袢利尿药(更严重的电解质紊乱+耳毒性)vs保钾利尿药(致高血钾)的不良反应谱系对比。</li>
+    <li>螺内酯的内分泌不良反应(雄激素/孕激素受体交叉)及依普利酮的结构改良意义(选择性提高)。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点</h4>
+  <ul>
+    <li>磺脲类与格列奈类均作用于SUR1但结合位点不同：磺脲类起效慢、作用久；格列奈类起效快、作用短，专降餐后血糖峰值，不可混淆给药时机。</li>
+    <li>TZD类（PPARγ激动剂，改善胰岛素抵抗，起效慢数周）与双胍类（抑制肝糖原异生，起效相对快）均属"胰岛素增敏剂"但具体靶点和起效速度不同，不要笼统等同。</li>
+    <li>α-葡萄糖苷酶抑制剂导致的低血糖必须用<b>葡萄糖</b>纠正，蔗糖/淀粉类食物因吸收延缓无法快速纠正——常设陷阱。</li>
+    <li>保钾利尿药"利尿作用弱"，临床价值主要在于与排钾利尿药联用抵消低血钾，而非单独作为强效利尿药使用。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>🧠 难点解析</h4>
+  <p>本章贯穿的核心方法论是"作用部位/靶点决定效应强度与不良反应谱"：利尿药从碳酸酐酶抑制剂(近曲小管，弱)→噻嗪类(远曲小管近端，中等)→袢利尿药(髓袢升支粗段，最强)→保钾利尿药(远曲小管远端/集合管，最弱但保钾)，作用部位越靠近肾小管近端，钠重吸收抑制比例越大、利尿作用越强，但电解质紊乱（尤其失钾）风险也越大；这是肾单位各段钠转运蛋白丰度及代偿能力差异决定的结构-功能关系，需要结合肾单位解剖逐段记忆，而非孤立背诵每个药物。</p>
+  <p>另一组难点是同一类药物内"母核相同、侧链改造决定起效时间"的多重变体：胰岛素类似物（B链/A链局部氨基酸替换→速效/长效）、双膀酸盐类（中心碳羟基/侧链氨基逐代叠加→活性提高百倍至千倍）、磺脲类（苯环/脲N取代基增大→分代效价提升）——三者均是"在同一药效骨架上做局部取代基修饰、系统性调节药代动力学或效价"的设计思路，可与第十一章氟喹诺酮类[1]/[6]/[7]位取代的构效关系相呼应，体会药物化学"骨架不变、取代基微调"的普遍设计范式。</p>
+</div>
+
+<!-- ============ 自测题 ============ -->
+<h2>自测题（18题）</h2>
+<p class="note">说明：先独立答题再看答案。</p>
+<ol class="quiz">
+  <li>速效胰岛素类似物（如门冬胰岛素）实现快速吸收的结构基础是：
+    <div class="opts"><span>A. 增加二硫键数目</span><span>B. B链末端氨基酸替换促进单体快速解聚</span><span>C. 去除A链</span><span>D. 连接脂肪酸侧链</span></div></li>
+  <li>磺脲类降糖药的作用靶点是：
+    <div class="opts"><span>A. 胰岛β细胞KATP通道的SUR1受体</span><span>B. PPARγ核受体</span><span>C. α-葡萄糖苷酶</span><span>D. DPP-4</span></div></li>
+  <li>格列本脲（优降糖）需特别警惕的不良反应是：
+    <div class="opts"><span>A. 乳酸酸中毒</span><span>B. 半衰期长致严重/持久低血糖</span><span>C. 视神经炎</span><span>D. 耳毒性</span></div></li>
+  <li>那格列奈/瑞格列奈（格列奈类）相对磺脲类的给药特点是：
+    <div class="opts"><span>A. 每周一次</span><span>B. 起效快、作用短，须餐前服用专降餐后血糖</span><span>C. 仅静脉给药</span><span>D. 需空腹晨起服用</span></div></li>
+  <li>噻唑烷二酮类（TZD）降糖的核心受体机制是：
+    <div class="opts"><span>A. 激活PPARγ核受体</span><span>B. 抑制DPP-4</span><span>C. 抑制α-葡萄糖苷酶</span><span>D. 阻断SGLT2</span></div></li>
+  <li>二甲双胍（双胍类）的核心降糖机制及安全性特点是：
+    <div class="opts"><span>A. 刺激胰岛素分泌，易致低血糖</span><span>B. 抑制肝糖原异生，不刺激胰岛素分泌、不致低血糖</span><span>C. 激活PPARγ</span><span>D. 抑制碳酸酐酶</span></div></li>
+  <li>二甲双胍最需警惕的严重（罕见）不良反应及诱因是：
+    <div class="opts"><span>A. 乳酸酸中毒，肾功能不全/碘造影剂检查后蓄积诱发</span><span>B. 骨折，长期使用</span><span>C. 耳毒性，与氨基糖苷类合用</span><span>D. 视网膜病变，大剂量长期</span></div></li>
+  <li>α-葡萄糖苷酶抑制剂（阿卡波糖）所致低血糖应如何纠正：
+    <div class="opts"><span>A. 口服蔗糖或淀粉类食物</span><span>B. 口服或静脉补充葡萄糖</span><span>C. 注射胰高血糖素拮抗剂</span><span>D. 无需处理</span></div></li>
+  <li>SGLT2抑制剂（达格列净等）的降糖机制是：
+    <div class="opts"><span>A. 抑制肾近曲小管葡萄糖重吸收，促进尿糖排出</span><span>B. 激活PPARγ</span><span>C. 抑制DPP-4提高GLP-1</span><span>D. 抑制肝糖原异生</span></div></li>
+  <li>双膀酸盐类（阿仑膦酸钠）能长期稳定蓄积于骨基质发挥作用的结构基础是：
+    <div class="opts"><span>A. P-O-P骨架易被水解后释放活性产物</span><span>B. P-C-P骨架不被体内磷酸酶水解</span><span>C. 含游离氨基</span><span>D. 含磺酰胺基</span></div></li>
+  <li>阿仑膦酸钠正确的服药方法是：
+    <div class="opts"><span>A. 随餐服用</span><span>B. 晨起空腹、大量白水送服并保持直立30分钟以上</span><span>C. 睡前服用、可平卧</span><span>D. 与钙剂同服增强吸收</span></div></li>
+  <li>特立帕肽（PTH 1-34片段）促进骨形成需要的给药方式是：
+    <div class="opts"><span>A. 持续静脉滴注</span><span>B. 间歇性（每日一次）皮下注射</span><span>C. 每周一次口服</span><span>D. 持续皮下泵入</span></div></li>
+  <li>乙酰唑胺目前临床的主要用途是：
+    <div class="opts"><span>A. 强效利尿</span><span>B. 青光眼降眼压及急性高山病预防</span><span>C. 治疗骨质疏松</span><span>D. 治疗糖尿病</span></div></li>
+  <li>氢氯噻嗪长期使用的经典电解质/代谢不良反应组合是：
+    <div class="opts"><span>A. 高血钾、低尿酸血症</span><span>B. 低血钾、低血钠、高尿酸血症</span><span>C. 高血钙、低血磷</span><span>D. 高血镁、低血钠</span></div></li>
+  <li>呋塞米（袢利尿药）相对噻嗪类的特点是：
+    <div class="opts"><span>A. 利尿作用更强，肾功能严重受损时仍有效，但电解质紊乱及耳毒性更显著</span><span>B. 利尿作用更弱</span><span>C. 不影响电解质</span><span>D. 仅用于青光眼</span></div></li>
+  <li>氨苯蝶啶/阿米洛利（保钾利尿药）的临床联合用药意义是：
+    <div class="opts"><span>A. 单独使用利尿作用强，无需联合</span><span>B. 与排钾利尿药（噻嗪类/袢利尿药）联合，抵消其低血钾不良反应</span><span>C. 增强袢利尿药的耳毒性</span><span>D. 替代胰岛素治疗</span></div></li>
+  <li>螺内酯特征性的内分泌相关不良反应及其结构基础是：
+    <div class="opts"><span>A. 男性乳房发育/女性月经紊乱，因对雄激素/孕激素受体有交叉亲和力</span><span>B. 甲状腺功能亢进，因含碘</span><span>C. 骨质疏松，因抑制成骨细胞</span><span>D. 高血糖，因拮抗胰岛素受体</span></div></li>
+  <li>依普利酮相对螺内酯的结构改良意义是：
+    <div class="opts"><span>A. 利尿作用更强</span><span>B. 引入9,11-环氧桥后对雄激素/孕激素受体亲和力大幅降低，内分泌不良反应减少</span><span>C. 改为口服前药</span><span>D. 半衰期更短</span></div></li>
+</ol>
+
+<h2>参考答案与解析</h2>
+<div class="answers">
+  <div><b>1. B</b>　速效胰岛素类似物通过B链末端氨基酸替换，使其在皮下迅速解聚为单体快速吸收。</div>
+  <div><b>2. A</b>　磺脲类结合胰岛β细胞KATP通道的SUR1受体，阻断K⁺外流促进胰岛素释放。</div>
+  <div><b>3. B</b>　格列本脲半衰期长、活性代谢物经肾排出，低血糖风险高且持续久，老年人/肾功能不全者慎用。</div>
+  <div><b>4. B</b>　格列奈类起效快、作用时间短，专门降低餐后血糖峰值，须餐前服用、不进餐不服。</div>
+  <div><b>5. A</b>　TZD类通过激活PPARγ核受体改善胰岛素敏感性。</div>
+  <div><b>6. B</b>　二甲双胍主要抑制肝糖原异生，几乎不刺激胰岛素分泌，单用不致低血糖。</div>
+  <div><b>7. A</b>　肾功能不全或碘造影剂检查时二甲双胍蓄积可致乳酸酸中毒，是用药安全核查重点。</div>
+  <div><b>8. B</b>　须用葡萄糖纠正，因α-葡萄糖苷酶抑制剂阻断了淀粉/双糖分解，蔗糖/淀粉类食物吸收延缓无法快速纠正。</div>
+  <div><b>9. A</b>　SGLT2抑制剂抑制肾近曲小管葡萄糖重吸收，促进尿糖排出降血糖。</div>
+  <div><b>10. B</b>　P-C-P骨架不被体内磷酸酶水解，是双膀酸盐长期蓄积骨基质发挥持久作用的结构基础。</div>
+  <div><b>11. B</b>　须晨起空腹、大量白水送服并保持直立30分钟以上，防食管刺激及提高吸收。</div>
+  <div><b>12. B</b>　特立帕肽须间歇性（每日一次）皮下注射才促进成骨；持续给药反而促进骨吸收。</div>
+  <div><b>13. B</b>　乙酰唑胺利尿作用弱已少用，现主要用于青光眼降眼压及急性高山病预防。</div>
+  <div><b>14. B</b>　氢氯噻嗪经典不良反应为低血钾、低血钠、高尿酸血症（可诱发痛风）。</div>
+  <div><b>15. A</b>　呋塞米为利尿作用最强的一类，肾功能严重受损时仍有效，但电解质紊乱及耳毒性更显著。</div>
+  <div><b>16. B</b>　保钾利尿药主要价值在于与排钾利尿药联合使用，抵消其低血钾不良反应。</div>
+  <div><b>17. A</b>　螺内酯对雄激素/孕激素受体有交叉亲和力，可致男性乳房发育、女性月经紊乱。</div>
+  <div><b>18. B</b>　依普利酮引入9,11-环氧桥后对性激素受体亲和力大幅降低，内分泌不良反应显著减少。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），线段交点为碳。本卡按《药物化学》第9版第十二章三节13小节编排，部分多肽类激素（胰岛素及其类似物、降钙素、甲状旁腺素/特立帕肽）、复杂寡糖/糖苷类（阿卡波糖、伏格列波糖、米格列醇、DPP-4抑制剂、SGLT2抑制剂）及多环甾体类（雷洛昔芬、巴多昔芬、螺内酯、依普利酮）因无网络核实未画出具体结构式，重点记忆其机制、构效关系与临床定位即可。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

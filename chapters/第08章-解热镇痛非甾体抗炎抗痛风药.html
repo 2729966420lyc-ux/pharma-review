@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第八章 解热镇痛药、非甾体抗炎药及抗痛风药 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第八章 · 解热镇痛药、非甾体抗炎药及抗痛风药</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Antipyretic Analgesics, NSAIDs and Antigout Drugs</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材三节）：
+  <ol>
+    <li>第一节 <b>解热镇痛药</b>——水杨酸类、苯胺类、吡唑酮类</li>
+    <li>第二节 <b>非甾体抗炎药</b>——芳基乙酸类、芳基丙酸类、1,2-苯并噻嗪类(oxicam)、选择性COX-2抑制剂</li>
+    <li>第三节 <b>抗痛风药</b>——秋水仙碱（抗炎非降尿酸）、黄嘌呤氧化酶抑制剂、尿酸盐转运蛋白1(URAT1)抑制剂</li>
+  </ol>
+  <span class="note">⚠ 最易混的两点：①对乙酰氨基酚<b>无抗炎作用</b>，不属于NSAID，只是解热镖痰药；②秋水仙碱<b>不降尿酸</b>，只缓解急性痛风性关节炎的炎症，与"黄嘌呤氧化酶抑制剂(减少生成)/URAT1抑制剂(促进排泄)"两类真正的降尿酸药机制完全不同。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 解热镇痛药</h2>
+
+<h3>一、水杨酸类</h3>
+<ul>
+  <li><span class="core">邻羟基苯甲酸(水杨酸)母核</span>：苯环上邻位的酚羟基与羧基是解热镖痰活性必需的结构特征，间位/对位异构体活性显著下降。</li>
+  <li>羧基或酚羟基酯化(如乙酰化得阿司匹林)可增强脂溶性、提高口服吸收并降低对胃黏膜的直接刺激。</li>
+  <li><b>阿司匹林不可逆乙酰化COX的Ser530位丝氨酸残基</b>：小剂量(40~300mg/d)选择性抑制血小板COX-1产生TXA₂→抗血小板聚集；大剂量(&gt;2g/d)抑制COX-1/2产生PG→解热镇痛抗炎（剂量决定效应，易考点）。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">阿司匹林</div><div class="en">Aspirin</div>
+    <div class="paper"><canvas data-smiles="CC(=O)Oc1ccccc1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">不可逆乙酰化COX；遇湿水解失效；儿童慎用防瑞氏综合征</div></div>
+</div>
+
+<h3>二、苯胺类</h3>
+<ul>
+  <li><span class="core">对乙酰氨基酚骨架</span>：苯胺母体本身肝肾毒性大，将氨基<b>酰化</b>成酰胺可显著降低毒性同时保留解热镇痛活性。</li>
+  <li>外周组织过氧化物含量高使其COX抑制作用在外周失效，仅中枢有效，故<b>无明显抗炎作用</b>，不属于NSAID(易错点)。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">非那西丁</div><div class="en">Phenacetin（已淘汰）</div>
+    <div class="paper"><canvas data-smiles="CCOc1ccc(NC(C)=O)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">体内脱乙基代谢为对乙酰氨基酚；肾毒性已淘汰</div></div>
+  <div class="mol"><div class="name">对乙酰氨基酚</div><div class="en">Acetaminophen</div>
+    <div class="paper"><canvas data-smiles="CC(=O)Nc1ccc(O)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">仅解热镇痛、无抗炎；过量经NAPQI致肝坏死</div></div>
+</div>
+
+<h3>三、吡唑酮类</h3>
+<ul>
+  <li><span class="core">吡唑啉酮(pyrazol-5-one)环</span>：5位酮基、2位苯基、3位甲基为基本结构，<b>4位</b>可被多种取代基修饰，显著改变活性、水溶性与毒性。</li>
+  <li>4-氨基衍生物(氨基比林等)因可致严重<b>粒细胞缺乏症</b>已多被淘汰，现仅安乃近(水溶性磺酸钠盐，供注射)仍少量使用。</li>
+  <li>4-丁基衍生物(保泰松类)兼有促尿酸排泄作用，曾用于抗炎及抗痛风，但血液系统/胃肠道毒性大已基本淘汰。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">安替比林</div><div class="en">Antipyrine</div>
+    <div class="paper"><canvas data-smiles="CC1=CC(=O)N(c2ccccc2)N1C" width="230" height="150"></canvas></div>
+    <div class="pt">最早的吡唑酮类，现已少用</div></div>
+  <div class="mol"><div class="name">氨基比林</div><div class="en">Aminopyrine（已淘汰）</div>
+    <div class="paper"><canvas data-smiles="CN1C(C)=C(N(C)C)C(=O)N1c1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">4位二甲氨基；可致粒细胞缺乏症</div></div>
+  <div class="mol"><div class="name">安乃近</div><div class="en">Metamizole sodium</div>
+    <div class="paper"><canvas data-smiles="CN1C(C)=C(N(C)CS(=O)(=O)[O-])C(=O)N1c1ccccc1.[Na+]" width="230" height="150"></canvas></div>
+    <div class="pt">水溶性钠盐，供注射；血液系统毒性风险</div></div>
+  <div class="mol"><div class="name">保泰松</div><div class="en">Phenylbutazone</div>
+    <div class="paper"><canvas data-smiles="O=C1C(CCCC)C(=O)N(c2ccccc2)N1c2ccccc2" width="230" height="150"></canvas></div>
+    <div class="pt">4位丁基；兼促尿酸排泄；毒性大已少用</div></div>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 非甾体抗炎药 <span class="tag t-core">SAR密集</span></h2>
+
+<h3>一、芳基乙酸类</h3>
+<ul>
+  <li><span class="core">吲哚-3-乙酸骨架</span>：吲哚环<b>1位N上的对氯苯甲酰基</b>是强抗炎活性的关键(疏水苯甲酰基模拟5-HT与吲哚环结合)，<b>3位乙酸侧链</b>提供COX结合所需的羧基。</li>
+  <li>吲哚美辛胃肠道/中枢不良反应显著，由此发展出前药策略：舒林酸(亚硫氧化物前药，需<b>肠道菌群还原</b>为活性硫化物)、阿西美辛(羟乙酸酯前药)。</li>
+  <li>双氯芬酸为二苯胺基乙酸结构，两邻位氯原子使两苯环呈扭曲不共平面构象，是活性所需的特殊立体构型。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">吲哚美辛</div><div class="en">Indomethacin</div>
+    <div class="paper"><canvas data-smiles="COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">1位对氯苯甲酰基+3位乙酸；可用于早产儿动脉导管未闭</div></div>
+  <div class="mol"><div class="name">舒林酸</div><div class="en">Sulindac</div>
+    <div class="paper"><canvas data-smiles="CS(=O)c1ccc(C=C2c3cc(F)ccc3C(CC(=O)O)=C2C)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">亚硫氧化物前药，肠道菌还原为活性硫化物</div></div>
+  <div class="mol"><div class="name">阿西美辛</div><div class="en">Acemetacin</div>
+    <div class="paper"><canvas data-smiles="COc1ccc2c(c1)c(CC(=O)OCC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">吲哚美辛羟乙酸酯前药，胃肠刺激较轻</div></div>
+  <div class="mol"><div class="name">双氯芬酸钠</div><div class="en">Diclofenac sodium</div>
+    <div class="paper"><canvas data-smiles="O=C([O-])Cc1ccccc1Nc1c(Cl)cccc1Cl.[Na+]" width="230" height="150"></canvas></div>
+    <div class="pt">二苯胺基乙酸；临床最常用NSAID之一</div></div>
+  <div class="mol"><div class="name">萘丁美酮</div><div class="en">Nabumetone</div>
+    <div class="paper"><canvas data-smiles="COc1ccc2cc(CCC(C)=O)ccc2c1" width="230" height="150"></canvas></div>
+    <div class="pt">本身无COX活性的前药，代谢为6-MNA起效</div></div>
+</div>
+
+<h3>二、芳基丙酸类</h3>
+<ul>
+  <li><span class="core">2-芳基丙酸骨架</span>：在苯乙酸的<b>α-碳上引入甲基</b>大幅增强活性并降低毒性，是该类药物核心构效关系。</li>
+  <li>多以外消旋体上市，但活性主要在<b>S(+)构型</b>，体内R(-)型可经"单向转化"部分转化为S(+)型(易考点)。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">布洛芬</div><div class="en">Ibuprofen</div>
+    <div class="paper"><canvas data-smiles="CC(C)Cc1ccc(C(C)C(=O)O)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">对位异丁基；OTC广泛使用；R(-)单向转化为S(+)</div></div>
+  <div class="mol"><div class="name">萘普生</div><div class="en">Naproxen</div>
+    <div class="paper"><canvas data-smiles="COc1ccc2cc(C(C)C(=O)O)ccc2c1" width="230" height="150"></canvas></div>
+    <div class="pt">单一S(+)构型上市；半衰期较长，每日2次</div></div>
+  <div class="mol"><div class="name">氟比洛芬</div><div class="en">Flurbiprofen</div>
+    <div class="paper"><canvas data-smiles="CC(C(=O)O)c1ccc(-c2ccccc2F)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">对位4-氟苯基，作用强于布洛芬</div></div>
+  <div class="mol"><div class="name">非诺洛芬</div><div class="en">Fenoprofen</div>
+    <div class="paper"><canvas data-smiles="CC(C(=O)O)c1cccc(Oc2ccccc2)c1" width="230" height="150"></canvas></div>
+    <div class="pt">间位苯氧基取代，活性与布洛芬相近</div></div>
+</div>
+
+<h3>三、1,2-苯并噻嗪类（oxicam）</h3>
+<ul>
+  <li><span class="core">4-羟基-2H-1,2-苯并噻嗪-3-甲酰胺-1,1-二氧化物</span>：4位烯醖羟基与3位酰胺形成分子内氢键，增强酸性及COX结合活性。</li>
+  <li>3位酰胺上的杂环种类决定不同药物：吡罗昔康为2-氨基吡啶，<b>美洛昔康为5-甲基-2-氨基噻唑</b>，后者对COX-2选择性更高。</li>
+  <li>分子呈高度共轹平面结构，血浆蛋白结合率高、半衰期长，可每日1次给药。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">吡罗昔康</div><div class="en">Piroxicam</div>
+    <div class="paper"><canvas data-smiles="OC1=C(C(=O)Nc2ccccn2)C(=O)N(C)S(=O)(=O)c2ccccc21" width="230" height="150"></canvas></div>
+    <div class="pt">半衰期约50小时，每日1次；以COX-1为主</div></div>
+  <div class="mol"><div class="name">美洛昔康</div><div class="en">Meloxicam</div>
+    <div class="paper"><canvas data-smiles="OC1=C(C(=O)Nc2nc(C)cs2)C(=O)N(C)S(=O)(=O)c2ccccc21" width="230" height="150"></canvas></div>
+    <div class="pt">5-甲基噻唑取代，COX-2选择性优于吡罗昔康</div></div>
+</div>
+
+<h3>四、选择性COX-2抑制剂</h3>
+<ul>
+  <li><span class="core">1,2-二芳基杂环骨架</span>：需要一个体积较大的疏水芳环+一个极性的<b>甲基磺酰(SO₂CH₃)或磺酰胺(SO₂NH₂)</b>基团才能选择性进入COX-2较大的活性口袋。</li>
+  <li>磺酰胺基(如塞来昔布)与磺胺类药物结构相似，可能引发交叉过敏(易考点)。</li>
+  <li><b>罗非昔布因显著增加心血管血栓事件风险已于2004年撤市</b>——COX-2选择性抑制使血管内皮PGI₂生成减少而血小板TXA₂不受影响，破坏两者平衡，是经典的安全性权衡考点。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">塞来昔布</div><div class="en">Celecoxib</div>
+    <div class="paper"><canvas data-smiles="Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">首个上市选择性COX-2抑制剂；磺酰胺可交叉过敏</div></div>
+  <div class="mol"><div class="name">罗非昔布</div><div class="en">Rofecoxib（已撤市）</div>
+    <div class="paper"><canvas data-smiles="O=C1OCC(=C1c1ccccc1)c1ccc(S(C)(=O)=O)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">呋喃酮环；心血管风险2004年撤市</div></div>
+  <div class="mol"><div class="name">艾托昔布</div><div class="en">Etoricoxib</div>
+    <div class="paper"><canvas data-smiles="Cc1cc(-c2cc(Cl)cnc2-c2ccc(S(C)(=O)=O)cc2)ccn1" width="230" height="150"></canvas></div>
+    <div class="pt">吡啶母核；因安全性顾虑未在美国上市</div></div>
+  <div class="mol"><div class="name">帕瑞昔布</div><div class="en">Parecoxib</div>
+    <div class="paper"><canvas data-smiles="Cc1onc(-c2ccccc2)c1-c1ccc(S(=O)(=O)NC(=O)CC)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">伐地昔布的N-酰化前药，唯一可注射的COX-2抑制剂</div></div>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 抗痛风药</h2>
+
+<h3>一、秋水仙碱（抗炎，非降尿酸）</h3>
+<ul>
+  <li><span class="core">秋水仙三环母核</span>：含一个特殊的七元环酮，作用机制是结合<b>微管蛋白</b>阻止微管聚合，从而抑制白细胞向炎症部位的趋化与浸润——并<b>非降尿酸药</b>，只能缓解急性痛风性关节炎的炎症反应(易混淆点)。</li>
+  <li>治疗窗很窄、毒性大(腹泻、骨髓抑制)，过量易中毒致死。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">秋水仙碱</div><div class="en">Colchicine</div>
+    <div class="paper"><canvas data-smiles="CC(=O)NC1CCc2cc(OC)c(OC)c(OC)c2-c2ccc(=O)c(OC)cc12" width="230" height="150"></canvas></div>
+    <div class="pt">结合微管蛋白抑制白细胞趋化；治疗窗窄</div></div>
+</div>
+
+<h3>二、黄嘌呤氧化酶抑制剂</h3>
+<ul>
+  <li><span class="core">别嘌醇＝次黄嘌呤的吡唑并嘧啶酮同分异构体（假嘌呤）</span>：作为黄嘌呤氧化酶的假底物被氧化为活性代谢物<b>奥昔嘌醇(oxypurinol)</b>，后者才是真正强效持久的酶抑制剂。</li>
+  <li>非布司他为<b>非嘌呤类</b>选择性XO抑制剂，结构与嘌呤无关，对XO选择性和亲和力均高于别嘌醇。</li>
+  <li><b>HLA-B*5801</b>等位基因携带者(汉族、泰国人多见)使用别嘌醇发生重症药疹(SJS/TEN)风险显著升高，用药前基因检测已成临床推荐(易考点)。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">别嘌醇</div><div class="en">Allopurinol</div>
+    <div class="paper"><canvas data-smiles="O=c1[nH]cnc2nc[nH]c12" width="230" height="150"></canvas></div>
+    <div class="pt">次黄嘌呤同分异构体；代谢为活性体奥昔嘌醇</div></div>
+  <div class="mol"><div class="name">非布司他</div><div class="en">Febuxostat</div>
+    <div class="paper"><canvas data-smiles="CC(C)COc1ccc(-c2nc(C)c(C(=O)O)s2)cc1C#N" width="230" height="150"></canvas></div>
+    <div class="pt">非嘌呤类选择性XO抑制剂，肾功能不全也可用</div></div>
+</div>
+
+<h3>三、尿酸盐转运蛋白1（URAT1）抑制剂</h3>
+<ul>
+  <li>通过抑制肾近曲小管刷状缘膜上的<b>URAT1</b>（负责尿酸重吸收）促进尿酸随尿液排出，属"促排泄"机制，与黄嘌呤氧化酶抑制剂的"减少生成"机制互补。</li>
+  <li>用药期间须大量饮水并碱化尿液（如服用碳酸氢钠），避免尿酸盐在尿路结晶沉积引发肾结石(易考点)。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">丙磺舒</div><div class="en">Probenecid</div>
+    <div class="paper"><canvas data-smiles="CCCN(CCC)S(=O)(=O)c1ccc(C(=O)O)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">竭争抑制URAT1；可延长青霉素血药浓度(经典联用)</div></div>
+  <div class="mol"><div class="name">苯溴马隆</div><div class="en">Benzbromarone</div>
+    <div class="paper"><canvas data-smiles="CCc1oc2ccccc2c1C(=O)c1cc(Br)c(O)c(Br)c1" width="230" height="150"></canvas></div>
+    <div class="pt">苯并呋喃骨架；促排泄强于丙磺舒；需监测肝功能</div></div>
+</div>
+
+<!-- ============ 考点盒 ============ -->
+<h2>易考点 · 易错点 · 难点</h2>
+
+<div class="box exam">
+  <h4>★ 易考点（最常出）</h4>
+  <ul>
+    <li>阿司匹林"剂量决定效应"：小剂量(40~300mg/d)抗血小板，大剂量(&gt;2g/d)解热镇痛抗炎。</li>
+    <li>对乙酰氨基酚过量经CYP2E1生成NAPQI耗竭谷胱甘肽致肝坏死，解救用<b>N-乙酰半胱氨酸</b>。</li>
+    <li>布洛芬/萘普生等芳基丙酸类的"<b>单向转化</b>"现象：体内R(-)型部分转化为活性更强的S(+)型。</li>
+    <li>美洛昔康/塞来昔布等选择性COX-2抑制剂胃肠道不良反应少，但<b>罗非昔布因心血管风险已撤市</b>。</li>
+    <li>别嘌醇活性依赖代谢物<b>奥昔嘌醇</b>；<b>HLA-B*5801</b>阳性人群慎用（重症药疹风险）。</li>
+    <li>秋水仙碱<b>不降尿酸</b>，仅用于急性痛风关节炎抗炎镶痛。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点（容易混）</h4>
+  <ul>
+    <li>对乙酰氨基酚<b>无抗炎作用</b>，不是NSAID，只是解热镖痰药，别和布洛芬等NSAID混为一类。</li>
+    <li>萘丁美酮本身<b>无COX抑制活性</b>，是真正的前药，需代谢为6-MNA才起效，与吲哚美辛"自身有活性"不同。</li>
+    <li>黄嘌呤氧化酶抑制剂(<b>减少尿酸生成</b>) vs URAT1抑制剂(<b>促进尿酸排泄</b>)，机制相反但可联合使用，别混淆为同一类。</li>
+    <li>磺吡酮(吡唑酮类)虽列在解热镖痰药一节，但其主要临床价值是<b>促尿酸排泄</b>(抗痛风)，别只记成解热药。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>◆ 难点解析</h4>
+  <ul>
+    <li><b>COX-1/COX-2选择性与心血管风险的权衡：</b>COX-2选择性抑制剂虽减少了胃肠道PG保护作用的破坏（减少溃疡出血），但同时抑制血管内皮细胞COX-2介导的PGI₂(抗血小板、扩血管)生成，而血小板COX-1产生的TXA₂(促血小板聚集、缩血管)不受影响，两者失衡致血栓/心血管事件风险升高——这正是罗非昔布撤市的药理学根源。</li>
+    <li><b>别嘌醇的"自杀性底物+活性代谢物"双重机制：</b>别嘌醇本身只是较弱的XO竭争性抑制剂，关键在于它被XO代谢生成的奥昔嘌醇对XO的抑制作用更强且更持久(非竭争性)，二者协同才能产生持续、强效的降尿酸效果，这与一般"前药→活性体"单纯转化的逻辑略有不同（母体本身也有部分直接作用）。</li>
+  </ul>
+</div>
+
+<h2>自测题（17 题）</h2>
+<p class="note">建议：先盖住答案做完，再对照解析。错题回看对应小节。</p>
+<ol class="quiz">
+  <li>阿司匹林发挥抗血小板作用的机制是：
+    <div class="opts"><span>A. 竭争性抑制COX</span><span>B. 不可逆乙酰化COX的Ser530残基</span><span>C. 阻断TXA₂受体</span><span>D. 抑制血小板膜糖蛋白</span></div></li>
+  <li>对乙酰氨基酚过量中毒的关键肝毒性机制是：
+    <div class="opts"><span>A. 直接腐蚀胃黏膜</span><span>B. 代谢生成NAPQI耗竭谷胱甘肽</span><span>C. 抑制CYP450酶系</span><span>D. 诱发免疫性肝炎</span></div></li>
+  <li>对乙酰氨基酚过量中毒的临床解救药物是：
+    <div class="opts"><span>A. 纳洛酮</span><span>B. N-乙酰半胱氨酸</span><span>C. 氟马西尼</span><span>D. 阿托品</span></div></li>
+  <li>下列哪种吡唑酮类药物因严重血液系统毒性已基本被淘汰：
+    <div class="opts"><span>A. 安乃近</span><span>B. 氨基比林</span><span>C. 安替比林</span><span>D. 磺吡酮</span></div></li>
+  <li>吲哚美辛分子中提供COX结合所必需羧基的位置是：
+    <div class="opts"><span>A. 吲哚环1位N</span><span>B. 吲哚环2位</span><span>C. 吲哚环3位乙酸侧链</span><span>D. 苯甲酰基对位</span></div></li>
+  <li>舒林酸作为前药，体内需经何种途径活化为有效成分：
+    <div class="opts"><span>A. 肝脏CYP氧化</span><span>B. 肠道菌群还原为硫化物</span><span>C. 血浆酯酶水解</span><span>D. 肾脏葡糖醛酸结合</span></div></li>
+  <li>布洛芬、萘普生等芳基丙酸类的核心构效改造是：
+    <div class="opts"><span>A. 苯环上引入卤素</span><span>B. 苯乙酸的α-碳引入甲基</span><span>C. 增加羧基数目</span><span>D. 引入磺酰胺基</span></div></li>
+  <li>萘普生上市时采用的构型是：
+    <div class="opts"><span>A. 外消旋体</span><span>B. 单一R(-)构型</span><span>C. 单一S(+)构型</span><span>D. 顺反异构体混合物</span></div></li>
+  <li>美洛昔康相比吡罗昔康，COX-2选择性更高的结构原因是：
+    <div class="opts"><span>A. 苯环上多一个氯原子</span><span>B. 3位酰胺杂环换为5-甲基噻唑</span><span>C. N-甲基换成N-乙基</span><span>D. 磺酰基换成磺酰胺</span></div></li>
+  <li>选择性COX-2抑制剂结构中常见的"COX-2选择性基团"是：
+    <div class="opts"><span>A. 羧基</span><span>B. 甲基磺酰基或磺酰胺基</span><span>C. 卤素</span><span>D. 羟基</span></div></li>
+  <li>因显著增加心血管血栓事件风险已于2004年撤市的选择性COX-2抑制剂是：
+    <div class="opts"><span>A. 塞来昔布</span><span>B. 帕瑞昔布</span><span>C. 罗非昔布</span><span>D. 艾托昔布</span></div></li>
+  <li>帕瑞昔布的药学特点是：
+    <div class="opts"><span>A. 是塞来昔布的代谢物</span><span>B. 伐地昔布的N-酰化前药，可注射给药</span><span>C. 唯一的非选择性NSAID</span><span>D. 不经肝脏代谢</span></div></li>
+  <li>秋水仙碱治疗急性痛风性关节炎的作用机制是：
+    <div class="opts"><span>A. 抑制黄嘌呤氧化酶</span><span>B. 促进尿酸排泄</span><span>C. 结合微管蛋白抑制白细胞趋化</span><span>D. 阻断尿酸盐转运蛋白1</span></div></li>
+  <li>别嘌醇发挥黄嘌呤氧化酶抑制作用主要依赖于：
+    <div class="opts"><span>A. 别嘌醇原型本身的强效抑制</span><span>B. 活性代谢物奥昔嘌醇的协同抑制</span><span>C. 抑制肝脏CYP3A4</span><span>D. 直接结合尿酸盐</span></div></li>
+  <li>使用别嘌醇前建议筛查的基因是：
+    <div class="opts"><span>A. CYP2D6</span><span>B. HLA-B*5801</span><span>C. UGT1A1</span><span>D. BRCA1</span></div></li>
+  <li>丙磺舒可用于延长青霉素血药浓度的机制是：
+    <div class="opts"><span>A. 抑制青霉素水解酶</span><span>B. 竭争肾小管分泌通道</span><span>C. 抑制肝脏代谢青霉素</span><span>D. 增加血浆蛋白结合</span></div></li>
+  <li>苯溴马隆使用期间需特别监测的指标是：
+    <div class="opts"><span>A. 血糖</span><span>B. 肝功能</span><span>C. 血钙</span><span>D. 甲状腺功能</span></div></li>
+</ol>
+
+<h3>参考答案与解析</h3>
+<div class="answers">
+  <div><b>1. B</b>　阿司匹林不可逆乙酰化COX的Ser530位丝氨酸残基，小剂量选择性抑制血小板COX-1。</div>
+  <div><b>2. B</b>　过量时谷胱甘肽耗竭，CYP2E1氧化生成的NAPQI蓄积致肝细胞坏死。</div>
+  <div><b>3. B</b>　N-乙酰半胱氨酸补充谷胱甘肽，是对乙酰氨基酚中毒的特效解救药。</div>
+  <div><b>4. B</b>　氨基比林4位二甲氨基取代，可致严重粒细胞缺乏症已基本淘汰。</div>
+  <div><b>5. C</b>　吲哚环3位乙酸侧链提供COX结合所需的羧基。</div>
+  <div><b>6. B</b>　舒林酸为亚硫氧化物前药，需经肠道菌群还原为活性硫化物。</div>
+  <div><b>7. B</b>　在苯乙酸的α-碳上引入甲基是芳基丙酸类核心构效改造。</div>
+  <div><b>8. C</b>　萘普生以单一S(+)构型上市，活性显著高于R型。</div>
+  <div><b>9. B</b>　3位酰胺杂环由2-氨基吡啶换为5-甲基噻唑，使美洛昔康COX-2选择性更高。</div>
+  <div><b>10. B</b>　甲基磺酰基(SO₂CH₃)或磺酰胺基(SO₂NH₂)是选择性进入COX-2口袋的关键基团。</div>
+  <div><b>11. C</b>　罗非昔布因心血管血栓事件风险2004年撤市，是经典安全性案例。</div>
+  <div><b>12. B</b>　帕瑞昔布是伐地昔布的N-酰化前药，水溶性高，可注射，用于术后镖痰。</div>
+  <div><b>13. C</b>　秋水仙碱结合微管蛋白抑制白细胞趋化，抗炎但不降尿酸。</div>
+  <div><b>14. B</b>　别嘌醇被XO代谢为奥昔嘌醇，二者协同产生持续强效的降尿酸作用。</div>
+  <div><b>15. B</b>　HLA-B*5801阳性人群使用别嘌醇发生重症皮肤不良反应风险显著升高。</div>
+  <div><b>16. B</b>　丙磺舒竭争肾小管分泌通道，减少青霉素经肾排出，延长其血药浓度。</div>
+  <div><b>17. B</b>　苯溴马隆存在罕见但严重的肝毒性风险，用药期间需监测肝功能。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），线段交点为碳。本卡按《药物化学》第9版第八章三节编排；如某节老师没要求或有补充，告诉我增删。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

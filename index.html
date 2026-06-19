@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>药学复习 · 间隔重复 + 自测</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <meta name="theme-color" content="#1e6f5c" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>💊 药学复习</h1>
+    <p class="subtitle">主动回忆 × 间隔重复 — 把考点真正记进脑子里</p>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="review">🃏 卡片复习</button>
+    <button class="tab" data-tab="quiz">✍️ 自测刷题</button>
+    <button class="tab" data-tab="add">➕ 添加内容</button>
+    <button class="tab" data-tab="stats">📊 统计</button>
+    <a class="tab" href="./第04章-中枢神经-交互复习.html">📖 章节交互复习</a>
+  </nav>
+
+  <main>
+    <!-- ================= 卡片复习 ================= -->
+    <section id="review" class="panel active">
+      <div class="toolbar">
+        <label>科目：
+          <select id="reviewSubject"></select>
+        </label>
+        <div class="mode-buttons">
+          <button id="startDue" class="btn primary">开始复习到期卡片</button>
+          <button id="startCram" class="btn ghost">考前冲刺（全部）</button>
+        </div>
+      </div>
+      <div id="reviewIntro" class="intro">
+        <p id="dueSummary">加载中…</p>
+        <p class="hint">复习方法：先看正面问题，自己<b>在心里答一遍</b>，再翻面对照。然后按你掌握的程度评分，系统会自动安排下次复习时间（答错的会更快再出现）。</p>
+      </div>
+
+      <div id="reviewArea" class="hidden">
+        <div class="progress-line"><div id="reviewProgress" class="progress-fill"></div></div>
+        <div id="flashcard" class="flashcard">
+          <div class="card-subject" id="cardSubject"></div>
+          <div class="card-face" id="cardFront"></div>
+          <div class="card-back hidden" id="cardBack"></div>
+        </div>
+        <div id="flipRow" class="center">
+          <button id="flipBtn" class="btn primary big">显示答案</button>
+        </div>
+        <div id="rateRow" class="rate-row hidden">
+          <button class="btn rate again" data-q="0">重来<small>&lt;1天</small></button>
+          <button class="btn rate hard" data-q="3">困难<small id="hardInt"></small></button>
+          <button class="btn rate good" data-q="4">良好<small id="goodInt"></small></button>
+          <button class="btn rate easy" data-q="5">简单<small id="easyInt"></small></button>
+        </div>
+        <div class="center">
+          <button id="endReview" class="btn link">结束本次复习</button>
+        </div>
+      </div>
+
+      <div id="reviewDone" class="hidden done-box">
+        <h2>🎉 本轮复习完成！</h2>
+        <p id="reviewDoneMsg"></p>
+        <button class="btn primary" onclick="location.reload()">返回</button>
+      </div>
+    </section>
+
+    <!-- ================= 自测刷题 ================= -->
+    <section id="quiz" class="panel">
+      <div class="toolbar">
+        <label>科目：
+          <select id="quizSubject"></select>
+        </label>
+        <div class="mode-buttons">
+          <button id="startQuiz" class="btn primary">开始刷题</button>
+          <button id="startWrong" class="btn ghost">只练错题本</button>
+        </div>
+      </div>
+      <div id="quizIntro" class="intro">
+        <p id="quizSummary">加载中…</p>
+        <p class="hint">答错的题会自动进入<b>错题本</b>，考前重点再练一遍。</p>
+      </div>
+
+      <div id="quizArea" class="hidden">
+        <div class="progress-line"><div id="quizProgress" class="progress-fill"></div></div>
+        <div class="quiz-meta"><span id="quizCounter"></span><span id="quizScore"></span></div>
+        <div id="quizQ" class="quiz-q"></div>
+        <div id="quizOptions" class="quiz-options"></div>
+        <div id="quizFeedback" class="quiz-feedback hidden"></div>
+        <div class="center">
+          <button id="quizNext" class="btn primary hidden">下一题</button>
+        </div>
+      </div>
+
+      <div id="quizDone" class="hidden done-box">
+        <h2 id="quizDoneTitle"></h2>
+        <p id="quizDoneMsg"></p>
+        <button class="btn primary" onclick="location.reload()">返回</button>
+      </div>
+    </section>
+
+    <!-- ================= 添加内容 ================= -->
+    <section id="add" class="panel">
+      <h2>➕ 添加你自己的内容</h2>
+      <p class="hint">把老师划的重点、教材原句、或你做错的题加进来。保存在本浏览器中，下次打开还在。</p>
+
+      <div class="add-card">
+        <h3>添加记忆卡片</h3>
+        <label>科目 <input id="addCardSubject" type="text" placeholder="如：药物化学" /></label>
+        <label>正面（问题）<textarea id="addCardFront" rows="2" placeholder="如：阿司匹林的作用机制？"></textarea></label>
+        <label>背面（答案）<textarea id="addCardBack" rows="3" placeholder="如：不可逆乙酰化 COX…"></textarea></label>
+        <button id="saveCard" class="btn primary">保存卡片</button>
+        <span id="cardSaved" class="saved-msg"></span>
+      </div>
+
+      <div class="add-card">
+        <h3>添加选择题</h3>
+        <label>科目 <input id="addQzSubject" type="text" placeholder="如：药物化学" /></label>
+        <label>题干 <textarea id="addQzQ" rows="2" placeholder="题目内容"></textarea></label>
+        <label>选项 A <input id="addQzA" type="text" /></label>
+        <label>选项 B <input id="addQzB" type="text" /></label>
+        <label>选项 C <input id="addQzC" type="text" /></label>
+        <label>选项 D <input id="addQzD" type="text" /></label>
+        <label>正确答案
+          <select id="addQzAnswer"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select>
+        </label>
+        <label>解析 <textarea id="addQzExplain" rows="2" placeholder="为什么选这个"></textarea></label>
+        <button id="saveQuiz" class="btn primary">保存题目</button>
+        <span id="quizSaved" class="saved-msg"></span>
+      </div>
+
+      <div class="add-card data-tools">
+        <h3>数据备份</h3>
+        <p class="hint">导出会把你的全部进度和自建内容存成文件，换电脑或清缓存前先导出。</p>
+        <button id="exportData" class="btn ghost">导出备份</button>
+        <label class="import-label">导入备份<input id="importData" type="file" accept=".json" hidden /></label>
+        <button id="resetData" class="btn danger">清空所有进度</button>
+      </div>
+    </section>
+
+    <!-- ================= 统计 ================= -->
+    <section id="stats" class="panel">
+      <h2>📊 学习统计</h2>
+      <div id="statsGrid" class="stats-grid"></div>
+      <div id="subjectStats"></div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./service-worker.js');
+      });
+    }
+  </script>
+</body>
+</html>

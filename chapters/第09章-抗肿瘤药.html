@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第九章 抗肿瘤药 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .textonly{border:1px dashed var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:#fafbfd;}
+  .textonly h4{margin:0 0 6px;color:#5b6470;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第九章 · 抗肿瘤药</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Anticancer Drugs</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材五节）：
+  <ol>
+    <li>第一节 <b>生物烷化药</b>——氮芥类、乙烯亚胺类、亚硝基脲类、甲烷磺酸盐类、铂类配合物</li>
+    <li>第二节 <b>抗代谢药</b>——嘧啶拮抗药、嘌呤拮抗药、叶酸拮抗药</li>
+    <li>第三节 <b>抗肿瘤抗生素</b>——多肽类抗生素、蒽环类抗生素</li>
+    <li>第四节 <b>抗肿瘤的植物来源成分</b>——喜树碱类、长春碱类、紫杉烷类</li>
+    <li>第五节 <b>新型分子靶向抗肿瘤药</b>——激酶小分子抑制剂、组蛋白去乙酰化酶抑制剂、蛋白酶体抑制剂</li>
+  </ol>
+  <span class="note">⚠ 第三、四节中的天然产物类抗生素（放线菌素D/博来霉素/蒽环类）及植物来源成分（喜树碱/长春碱/紫杉醇）结构均极复杂（环肽、糖苷、大环二萜等），本卡<b>不强行画出结构以避免画错</b>，重点放在作用机制与不良反应对比记忆上。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 生物烷化药</h2>
+<p>共同机制：分子内含高反应性的烷基化基团，与DNA碱基（主要是鸟嘌呤N7）形成共价交联，破坏DNA复制与转录。</p>
+
+<h3>一、氮芥类</h3>
+<ul>
+  <li><span class="core">双(2-氯乙基)氨基母核</span>：N上两个2-氯乙基在体内成环生成高反应性的乙撙亚胺离子，进攻DNA形成单/双链烷化交联。</li>
+  <li>脂肪氮芥(氮芥原型)反应性过强、选择性差；引入苯环(美法仑/苯丁酸氮芥)可降低反应性提高肿瘤选择性；做成环状磷酰胺(环磷酰胺)则需肝脏活化才显效。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">氮芥</div><div class="en">Chlormethine</div>
+    <div class="paper"><canvas data-smiles="CN(CCCl)CCCl" width="230" height="150"></canvas></div>
+    <div class="pt">最早的烷化剂，反应性极强，毒性大</div></div>
+  <div class="mol"><div class="name">美法仑</div><div class="en">Melphalan</div>
+    <div class="paper"><canvas data-smiles="OC(=O)C(N)Cc1ccc(N(CCCl)CCCl)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">苯丙氨酸氮芥，借氨基酸转运体主动摄取；多发性骨髓瘤</div></div>
+  <div class="mol"><div class="name">苯丁酸氮芥</div><div class="en">Chlorambucil</div>
+    <div class="paper"><canvas data-smiles="OC(=O)CCCc1ccc(N(CCCl)CCCl)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">口服稳定、毒性较氮芥低；慢性淋巴细胞白血病</div></div>
+  <div class="mol"><div class="name">环磷酰胺</div><div class="en">Cyclophosphamide</div>
+    <div class="paper"><canvas data-smiles="O=P1(N(CCCl)CCCl)OCCCN1" width="230" height="150"></canvas></div>
+    <div class="pt">前药，肝CYP氧化为磷酰胺氮芥+丙烯醛；需美司钠解救膀胱毒性</div></div>
+  <div class="mol"><div class="name">异环磷酰胺</div><div class="en">Ifosfamide</div>
+    <div class="paper"><canvas data-smiles="O=P1(NCCCl)OCCCN1CCCl" width="230" height="150"></canvas></div>
+    <div class="pt">环磷酰胺的环位同分异构体，同样需美司钠预防</div></div>
+</div>
+
+<h3>二、乙烯亚胺类 / 三、亚硝基脲类 / 四、甲烷磺酸盐类</h3>
+<ul>
+  <li>乙烯亚胺环开环机制与氮芥相似；亚硝基脲(N-NO)分解生成烷化片段+氨甲酰化片段双重作用，<b>脂溶性高可透过血脑屏障</b>，是脑瘤代表用药；甲烷磺酸酯基为离去基团，双分子取代交联DNA。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">塞替派</div><div class="en">Thiotepa</div>
+    <div class="paper"><canvas data-smiles="S=P(N1CC1)(N1CC1)N1CC1" width="230" height="150"></canvas></div>
+    <div class="pt">三乙烯亚胺基；膀胱腔内灌注治浅表性膀胱癌</div></div>
+  <div class="mol"><div class="name">卡莫司汀</div><div class="en">Carmustine (BCNU)</div>
+    <div class="paper"><canvas data-smiles="ClCCNC(=O)N(CCCl)N=O" width="230" height="150"></canvas></div>
+    <div class="pt">脂溶性强可透过血脑屏障；脑肿瘤代表药</div></div>
+  <div class="mol"><div class="name">洛莫司汀</div><div class="en">Lomustine</div>
+    <div class="paper"><canvas data-smiles="ClCCNC(=O)N(N=O)C1CCCCC1" width="230" height="150"></canvas></div>
+    <div class="pt">环己基取代，口服有效</div></div>
+  <div class="mol"><div class="name">白消安</div><div class="en">Busulfan</div>
+    <div class="paper"><canvas data-smiles="CS(=O)(=O)OCCCCOS(C)(=O)=O" width="230" height="150"></canvas></div>
+    <div class="pt">对粒系造血干细胞高选择性；曾为CML经典用药</div></div>
+</div>
+
+<h3>五、铂类配合物</h3>
+<ul>
+  <li><span class="core">顺式铂(Ⅱ)配合物</span>：两个氯被水分子取代后生成的水合阳离子才是活性形式，与DNA鸟嘌呤N7结合形成链内/链间交联。<b>顺式构型是活性必需，反式几乎无活性</b>(经典考点)。</li>
+  <li>卡铂(环丁烷二甲酸离去基团，肾毒性显著减轻)、奥沙利铂(反式二氨基环己烷载体，对结直肠癌有效)均为后续改良铂类，本卡仅以顺铂为代表画出结构。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">顺铂</div><div class="en">Cisplatin</div>
+    <div class="paper"><canvas data-smiles="N[Pt](N)(Cl)Cl" width="230" height="150"></canvas></div>
+    <div class="pt">第一代铂类；肾毒性/耳毒性/严重呕吐为剂量限制性不良反应</div></div>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 抗代谢药</h2>
+
+<h3>一、嘧啶拮抗药</h3>
+<ul>
+  <li><span class="core">5-取代尿嘧啶骨架</span>：氟尿嘧啶(5-FU)以F取代尿嘧啶5位H，代谢为5-FdUMP后与胸苷酸合酶(TS)及四氢叶酸形成三元共价复合物，<b>竭争性抑制TS阻断dTMP合成</b>（核心考点）。</li>
+  <li>替加氟/卡莫氟均为5-FU前药，改善口服/降低毒性；阿糖胞苷为阿拉伯糖构型胞嘧啶核苷，主要用于急性白血病；吉西他滨为二氟胞苷，胰腺癌一线。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">氟尿嘧啶</div><div class="en">Fluorouracil (5-FU)</div>
+    <div class="paper"><canvas data-smiles="O=c1[nH]c(=O)c(F)c[nH]1" width="230" height="150"></canvas></div>
+    <div class="pt">竭争性抑制TS；DPD缺陷患者毒性显著增加</div></div>
+  <div class="mol"><div class="name">替加氟</div><div class="en">Tegafur</div>
+    <div class="paper"><canvas data-smiles="O=c1[nH]c(=O)c(F)cn1C1CCCO1" width="230" height="150"></canvas></div>
+    <div class="pt">5-FU前药，肝CYP缓慢释放5-FU</div></div>
+  <div class="mol"><div class="name">卡莫氟</div><div class="en">Carmofur</div>
+    <div class="paper"><canvas data-smiles="O=C(NCCCCCC)n1cc(F)c(=O)[nH]c1=O" width="230" height="150"></canvas></div>
+    <div class="pt">5-FU的N-己氨基甲酰基前药</div></div>
+  <div class="mol"><div class="name">阿糖胞苷</div><div class="en">Cytarabine</div>
+    <div class="paper"><canvas data-smiles="Nc1ccn(C2OC(CO)C(O)C2O)c(=O)n1" width="230" height="150"></canvas></div>
+    <div class="pt">阿拉伯糖构型，急性白血病诱导化疗</div></div>
+  <div class="mol"><div class="name">吉西他滨</div><div class="en">Gemcitabine</div>
+    <div class="paper"><canvas data-smiles="Nc1ccn(C2OC(CO)C(O)C2(F)F)c(=O)n1" width="230" height="150"></canvas></div>
+    <div class="pt">2',2'-二氟胞苷；胰腺癌一线</div></div>
+</div>
+
+<h3>二、嘌呤拮抗药</h3>
+<ul>
+  <li><span class="core">6-取代嘌呤骨架</span>：巯嘌呤(6-MP)以S取代次黄嘌呤6位O，经HGPRT活化为伪核苷酸竭争抑制嘌呤合成。<b>与别嘌醇(第八章)合用需减量1/3~1/4</b>——两者竭争同一黄嘌呤氧化酶代谢通路（经典跨章考点）。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">巯嘌呤</div><div class="en">Mercaptopurine (6-MP)</div>
+    <div class="paper"><canvas data-smiles="Sc1ncnc2[nH]cnc12" width="230" height="150"></canvas></div>
+    <div class="pt">急性淋巴细胞白血病维持治疗；与别嘌醇合用需减量</div></div>
+  <div class="mol"><div class="name">硫唑嘌呤</div><div class="en">Azathioprine</div>
+    <div class="paper"><canvas data-smiles="Cn1cc([N+](=O)[O-])nc1Sc1ncnc2[nH]cnc12" width="230" height="150"></canvas></div>
+    <div class="pt">6-MP前药；主要用于器官移植抗排异（非抗肿瘤）</div></div>
+</div>
+
+<h3>三、叶酸拮抗药</h3>
+<ul>
+  <li><span class="core">2,4-二氨基蝶啶骨架</span>：叶酸母核4位羰基替换为氨基后，对DHFR亲和力比天然叶酸高约1000倍，<b>竭争性、几乎不可逆抑制二氢叶酸还原酶(DHFR)</b>。大剂量化疗后须用<b>亚叶酸钙</b>解救正常细胞（核心考点）。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">甲氨蝶呤</div><div class="en">Methotrexate (MTX)</div>
+    <div class="paper"><canvas data-smiles="Nc1nc2nc(CN(C)c3ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc3)cnc2c(N)n1" width="230" height="150"></canvas></div>
+    <div class="pt">竭争抑制DHFR；亚叶酸钙解救是经典考点</div></div>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 抗肿瘤抗生素 <span class="tag t-info" style="background:var(--info-bg);color:var(--info-tx)">结构复杂仅文字记忆</span></h2>
+<p class="note">本节药物均为微生物发酵的天然产物，结构为环肽/糖苷/多环醖类，无法在无网核实下保证画图准确，故仅以文字方式记忆机制、代表药名与特征性毒性。</p>
+
+<div class="textonly">
+  <h4>一、多肽类抗生素</h4>
+  <ul>
+    <li><b>放线菌素D（actinomycin D）</b>：含两个环状五肽侧链的吩噁嗪酮类化合物，嵌入DNA双螫旋GC碱基对之间抑制RNA多聚酶转录。</li>
+    <li><b>博来霉素（bleomycin）</b>：糖肽类抗生素，螫合Fe²⁺并活化分子氧产生自由基直接氧化断裂DNA链。<b>特征性不良反应是肺纤维化</b>（与其他细胞毒药多以骨髓抑制为主不同，重要鉴别考点）。</li>
+  </ul>
+</div>
+<div class="textonly">
+  <h4>二、蒽环类抗生素</h4>
+  <ul>
+    <li><b>柔红霄素(daunorubicin)、多柔比星(doxorubicin)、表柔比星(epirubicin)</b>：共同的四环蒽环母核可嵌入DNA碱基对之间，并抑制拓扑异构酶Ⅱ阻止DNA解旋复制，兼具嵌入+拓扑酶抑制双重机制。</li>
+    <li>母核醖酮结构经还原酶/CYP450还原产生自由基与活性氧，是其<b>剂量累积性、不可逆心脏毒性</b>的分子基础——蒽环类最经典考点，需与博来霉素的肺毒性、铂类的肾毒性区分记忆。</li>
+    <li><b>米托蒽琼(mitoxantrone)</b>为非糖苷蒽环类似物，心脏毒性相对较轻，常用于蒽环类已达累积上限患者的替代选择。</li>
+  </ul>
+</div>
+
+<!-- ============ 第四节 ============ -->
+<h2>第四节 抗肿瘤的植物来源成分 <span class="tag t-info" style="background:var(--info-bg);color:var(--info-tx)">结构复杂仅文字记忆</span></h2>
+
+<div class="textonly">
+  <h4>一、喜树碱类</h4>
+  <ul>
+    <li><b>喜树碱(camptothecin)</b>：含内酯E环的五环母核，特异性抑制<b>拓扑异构酶Ⅰ(Topo Ⅰ)</b>，稳定Topo Ⅰ-DNA可裂解复合物致DNA单链断裂不能重连。</li>
+    <li>羟喜树碱、伊立替康(irinotecan，前药)、拓扑替康(topotecan)均为半合成衍生物，改善水溶性/口服性。</li>
+  </ul>
+</div>
+<div class="textonly">
+  <h4>二、长春碱类</h4>
+  <ul>
+    <li><b>长春碱(vinblastine)、长春新碱(vincristine)</b>：二聚吲哚生物碱，<b>抑制微管蛋白聚合</b>（阻止微管装配），使纺锤体不能形成，阻滞细胞于M期。</li>
+    <li>与紫杉烷类<b>机制相反</b>（紫杉烷促进微管聚合并过度稳定），是经典易混淆考点。长春新碱特征性毒性为<b>周围神经毒性</b>而非骨髓抑制（与长春碱形成对比，易错点）。</li>
+  </ul>
+</div>
+<div class="textonly">
+  <h4>三、紫杉烷类</h4>
+  <ul>
+    <li><b>紫杉醇(paclitaxel)</b>：红豆杉树皮来源的复杂二萜类化合物，<b>促进微管蛋白聚合并抑制其解聚</b>，使微管异常稳定不能完成纺锤体功能。</li>
+    <li><b>多西他赛(docetaxel)</b>为半合成衍生物，水溶性和活性均有所改善。</li>
+  </ul>
+</div>
+
+<!-- ============ 第五节 ============ -->
+<h2>第五节 新型分子靶向抗肿瘤药</h2>
+
+<h3>一、激酶小分子抑制剂</h3>
+<ul>
+  <li><span class="core">2-氨基嘧啶/喹唑啉激酶抑制剂骨架</span>：竭争性结合于蛋白激酶ATP结合口袋，模拟ATP腺嘌呤与铰链区残基相互作用阻断磷酸化。</li>
+  <li>伊马替尼为首个成功的小分子靶向药，靶向<b>BCR-ABL融合蛋白</b>(费城染色体阳性CML的致病基础)，开创了"分子靶向治疗"时代（核心考点）。</li>
+  <li>EGFR-TKI代际演进：一代(吉非替尼/厄洛替尼)为竭争性可逆抑制剂，约50%~60%患者因<b>T790M突变</b>耐药；三代(奥希替尼)通过与Cys797形成不可逆共价键对T790M仍有效（易考点）。</li>
+  <li>此外还有多靶点TKI索拉非尼(VEGFR/PDGFR/B-Raf)、ALK/c-Met抑制剂克唢替尼、CDK4/6抑制剂帕博西林、二代BCR-ABL抑制剂达沙替尼/尼洛替尼(克服除T315I外的耐药突变)，因结构复杂仅记药名靶点。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">伊马替尼</div><div class="en">Imatinib</div>
+    <div class="paper"><canvas data-smiles="Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1" width="230" height="150"></canvas></div>
+    <div class="pt">竭争BCR-ABL的ATP结合位点；CML一线靶向药</div></div>
+  <div class="mol"><div class="name">吉非替尼</div><div class="en">Gefitinib</div>
+    <div class="paper"><canvas data-smiles="COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1" width="230" height="150"></canvas></div>
+    <div class="pt">一代EGFR-TKI；T790M突变易耐药</div></div>
+  <div class="mol"><div class="name">厄洛替尼</div><div class="en">Erlotinib</div>
+    <div class="paper"><canvas data-smiles="COCCOc1cc2ncnc(Nc3cccc(C#C)c3)c2cc1OCCOC" width="230" height="150"></canvas></div>
+    <div class="pt">一代EGFR-TKI，机制同吉非替尼</div></div>
+</div>
+
+<h3>二、组蛋白去乙酰化酶抑制剂 / 三、蛋白酶体抑制剂</h3>
+<ul>
+  <li>异羟肟酸基团螫合HDAC活性中心锌离子抑制酶活性，使组蛋白维持高乙酰化、染色质松弛，促进抑癌基因表达。</li>
+  <li>硼酸基团与26S蛋白酶体催化亚基苏氨酸羟基形成可逆共价四面体复合物，竭争抑制糜蛋白酶样活性，促凋亡蛋白蓄积诱导肿瘤细胞凋亡。</li>
+  <li>二代药物<b>卡非佐米(Carfilzomib)</b>为四肽环氧酮类似物，与蛋白酶体催化位点形成<b>不可逆</b>共价结合，对硼替佐米耐药患者有效；结构为复杂多肽环氧酮，本卡仅文字记忆。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">伏立诺他</div><div class="en">Vorinostat (SAHA)</div>
+    <div class="paper"><canvas data-smiles="ONC(=O)CCCCCCC(=O)Nc1ccccc1" width="230" height="150"></canvas></div>
+    <div class="pt">首个HDAC抑制剂；皮肤T细胞淋巴瘤</div></div>
+  <div class="mol"><div class="name">硼替佐米</div><div class="en">Bortezomib</div>
+    <div class="paper"><canvas data-smiles="CC(C)CC(NC(=O)c1cnccn1)C(=O)NC(Cc1ccccc1)B(O)O" width="230" height="150"></canvas></div>
+    <div class="pt">含硼酸结构；多发性骨髓瘤标志性靶向药</div></div>
+</div>
+
+<!-- ============ 考点盒 ============ -->
+<h2>易考点 · 易错点 · 难点</h2>
+
+<div class="box exam">
+  <h4>★ 易考点（最常出）</h4>
+  <ul>
+    <li>环磷酰胺为前药，肝CYP活化生成磷酰胺氮芥(活性体)+<b>丙烯醛</b>(致出血性膀胱炎)，需联用<b>美司钠</b>解救。</li>
+    <li>顺铂<b>顺式构型</b>是活性必需，反式几乎无活性；剂量限制性毒性为肾毒性/耳毒性。</li>
+    <li>氟尿嘧啶竭争性抑制<b>胸苷酸合酶(TS)</b>，DPD缺陷患者毒性显著增加。</li>
+    <li>6-MP与<b>别嘌醇</b>合用需减量1/3~1/4（竭争同一黄嘌呤氧化酶代谢通路，跨章考点）。</li>
+    <li>甲氨蝶呤大剂量化疗须联用<b>亚叶酸钙</b>解救正常细胞。</li>
+    <li>蒽环类(多柔比星等)的<b>剂量累积性心脏毒性</b>；博来霉素的<b>肺纤维化</b>；这两者是天然产物类抗肿瘤药最重要的特征性毒性考点。</li>
+    <li>伊马替尼靶向<b>BCR-ABL融合蛋白</b>，开创分子靶向治疗时代；EGFR-TKI一代易因<b>T790M</b>突变耐药，三代奥希替尼可克服。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点（容易混）</h4>
+  <ul>
+    <li>长春碱类(抑制微管蛋白<b>聚合</b>) vs 紫杉烷类(<b>促进</b>微管蛋白聚合并过度稳定)——机制方向相反但都阻滞M期，别记混。</li>
+    <li>长春新碱以<b>周围神经毒性</b>为特征性不良反应，而非骨髓抑制（长春碱才以骨髓抑制为主）。</li>
+    <li>硫唑嘌呤虽是6-MP前药，但主要临床用途是<b>器官移植抗排异</b>，不是抗肿瘤一线用药，别和6-MP的抗白血病适应证混为一谈。</li>
+    <li>白消安曾是CML经典用药，现已基本被伊马替尼等BCR-ABL靶向药取代，复习时注意区分"历史用药"与"现行一线"。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>◆ 难点解析</h4>
+  <ul>
+    <li><b>烷化剂前药策略的统一逻辑：</b>环磷酰胺、异环磷酰胺都通过环状磷酰胺基团降低母体反应性，使药物能在血液中保持相对稳定地分布到全身，再依赖<b>肝脏选择性活化</b>（CYP450氧化）才在肿瘤增殖活跃组织附近释放出真正的烷化片段——这种"全身钝化+局部/代谢激活"的设计思路，与第八章舒林酸、第七章他克林→多奈哌齐等前药策略在哲学上是一致的，但环磷酰胺的活化是必需步骤而非单纯降低胃肠刺激。</li>
+    <li><b>蒽环类与铂类肾毒性、博来霉素肺毒性的机制共性与差异：</b>蒽环类和博来霉素的毒性本质都来自<b>自由基/活性氧损伤</b>（蒽环→心肌细胞线粒体富含氧化还原酶、对自由基最敏感；博来霉素→肺组织内源性博来霉素水解酶活性低、药物易蓄积），而顺铂的肾毒性更多是<b>原型药物经肾排出蓄积的直接细胞毒性</b>，机制本质不同——这也是为什么三者的预防策略完全不同（蒽环用右丙亚胺减少自由基、顺铂用水化利尿促排泄、博来霉素无特效解救只能限制累积剂量）。</li>
+  </ul>
+</div>
+
+<h2>自测题（18 题）</h2>
+<p class="note">建议：先盖住答案做完，再对照解析。错题回看对应小节。</p>
+<ol class="quiz">
+  <li>环磷酰胺发挥细胞毒作用前必须经过的关键步骤是：
+    <div class="opts"><span>A. 肾小球滤过</span><span>B. 肝脏CYP450氧化活化</span><span>C. 血浆酯酶水解</span><span>D. 肠道菌群代谢</span></div></li>
+  <li>预防环磷酰胺所致出血性膀胱炎应联用的药物是：
+    <div class="opts"><span>A. 亚叶酸钙</span><span>B. 美司钠</span><span>C. 别嘌醇</span><span>D. 谷胱甘肽</span></div></li>
+  <li>顺铂抗肿瘤活性必需的结构特征是：
+    <div class="opts"><span>A. 反式构型</span><span>B. 顺式构型</span><span>C. 四个氯离子</span><span>D. 两个氨分子均被取代</span></div></li>
+  <li>亚硝基脲类(如卡莫司汀)能用于脑肿瘤治疗的主要原因是：
+    <div class="opts"><span>A. 选择性杀伤神经元</span><span>B. 脂溶性强可透过血脑屏障</span><span>C. 不经肝脏代谢</span><span>D. 分子量极小</span></div></li>
+  <li>氟尿嘧啶(5-FU)的主要作用靶点是：
+    <div class="opts"><span>A. 二氢叶酸还原酶</span><span>B. 胸苷酸合酶(TS)</span><span>C. 拓扑异构酶Ⅰ</span><span>D. 核糖核苷酸还原酶</span></div></li>
+  <li>巯嘌呤(6-MP)与别嘌醇合用时应：
+    <div class="opts"><span>A. 增加6-MP剂量</span><span>B. 减量至1/3~1/4</span><span>C. 无需调整剂量</span><span>D. 改为静脉给药</span></div></li>
+  <li>硫唑嘌呤的主要临床用途是：
+    <div class="opts"><span>A. 急性淋巴细胞白血病</span><span>B. 器官移植抗排异</span><span>C. 慢性粒细胞白血病</span><span>D. 结直肠癌</span></div></li>
+  <li>甲氨蝶呤大剂量化疗后用于解救正常细胞的药物是：
+    <div class="opts"><span>A. 美司钠</span><span>B. 亚叶酸钙</span><span>C. 别嘌醇</span><span>D. 谷胱甘肽</span></div></li>
+  <li>博来霉素最具特征性的剂量限制性不良反应是：
+    <div class="opts"><span>A. 骨髓抑制</span><span>B. 肺纤维化</span><span>C. 心脏毒性</span><span>D. 周围神经毒性</span></div></li>
+  <li>蒽环类抗生素(如多柔比星)最经典的剂量累积性不良反应是：
+    <div class="opts"><span>A. 肺纤维化</span><span>B. 不可逆心脏毒性</span><span>C. 肾毒性</span><span>D. 出血性膀胱炎</span></div></li>
+  <li>喜树碱类药物(如拓扑替康)的作用靶点是：
+    <div class="opts"><span>A. 拓扑异构酶Ⅰ</span><span>B. 拓扑异构酶Ⅱ</span><span>C. 微管蛋白</span><span>D. 二氢叶酸还原酶</span></div></li>
+  <li>长春新碱与紫杉醇在微管蛋白上的作用方向是：
+    <div class="opts"><span>A. 两者均促进聚合</span><span>B. 两者均抑制聚合</span><span>C. 长春新碱抑制聚合，紫杉醇促进聚合</span><span>D. 长春新碱促进聚合，紫杉醇抑制聚合</span></div></li>
+  <li>长春新碱最具特征性的剂量限制性不良反应是：
+    <div class="opts"><span>A. 骨髓抑制</span><span>B. 周围神经毒性</span><span>C. 肺纤维化</span><span>D. 心脏毒性</span></div></li>
+  <li>伊马替尼的分子靶点是：
+    <div class="opts"><span>A. EGFR</span><span>B. BCR-ABL融合蛋白</span><span>C. VEGFR</span><span>D. 拓扑异构酶Ⅱ</span></div></li>
+  <li>第一代EGFR-TKI(吉非替尼/厄洛替尼)治疗后最常见的耐药机制是：
+    <div class="opts"><span>A. BCR-ABL过表达</span><span>B. EGFR T790M突变</span><span>C. KRAS突变</span><span>D. HER2扩增</span></div></li>
+  <li>能与EGFR Cys797形成不可逆共价键、克服T790M耐药的三代EGFR-TKI是：
+    <div class="opts"><span>A. 吉非替尼</span><span>B. 厄洛替尼</span><span>C. 奥希替尼</span><span>D. 伊马替尼</span></div></li>
+  <li>伏立诺他抑制HDAC的关键官能团是：
+    <div class="opts"><span>A. 硼酸基</span><span>B. 异羟肟酸基</span><span>C. 磺酰胺基</span><span>D. 羧酸基</span></div></li>
+  <li>硼替佐米抑制26S蛋白酶体的化学基础是：
+    <div class="opts"><span>A. 与催化亚基苏氨酸羟基形成可逆共价复合物</span><span>B. 竭争ATP结合口袋</span><span>C. 螫合锌离子</span><span>D. 嵌入DNA双链</span></div></li>
+</ol>
+
+<h3>参考答案与解析</h3>
+<div class="answers">
+  <div><b>1. B</b>　环磷酰胺为前药，需经肝CYP450氧化生成磷酰胺氮芥及丙烯醛才显细胞毒活性。</div>
+  <div><b>2. B</b>　美司钠在膀胱内与丙烯醛及4-羟基代谢物结合解毒，预防出血性膀胱炎。</div>
+  <div><b>3. B</b>　顺铂的顺式构型是与DNA交联发挥抗肿瘤活性所必需，反式异构体几乎无活性。</div>
+  <div><b>4. B</b>　亚硝基脲类脂溶性强，能透过血脑屏障，是治疗脑肿瘤的代表性烷化剂。</div>
+  <div><b>5. B</b>　5-FU代谢为5-FdUMP后竭争性抑制胸苷酸合酶(TS)，阻断dTMP合成。</div>
+  <div><b>6. B</b>　别嘌醇抑制黄嘌呤氧化酶使6-MP代谢减慢、毒性增加，需减量至1/3~1/4。</div>
+  <div><b>7. B</b>　硫唑嘌呤主要用于器官移植抗排异及自身免疫病，而非抗肿瘤一线治疗。</div>
+  <div><b>8. B</b>　亚叶酸钙(甲酰四氢叶酸)补充四氢叶酸库，解救被MTX抑制的正常细胞。</div>
+  <div><b>9. B</b>　博来霉素螫合Fe²⁺产生自由基损伤DNA，特征性不良反应是肺纤维化。</div>
+  <div><b>10. B</b>　蒽环类母核醖酮经还原产生自由基损伤心肌，致剂量累积性、不可逆心脏毒性。</div>
+  <div><b>11. A</b>　喜树碱类特异性抑制拓扑异构酶Ⅰ，稳定Topo Ⅰ-DNA可裂解复合物。</div>
+  <div><b>12. C</b>　长春新碱抑制微管蛋白聚合，紫杉醇促进微管蛋白聚合并使其过度稳定，机制相反。</div>
+  <div><b>13. B</b>　长春新碱以周围神经毒性为特征性剂量限制性不良反应，区别于长春碱的骨髓抑制。</div>
+  <div><b>14. B</b>　伊马替尼竭争性抑制BCR-ABL融合蛋白的酪氨酸激酶活性，是CML一线靶向药。</div>
+  <div><b>15. B</b>　约50%~60%患者在一代EGFR-TKI治疗后因继发EGFR T790M突变产生耐药。</div>
+  <div><b>16. C</b>　奥希替尼为三代EGFR-TKI，与Cys797形成不可逆共价键，对T790M突变仍有效。</div>
+  <div><b>17. B</b>　异羟肟酸基团螫合HDAC活性中心的锌离子，是其抑制酶活性的关键官能团。</div>
+  <div><b>18. A</b>　硼替佐米的硼酸基团与蛋白酶体催化亚基苏氨酸羟基形成可逆共价四面体复合物。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），粉=B(硼)，线段交点为碳；铂类配合物中心金属未特殊着色。本卡按《药物化学》第9版第九章五节编排，第三、四节天然产物类因结构过于复杂未画出具体结构式，重点记忆机制与特征性毒性即可。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

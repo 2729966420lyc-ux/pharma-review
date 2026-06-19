@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第四章 中枢神经系统药物 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第四章 · 中枢神经系统药物</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Central Nervous System Drugs</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核结构 / 构效关系 / 代表药 / 经典代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、新药、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材五节）：
+  <ol>
+    <li>第一节 <b>镇静催眠药</b>——巴比妥类、苯二氮䓬类、非苯二氮䓬类</li>
+    <li>第二节 <b>抗癫痫药</b>——苯妥英钠、二苯并氮䓬类（卡马西平）、丙戊酸钠</li>
+    <li>第三节 <b>抗精神病药</b>——吩噻嗪类、硫杂蒽类、丁酰苯类、二苯并二氮䓬类（非典型）</li>
+    <li>第四节 <b>抗抑郁药</b>——三环类、SSRIs、SNRIs</li>
+    <li>第五节 <b>镇痛药</b>——吗啡及衍生物、合成镇痛药、阿片受体</li>
+    <li>第六节 <b>神经退行性疾病治疗药物</b>——抗帕金森病药、抗阿尔茨海默病药</li>
+  </ol>
+  <span class="note">复习主线永远是：母核结构 → 构效关系（哪个位置改了会怎样）→ 代表药 → 代谢/理化性质。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 镇静催眠药</h2>
+
+<h3>一、巴比妥类（Barbiturates）</h3>
+<ul>
+  <li><span class="core">母核＝巴比妥酸（丙二酰脲）</span>，本身无镇静活性；必须 <span class="core">5,5-二取代</span>才有效。</li>
+  <li>构效：5位两取代基<span class="key">总碳数 4～8 活性最佳</span>；脂溶性↑→透过血脑屏障快→<b>起效快、作用时间短</b>。</li>
+  <li>性质：存在<span class="core">酮式⇌烯醇式互变异构</span>，烯醇式显弱酸性→可成<b>钠盐溶于水</b>（注射用）。</li>
+  <li>代表：苯巴比妥（长效，兼抗癫痫）。<span class="info">现因安全性低、易依赖，临床多被苯二氮䓬类取代。</span></li>
+</ul>
+
+<h3>二、苯二氮䓬类（Benzodiazepines, BZD）<span class="tag t-core">本节重点</span></h3>
+<ul>
+  <li><span class="core">母核：1,4-苯并二氮䓬</span>，典型为 5-苯基-1,4-苯并二氮䓬-2-酮。</li>
+  <li><span class="core">构效关系（高频考）：</span>
+    <ul>
+      <li>7位引入<b>吸电子基</b>（–Cl、–NO₂）→增效；</li>
+      <li>5位苯基的 <b>2′位</b>有吸电子取代→增效；</li>
+      <li><b>1,2位并合三唑环</b>→显著增效（艾司唑仑、三唑仑、阿普唑仑）；</li>
+      <li>3位引入 <b>–OH</b>→活性代谢物（奥沙西泮），可直接成药。</li>
+    </ul>
+  </li>
+  <li><span class="core">代谢链必记：</span>地西泮 → 去甲地西泮（去甲基）→ 奥沙西泮（3-羟基化）→ 葡萄糖醛酸结合排出。<b>中间产物多仍有活性</b>，故地西泮作用持久。</li>
+  <li>机制：作用于 <span class="key">GABA<sub>A</sub> 受体</span>的苯二氮䓬结合位点，增加 Cl⁻ 通道<b>开放频率</b>。</li>
+</ul>
+
+<h3>三、非苯二氮䓬类</h3>
+<ul>
+  <li><span class="info">唑吡坦（Zolpidem）</span>：咪唑并吡啶类，选择性作用于 ω₁(BZ₁) 受体，催眠为主、肌松/抗惊厥弱、依赖性小。佐匹克隆等同类。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">巴比妥酸</div><div class="en">Barbituric acid（母核）</div>
+    <div class="paper"><canvas data-smiles="O=C1CC(=O)NC(=O)N1" width="230" height="155"></canvas></div>
+    <div class="pt">丙二酰脲；5位为 CH₂，需双取代才有活性</div></div>
+  <div class="mol"><div class="name">苯巴比妥</div><div class="en">Phenobarbital</div>
+    <div class="paper"><canvas data-smiles="CCC1(c2ccccc2)C(=O)NC(=O)NC1=O" width="230" height="155"></canvas></div>
+    <div class="pt">5-乙基-5-苯基；长效</div></div>
+  <div class="mol"><div class="name">地西泮</div><div class="en">Diazepam（安定）</div>
+    <div class="paper"><canvas data-smiles="CN1c2ccc(Cl)cc2C(=NCC1=O)c1ccccc1" width="230" height="155"></canvas></div>
+    <div class="pt">7-Cl、5-苯基；1,4-苯并二氮䓬母核</div></div>
+  <div class="mol"><div class="name">奥沙西泮</div><div class="en">Oxazepam</div>
+    <div class="paper"><canvas data-smiles="OC1N=C(c2ccccc2)c2cc(Cl)ccc2NC1=O" width="230" height="155"></canvas></div>
+    <div class="pt">地西泮的 3-OH 活性代谢物；N1 去甲基</div></div>
+  <div class="mol"><div class="name">艾司唑仑</div><div class="en">Estazolam</div>
+    <div class="paper"><canvas data-smiles="C1=CC=C(C=C1)C2=NCC3=NC=NN3C4=C2C=C(C=C4)Cl" width="230" height="155"></canvas></div>
+    <div class="pt">1,2位并三唑环→增效</div></div>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 抗癫痫药</h2>
+<ul>
+  <li><span class="core">苯妥英钠（Phenytoin sodium）</span>：<span class="core">乙内酰脲（海因）类</span>，5,5-二苯基乙内酰脲钠盐。注意它与巴比妥酸都属"<b>环状酰脲</b>"，结构相似。
+    <ul>
+      <li>性质：强碱性钠盐，<span class="key">水溶液久置吸收空气中 CO₂ 析出苯妥英</span>沉淀（考点）。</li>
+      <li>代谢：苯环<b>对位羟基化</b>，存在饱和（非线性）动力学。</li>
+    </ul>
+  </li>
+  <li><span class="core">二苯并氮䓬类——卡马西平（Carbamazepine）</span>：代谢生成 <span class="key">10,11-环氧化物</span>（既有活性也与毒性相关）。结构与三环抗抑郁药丙咪嗪相似。</li>
+  <li><span class="info">丙戊酸钠</span>：支链脂肪酸（2-丙基戊酸），<b>广谱</b>抗癫痫，结构最简单。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">苯妥英</div><div class="en">Phenytoin</div>
+    <div class="paper"><canvas data-smiles="O=C1NC(=O)NC1(c2ccccc2)c2ccccc2" width="230" height="155"></canvas></div>
+    <div class="pt">乙内酰脲核，5,5-二苯基；钠盐久置吸 CO₂ 析出</div></div>
+  <div class="mol"><div class="name">卡马西平</div><div class="en">Carbamazepine</div>
+    <div class="paper"><canvas data-smiles="NC(=O)N1c2ccccc2C=Cc2ccccc21" width="230" height="155"></canvas></div>
+    <div class="pt">二苯并氮䓬；代谢生成 10,11-环氧化物</div></div>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 抗精神病药</h2>
+
+<h3>一、吩噻嗪类（Phenothiazines）<span class="tag t-core">本节重点</span></h3>
+<ul>
+  <li><span class="core">母核：吩噻嗪（三环）</span>，代表药氯丙嗪。</li>
+  <li><span class="core">构效关系：</span>
+    <ul>
+      <li><b>2位</b>需有<b>吸电子取代</b>（–Cl、–CF₃）且结构不对称→增效；</li>
+      <li><b>10位 N 上的侧链与 N 相隔 3 个碳</b>（三亚甲基）时活性最佳，末端为叔胺；</li>
+      <li>末端换成<b>哌嗪基</b>侧链（奋乃静、氟奋乃静、三氟拉嗪）→抗精神病更强。</li>
+    </ul>
+  </li>
+  <li>性质：<span class="key">易氧化变色、有光毒性→需避光保存</span>。</li>
+  <li>机制/副作用：阻断中脑-边缘系统 D₂ 受体；阻断黑质-纹状体 D₂ 致<b>锥体外系反应</b>。</li>
+</ul>
+
+<h3>二、其他类（对比记忆）</h3>
+<ul>
+  <li><span class="key">硫杂蒽类</span>：把吩噻嗪 10位 N 换成 C 并成双键，产生<b>顺反异构</b>，<b>顺式(Z)活性强</b>（氯普噻吨）。</li>
+  <li><span class="key">丁酰苯类——氟哌啶醇</span>：强效阻断 D₂，抗幻觉妄想强，但<b>锥体外系反应明显</b>。</li>
+  <li><span class="key">二苯并二氮䓬类——氯氮平</span>：<span class="info">非典型抗精神病药</span>，对 D₂ 亲和力低、主要作用于 5-HT₂A，<b>锥体外系反应少</b>，但有<b>粒细胞缺乏</b>风险（需查血象）。奥氮平、喹硫平同属此类。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">氯丙嗪</div><div class="en">Chlorpromazine</div>
+    <div class="paper"><canvas data-smiles="CN(C)CCCN1c2ccccc2Sc2ccc(Cl)cc21" width="230" height="155"></canvas></div>
+    <div class="pt">吩噻嗪三环；2-Cl；N 侧链相隔 3 个碳</div></div>
+  <div class="mol"><div class="name">氟哌啶醇</div><div class="en">Haloperidol</div>
+    <div class="paper"><canvas data-smiles="O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1" width="230" height="155"></canvas></div>
+    <div class="pt">丁酰苯类；强效 D₂ 阻断</div></div>
+  <div class="mol"><div class="name">氯氮平</div><div class="en">Clozapine</div>
+    <div class="paper"><canvas data-smiles="CN1CCN(CC1)C2=Nc3ccccc3Nc3ccc(Cl)cc23" width="230" height="155"></canvas></div>
+    <div class="pt">非典型；锥外系少，但有粒细胞缺乏风险</div></div>
+</div>
+
+<!-- ============ 第四节 ============ -->
+<h2>第四节 抗抑郁药</h2>
+<ul>
+  <li><span class="key">三环类（TCAs）——丙咪嗪、阿米替林</span>：抑制 NE 与 5-HT 的再摄取。
+    <span class="core">注意：丙咪嗪母核（二苯并氮䓬）与抗癫痫药卡马西平极像，区别只在中间桥</span>——卡马西平是 <b>–CH=CH–</b>（双键），丙咪嗪是 <b>–CH₂CH₂–</b>。</li>
+  <li><span class="key">选择性 5-HT 再摄取抑制剂（SSRIs）</span>：氟西汀、帕罗西汀、舍曲林、西酞普兰。<span class="info">副作用少、安全性高，现为一线。</span></li>
+  <li><span class="info">SNRIs（NE/5-HT 双重再摄取抑制）：文拉法辛、度洛西汀。</span></li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">丙咪嗪</div><div class="en">Imipramine</div>
+    <div class="paper"><canvas data-smiles="CN(C)CCCN1c2ccccc2CCc2ccccc21" width="230" height="155"></canvas></div>
+    <div class="pt">三环抗抑郁；中间桥为 –CH₂CH₂–（对比卡马西平的 C=C）</div></div>
+</div>
+
+<!-- ============ 第五节 ============ -->
+<h2>第五节 镇痛药</h2>
+
+<h3>一、吗啡及其衍生物 <span class="tag t-core">本节核心</span></h3>
+<ul>
+  <li><span class="core">吗啡结构：菲核 + 哌啶环，共 5 个环</span>。关键基团：<span class="core">3-酚羟基、6-醇羟基、4,5-环氧桥、17-N-甲基</span>。</li>
+  <li><span class="core">构效关系：</span>
+    <ul>
+      <li><b>3-酚羟基</b>游离→镇痛最强；<b>甲基化→可待因</b>（镇痛减弱、镇咳为主）；</li>
+      <li><b>3,6-双乙酰化→海洛因</b>，脂溶性大幅增加、易入脑→成瘾性强（管制）；</li>
+      <li><b>17位 N-甲基</b>是镇痛必需的碱性中心；N 上换大基团（烯丙基）可变为拮抗剂（纳洛酮）。</li>
+    </ul>
+  </li>
+</ul>
+
+<h3>二、合成镇痛药</h3>
+<ul>
+  <li><span class="key">哌啶类——哌替啶（度冷丁）</span>：苯基哌啶，是吗啡的<b>简化（开环）结构</b>。</li>
+  <li><span class="key">芬太尼及其衍生物</span>（舒芬太尼、瑞芬太尼）：4-苯胺基哌啶，<b>镇痛极强、起效快</b>。</li>
+  <li><span class="info">美沙酮</span>（开链氨基酮，用于戒毒维持）；<span class="info">喷他佐辛</span>（苯吗喃类，激动-拮抗型）。</li>
+</ul>
+
+<h3>三、阿片受体与拮抗剂 <span class="tag t-key">了解+重点</span></h3>
+<ul>
+  <li>阿片受体：μ、κ、δ；内源性配体为脑啡肽、内啡肽、强啡肽。</li>
+  <li><span class="key">纳洛酮</span>：阿片受体<b>拮抗剂</b>，用于阿片类<b>中毒解救</b>。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">吗啡</div><div class="en">Morphine</div>
+    <div class="paper"><canvas data-smiles="CN1CCC23C4C1CC5=C2C(=C(C=C5)O)OC3C(C=C4)O" width="230" height="155"></canvas></div>
+    <div class="pt">5 环；3-酚OH / 6-醇OH / 4,5-环氧 / 17-N-甲基</div></div>
+  <div class="mol"><div class="name">可待因</div><div class="en">Codeine</div>
+    <div class="paper"><canvas data-smiles="CN1CCC23C4C1CC5=C2C(=C(C=C5)OC)OC3C(C=C4)O" width="230" height="155"></canvas></div>
+    <div class="pt">吗啡 3-OH 甲基化→镇痛弱、镇咳</div></div>
+  <div class="mol"><div class="name">哌替啶</div><div class="en">Pethidine</div>
+    <div class="paper"><canvas data-smiles="CCOC(=O)C1(c2ccccc2)CCN(C)CC1" width="230" height="155"></canvas></div>
+    <div class="pt">苯基哌啶，吗啡简化结构</div></div>
+  <div class="mol"><div class="name">芬太尼</div><div class="en">Fentanyl</div>
+    <div class="paper"><canvas data-smiles="CCC(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1" width="230" height="155"></canvas></div>
+    <div class="pt">4-苯胺基哌啶；镇痛极强</div></div>
+</div>
+
+<!-- ============ 第六节 ============ -->
+<h2>第六节 神经退行性疾病治疗药物</h2>
+
+<h3>一、抗帕金森病药（Antiparkinsonian Drugs）<span class="tag t-core">本节重点</span></h3>
+<ul>
+  <li><span class="core">左旋多巴（Levodopa）</span>：3,4-二羟基苯丙氨酸，可经主动转运穿过血脑屏障，入脑后由多巴脱羧酶转化为多巴胺补充脑内不足。<span class="key">外周也会被大量脱羧分解（仅约1%入脑），须与外周脱羧酶抑制剂（卡比多巴、苄丝肼）联用</span>以减少恶心呕吐等外周副作用、提高入脑量。</li>
+  <li><span class="key">多巴胺受体激动剂</span>：分<b>麦角碱类</b>（溴隐亭、培高利特、卡麦角林——长期用易致心脏瓣膜纤维化，已少用）和<b>非麦角类</b>（普拉克索、罗匹尼罗——更常用、安全性更好），可单用或减少左旋多巴用量。</li>
+  <li><span class="key">MAO-B 抑制剂（司来吉兰）/ COMT 抑制剂（恩他卡朋、托卡朋）</span>：均为左旋多巴增效辅助药；COMT 抑制剂结构上保留<b>邻苯二酚（儿茶酚）</b>母核与底物竞争；<span class="info">托卡朋有肝毒性需定期监测肝功能</span>。</li>
+  <li><span class="info">金刚烷胺</span>：兼具<b>抗病毒（甲型流感 M2 蛋白阻滞）</b>与<b>抗帕金森（促 DA 释放 + 拮抗谷氨酸 NMDA 受体）</b>双重作用；<span class="info">苯海索</span>为中枢抗胆碱药，改善震颤为主。</li>
+</ul>
+
+<h3>二、抗阿尔茨海默病药（Anti-Alzheimer's Disease Drugs）<span class="tag t-core">本节重点</span></h3>
+<ul>
+  <li><span class="core">乙酰胆碱酯酶抑制剂（AChEI）</span>：按结构演进分四类——<b>氨基吖啶类</b>（他克林，第一代，因肝毒性已少用）→<b>哌啶苄基类</b>（多奈哌齐，目前一线首选）→<b>氨基甲酸酯类</b>（卡巴拉汀，兼抑制丁酰胆碱酯酶）→<b>生物碱类</b>（加兰他敏、石杉碱甲）。<span class="key">均只能改善症状、不能阻止病情进展</span>。</li>
+  <li><span class="key">NMDA 受体拮抗剂——美金刚</span>：金刚烷胺的双甲基衍生物，结构相近但作用机制不同（<b>非竞争性拮抗 NMDA 受体</b>，保护神经元免受谷氨酸兴奋性毒性），用于<b>中重度</b> AD，可与 AChEI 联合应用。</li>
+</ul>
+
+<div class="grid">
+  <div class="mol"><div class="name">左旋多巴</div><div class="en">Levodopa</div>
+    <div class="paper"><canvas data-smiles="NC(Cc1ccc(O)c(O)c1)C(=O)O" width="230" height="155"></canvas></div>
+    <div class="pt">3,4-二羟基苯丙氨酸；需与外周脱羧酶抑制剂联用</div></div>
+  <div class="mol"><div class="name">普拉克索</div><div class="en">Pramipexole</div>
+    <div class="paper"><canvas data-smiles="CCCNC1CCc2sc(N)nc2C1" width="230" height="155"></canvas></div>
+    <div class="pt">非麦角类多巴胺受体激动剂</div></div>
+  <div class="mol"><div class="name">金刚烷胺</div><div class="en">Amantadine</div>
+    <div class="paper"><canvas data-smiles="NC1CC2CC3CC1CC(C2)C3" width="230" height="155"></canvas></div>
+    <div class="pt">金刚烷骨架；兼抗病毒与抗帕金森作用</div></div>
+  <div class="mol"><div class="name">多奈哌齐</div><div class="en">Donepezil</div>
+    <div class="paper"><canvas data-smiles="COc1cc2c(cc1OC)C(=O)C(CC1CCN(Cc3ccccc3)CC1)C2" width="230" height="155"></canvas></div>
+    <div class="pt">哌啶苄基类 AChEI；轻中度 AD 一线首选</div></div>
+  <div class="mol"><div class="name">美金刚</div><div class="en">Memantine</div>
+    <div class="paper"><canvas data-smiles="CC12CC3(C)CC(C1)(N)CC(C2)C3" width="230" height="155"></canvas></div>
+    <div class="pt">金刚烷骨架双甲基衍生物；NMDA受体拮抗剂</div></div>
+</div>
+
+<!-- ============ 考点盒 ============ -->
+<h2>易考点 · 易错点 · 难点</h2>
+
+<div class="box exam">
+  <h4>★ 易考点（最常出）</h4>
+  <ul>
+    <li>苯二氮䓬类的<b>构效关系四点</b>（7位吸电子 / 5-苯基2′位 / 1,2并三唑环 / 3-OH）。</li>
+    <li>地西泮 → 去甲地西泮 → 奥沙西泮的<b>代谢链</b>。</li>
+    <li>吩噻嗪类构效：2位吸电子取代、侧链<b>隔3个碳</b>、哌嗪基增效。</li>
+    <li>吗啡四个关键基团与药效的关系；可待因/海洛因的结构改造。</li>
+    <li>各类母核的名称与归属：巴比妥酸、乙内酰脲、吩噻嗪、丁酰苯、二苯并氮䓬。</li>
+    <li>左旋多巴须与外周脱羧酶抑制剂（卡比多巴/苄丝肼）联用的原因；AChEI 四类结构演进（他克林→多奈哌齐→卡巴拉汀→加兰他敏/石杉碱甲）。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点（容易混）</h4>
+  <ul>
+    <li><b>卡马西平 vs 丙咪嗪</b>：母核几乎一样，区别只在中间桥（C=C vs CH₂CH₂），一个抗癫痫、一个抗抑郁。</li>
+    <li><b>苯妥英 vs 巴比妥酸</b>：都是环状酰脲，但苯妥英是<b>五元乙内酰脲</b>、巴比妥酸是<b>六元</b>。</li>
+    <li>硫杂蒽类是<b>顺式</b>活性强；而己烯雌酚（别章）是反式——<b>顺反哪个有效要分别记，别套用</b>。</li>
+    <li>巴比妥类的酸性来自<b>烯醇式互变</b>，不是直接有羧基。</li>
+    <li>氯氮平锥体外系反应<b>少</b>（非典型），但有<b>粒细胞缺乏</b>这个独有风险，别只记"副作用小"。</li>
+    <li><b>金刚烷胺 vs 美金刚</b>：结构都是金刚烷骨架（一个单胺、一个双甲基胺衍生物），但金刚烷胺主要促 DA 释放兼抗病毒，美金刚是 NMDA 受体拮抗剂用于 AD，别混用适应症。</li>
+    <li>外周脱羧酶抑制剂（卡比多巴/苄丝肼）<b>本身不能通过血脑屏障</b>，只在外周起作用——不是因为它们没有活性，而是分子极性强、分子量大。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>◆ 难点解析</h4>
+  <ul>
+    <li><b>为什么 7位吸电子基增效？</b> 影响苯并二氮䓬环的电子分布与受体结合构象，增强与 GABA<sub>A</sub>-BZD 位点的亲和力。</li>
+    <li><b>为什么并三唑环增效？</b> 三唑环提供额外结合位点并改变电子云，使艾司唑仑、三唑仑等小剂量即起效。</li>
+    <li><b>吩噻嗪侧链"3个碳"的本质</b>：三亚甲基使末端碱性氮与母核的空间距离恰好匹配 D₂ 受体；隔2个碳（如某些抗组胺/抗过敏构型）则抗精神病活性弱。</li>
+    <li><b>吗啡 N-取代基决定激动/拮抗</b>：N-甲基为激动剂；换成 N-烯丙基/环丙甲基则转为拮抗剂（纳洛酮、纳曲酮）——同一骨架功能反转。</li>
+  </ul>
+</div>
+
+<h2>自测题（15 题）</h2>
+<p class="note">建议：先把下面答案区盖住，自己做完再对照。错题记得回看对应小节。</p>
+<ol class="quiz">
+  <li>苯二氮䓬类镇静催眠药的基本母核是：
+    <div class="opts"><span>A. 巴比妥酸</span><span>B. 1,4-苯并二氮䓬</span><span>C. 吩噻嗪</span><span>D. 乙内酰脲</span></div></li>
+  <li>地西泮的活性代谢物、且可直接作为药物使用的是：
+    <div class="opts"><span>A. 奥沙西泮</span><span>B. 苯妥英</span><span>C. 可待因</span><span>D. 氯氮平</span></div></li>
+  <li>巴比妥类可制成钠盐供注射，是因为其分子：
+    <div class="opts"><span>A. 含羧基</span><span>B. 酮式-烯醇式互变显弱酸性</span><span>C. 含氨基显碱性</span><span>D. 含磺酸基</span></div></li>
+  <li>苯妥英钠水溶液久置变浑浊、析出沉淀，原因是：
+    <div class="opts"><span>A. 被氧化</span><span>B. 吸收 CO₂ 析出苯妥英</span><span>C. 酯键水解</span><span>D. 见光分解</span></div></li>
+  <li>卡马西平与活性（及毒性）相关的主要代谢物是：
+    <div class="opts"><span>A. 10,11-环氧化物</span><span>B. NAPQI</span><span>C. 葡萄糖醛酸结合物</span><span>D. 对位羟基物</span></div></li>
+  <li>吩噻嗪类抗精神病药构效中，10位氮上侧链与氮相隔几个碳活性最佳：
+    <div class="opts"><span>A. 1 个</span><span>B. 2 个</span><span>C. 3 个</span><span>D. 4 个</span></div></li>
+  <li>下列属于丁酰苯类抗精神病药的是：
+    <div class="opts"><span>A. 氯丙嗪</span><span>B. 氟哌啶醇</span><span>C. 氯氮平</span><span>D. 丙咪嗪</span></div></li>
+  <li>关于氯氮平，正确的是：
+    <div class="opts"><span>A. 属典型抗精神病药</span><span>B. 锥体外系反应强</span><span>C. 可致粒细胞缺乏，需监测血象</span><span>D. 强效阻断 D₂</span></div></li>
+  <li>卡马西平与丙咪嗪母核相似，二者中间桥的区别是：
+    <div class="opts"><span>A. 卡马西平为 –CH₂CH₂–，丙咪嗪为 –CH=CH–</span><span>B. 卡马西平为 –CH=CH–，丙咪嗪为 –CH₂CH₂–</span><span>C. 卡马西平含硫桥</span><span>D. 丙咪嗪含氧桥</span></div></li>
+  <li>吗啡 3位酚羟基甲基化后得到的药物是：
+    <div class="opts"><span>A. 海洛因</span><span>B. 可待因</span><span>C. 纳洛酮</span><span>D. 哌替啶</span></div></li>
+  <li>海洛因比吗啡更易成瘾，主要原因是：
+    <div class="opts"><span>A. 分子量更大</span><span>B. 3,6-二乙酰化使脂溶性增大、更易入脑</span><span>C. 含氮更多</span><span>D. 水溶性增大</span></div></li>
+  <li>阿片类药物中毒的拮抗（解救）药是：
+    <div class="opts"><span>A. 纳洛酮</span><span>B. 氟马西尼</span><span>C. 毒扁豆碱</span><span>D. 阿托品</span></div></li>
+  <li>下列属于吗啡的简化（开环）合成镇痛药的是：
+    <div class="opts"><span>A. 可待因</span><span>B. 哌替啶</span><span>C. 苯巴比妥</span><span>D. 氯丙嗪</span></div></li>
+  <li>苯二氮䓬类的作用机制是：
+    <div class="opts"><span>A. 阻断 D₂ 受体</span><span>B. 作用于 GABA_A 受体 BZ 位点，增加 Cl⁻ 通道开放频率</span><span>C. 抑制单胺再摄取</span><span>D. 阻断钠通道</span></div></li>
+  <li>选择性 5-HT 再摄取抑制剂（SSRI）的代表药是：
+    <div class="opts"><span>A. 氟西汀</span><span>B. 丙咪嗪</span><span>C. 氟哌啶醇</span><span>D. 地西泮</span></div></li>
+  <li>左旋多巴必须与外周脱羧酶抑制剂联用的主要原因是：
+    <div class="opts"><span>A. 增强中枢活性</span><span>B. 减少外周分解、降低恶心呕吐等副作用并提高入脑量</span><span>C. 防止过敏</span><span>D. 延长保质期</span></div></li>
+  <li>下列属于非麦角类多巴胺受体激动剂的是：
+    <div class="opts"><span>A. 溴隐亭</span><span>B. 普拉克索</span><span>C. 卡比多巴</span><span>D. 司来吉兰</span></div></li>
+  <li>金刚烷胺与美金刚的主要区别是：
+    <div class="opts"><span>A. 二者结构完全不同</span><span>B. 金刚烷胺促DA释放兼抗病毒，美金刚为NMDA受体拮抗剂用于AD</span><span>C. 美金刚用于帕金森病，金刚烷胺用于AD</span><span>D. 二者均为AChEI</span></div></li>
+  <li>目前轻中度阿尔茨海默病治疗的一线首选 AChEI 是：
+    <div class="opts"><span>A. 他克林</span><span>B. 多奈哌齐</span><span>C. 美金刚</span><span>D. 金刚烷胺</span></div></li>
+</ol>
+
+<h3>参考答案与解析</h3>
+<div class="answers">
+  <div><b>1. B</b>　1,4-苯并二氮䓬是 BZD 类母核。</div>
+  <div><b>2. A</b>　地西泮经去甲基、3-羟基化生成奥沙西泮，本身即活性药。</div>
+  <div><b>3. B</b>　巴比妥酸有酮式-烯醇式互变，烯醇式弱酸性可成钠盐。</div>
+  <div><b>4. B</b>　强碱性钠盐吸收空气中 CO₂，使苯妥英游离析出。</div>
+  <div><b>5. A</b>　卡马西平代谢生成 10,11-环氧化物，与疗效及毒性均相关。</div>
+  <div><b>6. C</b>　侧链与氮相隔 3 个碳（三亚甲基）时与 D₂ 受体匹配最佳。</div>
+  <div><b>7. B</b>　氟哌啶醇为丁酰苯类；氯丙嗪为吩噻嗪类、丙咪嗪为三环抗抑郁药。</div>
+  <div><b>8. C</b>　氯氮平为非典型药，锥外系少，但有粒细胞缺乏风险，须查血象。</div>
+  <div><b>9. B</b>　卡马西平中间桥为 –CH=CH–（双键），丙咪嗪为 –CH₂CH₂–。</div>
+  <div><b>10. B</b>　3-OH 甲基化 → 可待因（镇痛弱、镇咳）。</div>
+  <div><b>11. B</b>　3,6-二乙酰化大幅提高脂溶性，更快透过血脑屏障。</div>
+  <div><b>12. A</b>　纳洛酮为阿片受体拮抗剂，用于阿片中毒解救（氟马西尼解救 BZD）。</div>
+  <div><b>13. B</b>　哌替啶为苯基哌啶类，是吗啡的开环简化结构。</div>
+  <div><b>14. B</b>　BZD 作用于 GABA_A-BZ 位点，增加 Cl⁻ 通道开放频率。</div>
+  <div><b>15. A</b>　氟西汀为经典 SSRI。</div>
+  <div><b>16. B</b>　外周脱羧酶抑制剂减少左旋多巴外周分解，降低副作用并提高入脑量。</div>
+  <div><b>17. B</b>　普拉克索为非麦角类；溴隐亭为麦角类，卡比多巴是脱羧酶抑制剂，司来吉兰是MAO-B抑制剂。</div>
+  <div><b>18. B</b>　金刚烷胺促DA释放兼抗病毒（抗帕金森），美金刚为NMDA受体拮抗剂（用于AD），机制与适应症均不同。</div>
+  <div><b>19. B</b>　多奈哌齐为哌啶苄基类AChEI，目前轻中度AD一线首选；他克林因肝毒性已少用。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），线段交点为碳。本卡按《药物化学》第9版第四章六节编排；如某节老师没要求或有补充，告诉我增删。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:155,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

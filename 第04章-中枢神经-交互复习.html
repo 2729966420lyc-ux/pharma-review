@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>中枢神经系统药物 · 交互复习</title>
+<style>
+  :root{
+    --core-bg:#fdecec;--core-tx:#b3261e;--key-bg:#fff3da;--key-tx:#9a6700;
+    --info-bg:#e8f1fd;--info-tx:#1456a0;--brand:#2563eb;--brand-d:#1d4ed8;
+    --ink:#1f2630;--muted:#5b6470;--line:#e6e9ef;--bg:#eef1f6;--paper:#fff;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.7;}
+  header{text-align:center;padding:24px 16px 6px;}
+  header h1{margin:0;font-size:24px;}
+  header p{margin:5px 0 0;color:var(--muted);font-size:14px;}
+  .wrap{max-width:1000px;margin:0 auto;padding:10px 18px 70px;}
+  .crumb{font-size:14px;color:var(--muted);margin:14px 2px 18px;min-height:20px;}
+  .crumb a{color:var(--brand);cursor:pointer;text-decoration:none;}
+  .crumb a:hover{text-decoration:underline;}
+  .crumb .sep{margin:0 6px;color:#aab;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 16px;
+    cursor:pointer;transition:.15s;box-shadow:0 2px 10px rgba(0,0,0,.04);}
+  .card:hover{border-color:var(--brand);transform:translateY(-2px);box-shadow:0 6px 18px rgba(37,99,235,.12);}
+  .card .ic{font-size:30px;}
+  .card .t{font-size:18px;font-weight:600;margin-top:6px;}
+  .card .d{font-size:13px;color:var(--muted);margin-top:4px;}
+  .sectit{font-size:15px;color:var(--muted);margin:6px 2px 12px;}
+  .detail{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  @media(max-width:760px){.detail{grid-template-columns:1fr;}}
+  .panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.04);}
+  .panel h3{margin:0 0 4px;font-size:18px;}
+  .panel .en{color:var(--muted);font-size:13px;margin-bottom:6px;}
+  .molbox{background:#fff;border:1px solid var(--line);border-radius:10px;text-align:center;padding:6px;margin:10px 0;min-height:140px;display:flex;align-items:center;justify-content:center;}
+  .molbox svg{max-width:100%;height:auto;}
+  .label{display:inline-block;font-size:12px;background:var(--info-bg);color:var(--info-tx);padding:2px 9px;border-radius:6px;margin-bottom:8px;}
+  .sar{list-style:none;padding:0;margin:6px 0;}
+  .sar li{font-size:14px;padding:7px 10px;background:#f7f9fc;border-left:3px solid var(--brand);border-radius:0 7px 7px 0;margin:6px 0;}
+  .poshint{font-size:12px;color:var(--muted);margin:2px 0 0;}
+  .drugbtns{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px;}
+  .dbtn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:9px;padding:8px 13px;
+    cursor:pointer;font:inherit;font-size:14px;transition:.12s;position:relative;}
+  .dbtn:hover{border-color:var(--brand);}
+  .dbtn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+  .dbtn.imp{border-color:#f0b4b4;color:var(--core-tx);}
+  .dbtn.imp:after{content:"重点";font-size:9px;background:var(--core-bg);color:var(--core-tx);border-radius:4px;padding:0 3px;margin-left:5px;vertical-align:1px;}
+  .dbtn.imp.active{background:var(--core-tx);border-color:var(--core-tx);color:#fff;}
+  .dbtn.imp.active:after{background:#fff;color:var(--core-tx);}
+  .drugtitle.imp{color:var(--core-tx);}
+  .points{list-style:none;padding:0;margin:8px 0 0;}
+  .points li{font-size:14px;padding:6px 0 6px 22px;position:relative;border-bottom:1px dashed var(--line);}
+  .points li:before{content:"\2691";position:absolute;left:0;color:var(--core-tx);}
+  .meta{margin-top:12px;background:#f3f0fb;border:1px solid #ddd3f2;border-radius:9px;padding:10px 13px;}
+  .meta .mt{font-size:12px;font-weight:600;color:#5b3fa8;margin-bottom:3px;}
+  .meta .mc{font-size:14px;color:#3a3550;}
+  .hint{color:var(--muted);font-size:13px;}
+  .err{color:#c0392b;font-size:13px;}
+  .back{display:inline-block;margin-bottom:12px;color:var(--brand);cursor:pointer;font-size:14px;}
+  b.k{color:var(--core-tx);}
+  .pptlink{display:inline-block;margin:0 0 14px;background:#fde9c8;color:#9a5b00;border:1px solid #f0c98a;padding:8px 16px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;}
+  .pptlink:hover{background:#fbdca6;}
+</style>
+</head>
+<body>
+<header>
+  <h1>💊 药物化学 · 交互复习</h1>
+  <p>《药物化学》第9版 ｜ 选章节 → 选疾病 → 选药物类型 → 看母核(带位置号)·构效 → 点代表药出结构·考点·代谢</p>
+</header>
+<div class="wrap">
+  <div class="crumb" id="crumb"></div>
+  <div id="app"></div>
+</div>
+
+<script async src="./lib/rdkit/RDKit_minimal.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./service-worker.js');
+    });
+  }
+</script>
+<script>
+const DATA = [
+ {id:"insomnia",ic:"😴",name:"失眠 / 镇静催眠",desc:"镇静催眠药",classes:[
+   {name:"苯二氮䓬类 (BZD)",core:"1,4-苯并二氮䓬",coreSmiles:"[NH:1]1c2[cH:9][cH:8][cH:7][cH:6]c2[C:5](c3ccccc3)=[N:4][CH2:3][C:2]1=O",
+    sar:["<b class='k'>7位</b>引入吸电子基(–Cl、–NO₂)→增效","<b class='k'>5位苯基的2′位</b>吸电子取代→增效","<b class='k'>1,2位并三唑环</b>→显著增效(三唑仑、艾司唑仑、阿普唑仑)","<b class='k'>3位引入–OH</b>→活性代谢物(奥沙西泮)，可直接成药"],
+    drugs:[
+      {n:"地西泮",en:"Diazepam（安定）",s:"CN1c2ccc(Cl)cc2C(=NCC1=O)c1ccccc1",imp:1,p:["7-Cl + 5-苯基，经典长效 BZD","机制：作用于 GABA_A 受体 BZ 位点，增加 Cl⁻ 通道开放频率","抗焦虑、镇静催眠、抗惊厥、中枢性肌松"],meta:"N-去甲基 → 去甲地西泮 → 3-羟基化 → 奥沙西泮 → 葡萄糖醛酸结合排出。中间代谢物多仍有活性，故作用持久。"},
+      {n:"奥沙西泮",en:"Oxazepam",s:"OC1N=C(c2ccccc2)c2cc(Cl)ccc2NC1=O",imp:1,p:["地西泮的 3-OH 活性代谢物，N1 去甲基","半衰期短，适合老年/肝功能差者"],meta:"直接经 3-OH 葡萄糖醛酸结合排出，无需经 CYP，无活性中间体——故不易蓄积。"},
+      {n:"艾司唑仑",en:"Estazolam",s:"C1=CC=C(C=C1)C2=NCC3=NC=NN3C4=C2C=C(C=C4)Cl",imp:0,p:["1,2位并三唑环→小剂量即增效"]},
+      {n:"三唑仑",en:"Triazolam",s:"Cc1nnc2CN=C(c3ccccc3Cl)c3cc(Cl)ccc3n12",imp:0,p:["并三唑环 + 邻氯苯基；强效短效"]},
+      {n:"阿普唑仑",en:"Alprazolam",s:"Cc1nnc2CN=C(c3ccccc3)c3cc(Cl)ccc3n12",imp:0,p:["三唑并 BZD；抗焦虑常用"]},
+      {n:"硝西泮",en:"Nitrazepam",s:"O=C1CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc2N1",imp:0,p:["7位为硝基(吸电子)→增效"]}
+    ]},
+   {name:"巴比妥类",core:"巴比妥酸（丙二酰脲）",coreSmiles:"[NH:1]1[C:2](=O)[NH:3][C:4](=O)[CH2:5][C:6]1=O",
+    sar:["必须 <b class='k'>5,5-二取代</b>才有活性(5位是关键)","5位取代基<b class='k'>总碳数 4~8</b>活性最佳","脂溶性↑→起效快、作用短","<b class='k'>酮式⇌烯醇式</b>互变，烯醇式弱酸→可成钠盐"],
+    drugs:[
+      {n:"苯巴比妥",en:"Phenobarbital",s:"CCC1(c2ccccc2)C(=O)NC(=O)NC1=O",imp:1,p:["5-乙基-5-苯基；长效","兼有抗癫痫作用"],meta:"苯环对位羟基化(CYP)后结合排泄；部分以原形经肾排，碱化尿液可促排(中毒解救)。"},
+      {n:"司可巴比妥",en:"Secobarbital",s:"C=CCC1(C(C)CCC)C(=O)NC(=O)NC1=O",imp:0,p:["5-烯丙基取代，脂溶性高→短效"]}
+    ]},
+   {name:"非苯二氮䓬类",core:"咪唑并吡啶",coreSmiles:"c1ccn2ccnc2c1",
+    sar:["选择性作用于 <b class='k'>ω₁(BZ₁)</b> 受体","催眠为主、肌松/抗惊厥弱，依赖性小"],
+    drugs:[
+      {n:"唑吡坦",en:"Zolpidem",s:"Cc1ccc(-c2nc3ccc(C)cn3c2CC(=O)N(C)C)cc1",imp:0,p:["咪唑并吡啶类，选择性 ω₁","次日残留少，依赖性低"]}
+    ]}
+ ]},
+ {id:"epilepsy",ic:"⚡",name:"癫痫",desc:"抗癫痫药",classes:[
+   {name:"乙内酰脲类",core:"乙内酰脲（海因）",coreSmiles:"[NH:1]1[C:2](=O)[NH:3][C:4](=O)[CH2:5]1",
+    sar:["<b class='k'>5,5-二取代</b>乙内酰脲(5位是取代位)","与巴比妥酸同属<b class='k'>环状酰脲</b>，结构相似","强碱性钠盐<b class='k'>久置吸 CO₂ 析出</b>苯妥英"],
+    drugs:[
+      {n:"苯妥英",en:"Phenytoin",s:"O=C1NC(=O)NC1(c2ccccc2)c2ccccc2",imp:1,p:["5,5-二苯基乙内酰脲","钠盐水溶液久置吸 CO₂ 析出沉淀","抗癫痫大发作、抗心律失常"],meta:"主要经 CYP2C9/2C19 苯环对位羟基化；呈饱和(非线性)动力学——剂量稍增血药浓度骤升；代谢有遗传多态性。"}
+    ]},
+   {name:"二苯并氮䓬类",core:"二苯并氮䓬",coreSmiles:"[N:5]1c2ccccc2[CH:11]=[CH:10]c2ccccc21",
+    sar:["结构与三环抗抑郁药<b class='k'>丙咪嗪相似</b>","代谢生成 <b class='k'>10,11-环氧化物</b>(活性+毒性)"],
+    drugs:[
+      {n:"卡马西平",en:"Carbamazepine",s:"NC(=O)N1c2ccccc2C=Cc2ccccc21",imp:1,p:["中间桥为 –CH=CH–(对比丙咪嗪的 –CH₂CH₂–)","抗癫痫、三叉神经痛"],meta:"CYP3A4 氧化生成 10,11-环氧化物(有活性也与毒性相关)→水解为反式二醇；有自身诱导代谢，用久需加量。"},
+      {n:"奥卡西平",en:"Oxcarbazepine",s:"NC(=O)N1c2ccccc2CC(=O)c2ccccc21",imp:0,p:["卡马西平的 10-酮基类似物","代谢不经环氧化物，副作用较少"]}
+    ]},
+   {name:"脂肪酸类",core:"支链脂肪酸",coreSmiles:"CCCC(C)C(=O)O",
+    sar:["结构最简单的<b class='k'>广谱</b>抗癫痫药","2-丙基戊酸"],
+    drugs:[
+      {n:"丙戊酸钠",en:"Sodium valproate",s:"CCCC(CCC)C(=O)O",imp:0,p:["广谱抗癫痫，结构最简单"]}
+    ]}
+ ]},
+ {id:"schizo",ic:"🌀",name:"精神分裂症",desc:"抗精神病药",classes:[
+   {name:"吩噻嗪类",core:"吩噻嗪(三环)",coreSmiles:"[N:10]1c2ccccc2[S:5]c2[cH:4][cH:3][cH:2][cH:1]c21",
+    sar:["<b class='k'>2位</b>需吸电子取代(–Cl、–CF₃)且不对称→增效","<b class='k'>10位N侧链与N相隔3个碳</b>活性最佳，末端叔胺","末端换<b class='k'>哌嗪基</b>(奋乃静、氟奋乃静)→更强","易氧化变色、有光毒性→避光"],
+    drugs:[
+      {n:"氯丙嗪",en:"Chlorpromazine",s:"CN(C)CCCN1c2ccccc2Sc2ccc(Cl)cc21",imp:1,p:["2-Cl + 侧链隔3碳，末端二甲氨基","阻断中脑边缘 D₂；锥体外系反应","抗精神病、镇吐、人工冬眠"],meta:"代谢途径多(>100 代谢物)：N-去甲基、S-氧化成砜、7-羟基化后葡萄糖醛酸结合；分子易光氧化变色，须避光。"},
+      {n:"奋乃静",en:"Perphenazine",s:"OCCN1CCN(CCCN2c3ccccc3Sc3ccc(Cl)cc32)CC1",imp:0,p:["哌嗪基侧链→抗精神病作用更强"]},
+      {n:"氟奋乃静",en:"Fluphenazine",s:"OCCN1CCN(CCCN2c3ccccc3Sc3ccc(C(F)(F)F)cc32)CC1",imp:0,p:["2-CF₃ + 哌嗪侧链；强效，有长效酯"]},
+      {n:"三氟拉嗪",en:"Trifluoperazine",s:"CN1CCN(CCCN2c3ccccc3Sc3ccc(C(F)(F)F)cc32)CC1",imp:0,p:["2-CF₃ + 哌嗪侧链；强效"]}
+    ]},
+   {name:"硫杂蒽类",core:"硫杂蒽(10位为C)",coreSmiles:"C(=C)1c2ccccc2Sc2ccccc21",
+    sar:["吩噻嗪10位N换成C并成双键→产生<b class='k'>顺反异构</b>","<b class='k'>顺式(Z)活性强</b>"],
+    drugs:[
+      {n:"氯普噻吨",en:"Chlorprothixene",s:"CN(C)CCC=C1c2ccccc2Sc2ccc(Cl)cc21",imp:0,p:["10位=C，顺式活性强(泰尔登)"]}
+    ]},
+   {name:"丁酰苯类",core:"丁酰苯",coreSmiles:"O=C(CCCN)c1ccccc1",
+    sar:["强效阻断 D₂","抗幻觉妄想强，<b class='k'>锥体外系反应明显</b>"],
+    drugs:[
+      {n:"氟哌啶醇",en:"Haloperidol",s:"O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",imp:1,p:["4-氟苯基丁酮 + 哌啶","强效 D₂ 阻断，抗幻觉妄想"],meta:"氧化性 N-脱烷基；酮还原为羟基代谢物(可再氧化回原药)。"}
+    ]},
+   {name:"二苯并二氮䓬类(非典型)",core:"二苯并二氮䓬",coreSmiles:"C1=Nc2ccccc2Nc2ccccc21",
+    sar:["对 D₂ 亲和力低，主要作用于 <b class='k'>5-HT₂A</b>","<b class='k'>锥体外系反应少</b>，但有粒细胞缺乏风险"],
+    drugs:[
+      {n:"氯氮平",en:"Clozapine",s:"CN1CCN(CC1)C2=Nc3ccccc3Nc3ccc(Cl)cc23",imp:1,p:["非典型抗精神病药，锥外系少","须监测血象(粒细胞缺乏)"],meta:"主要经 CYP1A2 → 去甲氯氮平(活性)及 N-氧化物；吸烟诱导 CYP1A2 使血药浓度下降。"},
+      {n:"奥氮平",en:"Olanzapine",s:"Cc1cc2c(s1)Nc1ccccc1N=C2N1CCN(C)CC1",imp:0,p:["噻吩并苯二氮䓬；非典型，常用"]},
+      {n:"喹硫平",en:"Quetiapine",s:"OCCOCCN1CCN(C2=Nc3ccccc3Sc3ccccc32)CC1",imp:0,p:["二苯并硫氮䓬；非典型"]}
+    ]}
+ ]},
+ {id:"depress",ic:"🌧️",name:"抑郁症",desc:"抗抑郁药",classes:[
+   {name:"三环类 (TCAs)",core:"二苯并氮䓬(二氢)",coreSmiles:"[N:5]1c2ccccc2[CH2:11][CH2:10]c2ccccc21",
+    sar:["抑制 <b class='k'>NE 和 5-HT 再摄取</b>","母核与卡马西平像，中间桥为 <b class='k'>–CH₂CH₂–</b>"],
+    drugs:[
+      {n:"丙咪嗪",en:"Imipramine",s:"CN(C)CCCN1c2ccccc2CCc2ccccc21",imp:1,p:["三环 + 二甲氨基丙基侧链","对比卡马西平：中间桥 –CH₂CH₂– vs –CH=CH–"],meta:"N-去甲基 → 地昔帕明(活性代谢物，本身亦为抗抑郁药)；再 2-羟基化后结合排出。"},
+      {n:"阿米替林",en:"Amitriptyline",s:"CN(C)CCC=C1c2ccccc2CCc2ccccc21",imp:0,p:["二苯并环庚烯，侧链为亚甲基连接"]}
+    ]},
+   {name:"选择性5-HT再摄取抑制剂 (SSRIs)",core:"芳氧基丙胺",coreSmiles:"CNCCOc1ccccc1",
+    sar:["选择性抑制 <b class='k'>5-HT 再摄取</b>","副作用少、安全，临床一线"],
+    drugs:[
+      {n:"氟西汀",en:"Fluoxetine（百忧解）",s:"CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1",imp:1,p:["选择性 5-HT 再摄取抑制","一线抗抑郁药"],meta:"经 CYP2D6 → 去甲氟西汀(活性，半衰期长达数日)；强抑制 CYP2D6，易致药物相互作用。"},
+      {n:"帕罗西汀",en:"Paroxetine",s:"Fc1ccc(C2CCNCC2COc2ccc3c(c2)OCO3)cc1",imp:0,p:["哌啶 + 苯并二氧杂环；SSRI"]},
+      {n:"舍曲林",en:"Sertraline",s:"CNC1CCC(c2ccc(Cl)c(Cl)c2)c2ccccc21",imp:0,p:["萘满胺类；SSRI"]}
+    ]},
+   {name:"SNRIs",core:"环己醇苯乙胺",coreSmiles:"CN(C)CC(c1ccccc1)C1(O)CCCCC1",
+    sar:["同时抑制 <b class='k'>NE 与 5-HT</b> 再摄取"],
+    drugs:[
+      {n:"文拉法辛",en:"Venlafaxine",s:"COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1",imp:0,p:["NE/5-HT 双重再摄取抑制"]}
+    ]}
+ ]},
+ {id:"pain",ic:"💥",name:"疼痛",desc:"镇痛药",classes:[
+   {name:"吗啡及其衍生物",core:"吗啡(菲核+哌啶, 5环)",coreSmiles:"C[N:17]1CCC23c4c5cc[c:3](O)c4OC2[C:6](O)C=CC3C1C5",
+    sar:["<b class='k'>3-酚羟基</b>游离→镇痛最强；甲基化→可待因(减弱)","<b class='k'>3,6-双乙酰化</b>→海洛因(脂溶性↑易入脑、成瘾强)","<b class='k'>17-N-甲基</b>为镇痛必需碱性中心","N 换烯丙基/环丙甲基→变拮抗剂(纳洛酮)"],
+    drugs:[
+      {n:"吗啡",en:"Morphine",s:"CN1CCC23C4C1CC5=C2C(=C(C=C5)O)OC3C(C=C4)O",imp:1,p:["关键基团：3-酚OH / 6-醇OH / 4,5-环氧 / 17-N-甲基","强效镇痛，激动 μ 受体；成瘾性、呼吸抑制"],meta:"主要 3-O 与 6-O 葡萄糖醛酸结合：吗啡-3-葡糖醛酸(无镇痛活性)、吗啡-6-葡糖醛酸(镇痛活性更强)；少量 N-去甲基。"},
+      {n:"可待因",en:"Codeine",s:"CN1CCC23C4C1CC5=C2C(=C(C=C5)OC)OC3C(C=C4)O",imp:0,p:["吗啡 3-OH 甲基化→镇痛弱、镇咳为主","体内部分脱甲基为吗啡而起效"]},
+      {n:"海洛因",en:"Diacetylmorphine",s:"CN1CCC23C4C1CC5=C2C(=C(C=C5)OC(C)=O)OC3C(C=C4)OC(C)=O",imp:0,p:["3,6-二乙酰化→脂溶性大增、易入脑","成瘾性极强(管制毒品)"]}
+    ]},
+   {name:"合成镇痛药",core:"苯基哌啶",coreSmiles:"[NH:1]1[CH2:2][CH2:3][CH:4](c2ccccc2)[CH2:5][CH2:6]1",
+    sar:["哌啶类是吗啡的<b class='k'>简化(开环)结构</b>","保留碱性氮中心 + 芳环 + 适当酯/酰胺"],
+    drugs:[
+      {n:"哌替啶",en:"Pethidine（度冷丁）",s:"CCOC(=O)C1(c2ccccc2)CCN(C)CC1",imp:1,p:["苯基哌啶，吗啡简化结构","镇痛约为吗啡 1/10，成瘾性较低"],meta:"水解为哌替啶酸；N-去甲基生成去甲哌替啶(有神经毒性，蓄积可致惊厥)。"},
+      {n:"芬太尼",en:"Fentanyl",s:"CCC(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1",imp:1,p:["4-苯胺基哌啶；镇痛极强、起效快","舒芬太尼、瑞芬太尼同类"],meta:"CYP3A4 经 N-脱烷基生成无活性的去甲芬太尼；高脂溶性致再分布，起效快、单次作用短。"},
+      {n:"美沙酮",en:"Methadone",s:"CCC(=O)C(c1ccccc1)(c1ccccc1)CC(C)N(C)C",imp:0,p:["开链氨基酮结构，口服有效、长效","用于阿片戒毒维持"]},
+      {n:"喷他佐辛",en:"Pentazocine",s:"CC1C2Cc3ccc(O)cc3C1(C)CCN2CC=C(C)C",imp:0,p:["苯吗喃类；激动-拮抗型镇痛药"]}
+    ]}
+ ]},
+ {id:"neurodegen",ic:"🧠",name:"神经退行性疾病",desc:"抗帕金森病药 / 抗阿尔茨海默病药",classes:[
+   {name:"多巴胺替代及辅助药",core:"儿茶酚胺类(以左旋多巴为例)",coreSmiles:"NC(C(=O)O)Cc1ccc([OH:4])c([OH:3])c1",
+    sar:["<b class='k'>3,4-二羟基苯丙氨酸</b>结构，能通过主动转运穿过血脑屏障，入脑后经多巴脱羧酶转化为多巴胺","左旋多巴外周也会被脱羧酶分解(仅约1%入脑)→<b class='k'>须与外周脱羧酶抑制剂联用</b>，减少外周转化、降低恶心呕吐等副作用并提高入脑量","外周脱羧酶抑制剂本身不能通过血脑屏障(极性强、分子量大)，只在外周起作用"],
+    drugs:[
+      {n:"左旋多巴",en:"Levodopa",s:"NC(Cc1ccc(O)c(O)c1)C(=O)O",imp:1,p:["帕金森病基础治疗药，补充脑内多巴胺前体","本身无降压等拟肾上腺素作用(因不能直接作用于受体)，需先转化为多巴胺起效"],meta:"经多巴脱羧酶(DDC)脱羧为多巴胺；外周大量分解是其副作用(恶心、心律失常)的主因，故常与卡比多巴/苄丝肼复方应用。"},
+      {n:"卡比多巴",en:"Carbidopa",s:"CC(Cc1ccc(O)c(O)c1)(NN)C(=O)O",imp:1,p:["外周脱羧酶抑制剂，与左旋多巴4:1复方(信尼麦)","分子中肼基(–NHNH₂)为抑酶活性基团，自身不能透过血脑屏障"]},
+      {n:"苄丝肼",en:"Benserazide",s:"OCC(N)C(=O)NNCc1ccc(O)c(O)c1O",imp:0,p:["与左旋多巴复方为美多巴；同为外周脱羧酶抑制剂"]}
+    ]},
+   {name:"多巴胺受体激动剂",core:"非麦角类代表：苯并噻唑/吲哚酮母核",coreSmiles:"CCCNC1CCc2sc(N)nc2C1",
+    sar:["直接激动突触后多巴胺受体，<b class='k'>不依赖多巴胺脱羧酶转化</b>，可单用或与左旋多巴联用减少其用量","分<b class='k'>麦角碱类</b>(溴隐亭、培高利特、卡麦角林——长期用易致心脏瓣膜纤维化，现已少用)和<b class='k'>非麦角类</b>(普拉克索、罗匹尼罗——更常用、安全性更好)"],
+    drugs:[
+      {n:"普拉克索",en:"Pramipexole",s:"CCCNC1CCc2sc(N)nc2C1",imp:1,p:["非麦角类，2-氨基四氢苯并噻唑结构","选择性激动 D₃ 受体为主，可单药治疗早期PD"]},
+      {n:"罗匹尼罗",en:"Ropinirole",s:"CCCN(CCC)CCc1cccc2c1CC(=O)N2",imp:0,p:["非麦角类，吲哚酮结构，二丙氨基乙基侧链"]}
+    ]},
+   {name:"MAO-B / COMT 抑制剂",core:"邻苯二酚(儿茶酚)结构 — COMT抑制剂",coreSmiles:"CCN(CC)C(=O)C=C(C#N)c1cc([OH:3])c([OH:4])c([N+](=O)[O-])c1",
+    sar:["体内多巴胺主要经 <b class='k'>MAO-B</b> 和 <b class='k'>COMT</b> 两条途径代谢失活，抑制其中之一可增强左旋多巴/多巴胺疗效","COMT 抑制剂结构上保留<b class='k'>邻苯二酚(儿茶酚)</b>母核，与COMT底物结构相似而竞争性抑制","托卡朋因有<b class='k'>肝毒性</b>需定期监测肝功能，恩他卡朋安全性更好"],
+    drugs:[
+      {n:"司来吉兰",en:"Selegiline",s:"C#CCN(C)C(C)Cc1ccccc1",imp:1,p:["选择性 MAO-B 抑制剂，分子含炔丙基(MAO不可逆抑制活性基团)","减少多巴胺氧化失活，可单用于早期PD或与左旋多巴联用"]},
+      {n:"恩他卡朋",en:"Entacapone",s:"CCN(CC)C(=O)C=C(C#N)c1cc(O)c(O)c([N+](=O)[O-])c1",imp:0,p:["可逆性外周COMT抑制剂，需与左旋多巴同服"]},
+      {n:"托卡朋",en:"Tolcapone",s:"Cc1ccc(C(=O)c2cc(O)c(O)c([N+](=O)[O-])c2)cc1",imp:0,p:["中枢+外周COMT抑制剂，有肝毒性需监测肝功能"]}
+    ]},
+   {name:"其他辅助治疗药物",core:"金刚烷骨架(金刚烷胺)",coreSmiles:"[NH2:1]C1CC2CC3CC1CC(C2)C3",
+    sar:["金刚烷胺兼具<b class='k'>抗病毒(甲型流感M2蛋白阻滞)</b>与<b class='k'>抗帕金森</b>双重作用：促多巴胺释放+拮抗谷氨酸NMDA受体","抗胆碱药(苯海索)通过纠正DA/ACh失衡缓解震颤，对僵直/运动迟缓效果较弱"],
+    drugs:[
+      {n:"金刚烷胺",en:"Amantadine",s:"NC1CC2CC3CC1CC(C2)C3",imp:1,p:["谷氨酸NMDA受体拮抗剂，兼促DA释放","也用于甲型流感预防/治疗(M2离子通道阻滞剂)"]},
+      {n:"苯海索",en:"Trihexyphenidyl",s:"OC(CCN1CCCCC1)(c1ccccc1)C1CCCCC1",imp:0,p:["中枢抗胆碱药，改善震颤为主，对僵直疗效弱"]}
+    ]}
+ ]},
+ {id:"alzheimer",ic:"🧩",name:"阿尔茨海默病",desc:"抗阿尔茨海默病药",classes:[
+   {name:"乙酰胆碱酯酶抑制剂(AChEI)",core:"无统一母核：氨基吖啶/哌啶苄基/氨基甲酸酯/生物碱四类",coreSmiles:"COc1cc2c(cc1OC)C(=O)C(C[CH2:1][N:2]3CCC(Cc4ccccc4)CC3)C2",
+    sar:["AD 患者中枢胆碱能神经元退化、ACh不足，抑制AChE可提高突触间隙ACh浓度以改善认知","按结构演进分四类：<b class='k'>氨基吖啶类</b>(他克林，第一代，因肝毒性已少用)→<b class='k'>哌啶苄基类</b>(多奈哌齐，目前一线首选)→<b class='k'>氨基甲酸酯类</b>(卡巴拉汀，兼抑制丁酰胆碱酯酶)→<b class='k'>生物碱类</b>(加兰他敏、石杉碱甲)","均仅能<b class='k'>改善症状、不能阻止病情进展</b>"],
+    drugs:[
+      {n:"多奈哌齐",en:"Donepezil",s:"COc1cc2c(cc1OC)C(=O)C(CC1CCN(Cc3ccccc3)CC1)C2",imp:1,p:["哌啶苄基类，目前轻中度AD一线首选","选择性抑制中枢AChE，半衰期长，每日一次"],meta:"主要经 CYP3A4/2D6 氧化代谢，部分以原形经肾排出。"},
+      {n:"卡巴拉汀",en:"Rivastigmine",s:"CCN(C)C(=O)Oc1cccc(C(C)N(C)C)c1",imp:1,p:["氨基甲酸酯类，同时抑制 AChE 和 BuChE（丁酰胆碱酯酶）","有贴皮剂型，胃肠道副作用相对小"]},
+      {n:"加兰他敏",en:"Galantamine",s:"CN1CCC23C=CC(O)CC2Oc2c(OC)ccc(c23)C1",imp:0,p:["雪花莲生物碱类，兼调节烯胆碱受体"]},
+      {n:"石杉碱甲",en:"Huperzine A",s:"CC1=C2CC(N)C3=CC(=O)NC(=C23)CC1=CC",imp:0,p:["千层塔提取的中药活性成分，选择性强、可逆性抑制AChE"]},
+      {n:"他克林",en:"Tacrine",s:"Nc1c2c(nc3ccccc13)CCCC2",imp:0,p:["第一代AChEI，因肝毒性明显，现已基本停用"]}
+    ]},
+   {name:"NMDA受体拮抗剂",core:"金刚烷骨架(双甲基取代)",coreSmiles:"[NH2:1]C1(C)CC2(C)CC(C1)CC(C2)",
+    sar:["中重度AD患者脑内谷氨酸过度激活NMDA受体致兴奋性神经毒性，<b class='k'>非竞争性拮抗NMDA受体</b>可保护神经元","可单用于中重度AD，亦可与AChEI（如多奈哌齐）<b class='k'>联合应用</b>"],
+    drugs:[
+      {n:"美金刚",en:"Memantine",s:"CC12CC3(C)CC(C1)(N)CC(C2)C3",imp:1,p:["金刚烷胺的双甲基衍生物，结构相近但作用机制不同(NMDA拮抗为主)","用于中重度AD，可与AChEI联用"]}
+    ]}
+ ]}
+];
+
+const DATA5=[
+ {id:"chol",ic:"💧",name:"拟胆碱（重症肌无力/青光眼）",desc:"拟胆碱药物",classes:[
+   {name:"乙酰胆碱受体激动剂（直接）",core:"乙酰胆碱（季铵+酯）",coreSmiles:"CC(=O)OCC[N+](C)(C)C",
+    sar:["阳离子<b class='k'>季铵</b>头 + 酯基，符合五原子规则","酯基易被胆碱酯酶水解→作用短","酯换成<b class='k'>氨基甲酸酯</b>→不被水解、作用持久（卡巴胆碱）"],
+    drugs:[
+      {n:"乙酰胆碱",en:"Acetylcholine",s:"CC(=O)OCC[N+](C)(C)C",imp:0,p:["季铵+酯，M/N 无选择性","易水解，不作药用（构效母体）"]},
+      {n:"卡巴胆碱",en:"Carbachol",s:"NC(=O)OCC[N+](C)(C)C",imp:1,p:["氨基甲酸酯→不被胆碱酯酶水解，作用持久","缩瞳、降眼压"]},
+      {n:"毛果芸香碱",en:"Pilocarpine",s:"CCC1C(COC1=O)Cc1cncn1C",imp:1,p:["咪唑生物碱，M 受体激动","缩瞳降眼压，治青光眼"]}
+    ]},
+   {name:"抗胆碱酯酶药（间接）",core:"氨基甲酸酯 / 有机磷",coreSmiles:"CN(C)C(=O)Oc1ccccc1",
+    sar:["抑制 AChE → ACh 堆积（属<b class='k'>拟</b>胆碱，与抗胆碱药方向相反）","<b class='k'>可逆</b>：氨基甲酸酯，氨基甲酰化酶可水解恢复","<b class='k'>不可逆</b>：有机磷，磷酰化并老化，须碘解磷定复活"],
+    drugs:[
+      {n:"新斯的明",en:"Neostigmine",s:"C[N+](C)(C)c1cccc(OC(=O)N(C)C)c1",imp:1,p:["季铵+氨基甲酸酯，不入中枢","治重症肌无力"],meta:"被胆碱酯酶缓慢水解（氨基甲酰化、可恢复）；季铵不透膜，作用限于外周。"},
+      {n:"毒扁豆碱",en:"Physostigmine",s:"CNC(=O)Oc1ccc2c(c1)C1(C)CCN(C)C1N2C",imp:0,p:["叔胺，能入中枢；天然生物碱"]},
+      {n:"异氟磷",en:"Isoflurophate（有机磷）",s:"CC(C)OP(=O)(OC(C)C)F",imp:0,p:["有机磷，不可逆抑制 AChE","解救：碘解磷定 + 阿托品"]}
+    ]}
+ ]},
+ {id:"antichol",ic:"🚫",name:"抗胆碱（解痉/散瞳/帕金森）",desc:"抗胆碱药物",classes:[
+   {name:"M 受体拮抗剂",core:"莨菪烷（氨基醇）+ 芳酸酯",coreSmiles:"CN1C2CCC1CC(O)C2",
+    sar:["氨基醇(莨菪烷)与芳酸成<b class='k'>酯</b>","季铵化(异丙托溴铵)→不入中枢、外周为主","<b class='k'>抗胆碱药=拮抗受体，≠抗胆碱酯酶药</b>"],
+    drugs:[
+      {n:"阿托品",en:"Atropine",s:"CN1C2CCC1CC(C2)OC(=O)C(CO)c1ccccc1",imp:1,p:["莨菪烷+托品酸酯(消旋)","外周抗 M：解痉、散瞳、抑制腺体"],meta:"部分经酯酶水解为托品酸与莨菪醇；部分以原形经肾排泄。"},
+      {n:"东莨菪碱",en:"Scopolamine",s:"CN1C2CC(CC1C1OC21)OC(=O)C(CO)c1ccccc1",imp:0,p:["含 6,7-环氧，中枢作用强（防晕动、镇静）"]},
+      {n:"苯海索",en:"Trihexyphenidyl",s:"OC(CCN1CCCCC1)(c1ccccc1)C1CCCCC1",imp:0,p:["中枢抗 M，抗帕金森"]}
+    ]},
+   {name:"N 受体拮抗剂（肌松药）",core:"季铵类",coreSmiles:"C[N+](C)(C)CCOC(=O)CCC(=O)OCC[N+](C)(C)C",
+    sar:["含季铵正电中心，作用于神经肌肉接头 N_M 受体","<b class='k'>去极化型</b>(琥珀胆碱) vs <b class='k'>非去极化型</b>(筒箭毒、维库溴铵)，机制相反"],
+    drugs:[
+      {n:"琥珀胆碱",en:"Succinylcholine",s:"C[N+](C)(C)CCOC(=O)CCC(=O)OCC[N+](C)(C)C",imp:1,p:["双季铵；去极化型肌松药，起效快、短效"],meta:"被血浆假性胆碱酯酶迅速水解→作用短；遗传性酶缺乏者作用明显延长。"}
+    ]}
+ ]},
+ {id:"adre",ic:"❤️",name:"拟肾上腺素（升压/平喘）",desc:"肾上腺素受体激动药",classes:[
+   {name:"苯乙胺类（α/β 激动）",core:"β-苯乙胺（儿茶酚胺）",coreSmiles:"NCCc1c[c:3](O)[c:4](O)cc1",
+    sar:["儿茶酚（<b class='k'>3,4-二羟基</b>）→直接激动强，但易被 <b class='k'>COMT</b> 代谢→口服无效、作用短","3-OH 改羟甲基（沙丁胺醇）→避开 COMT、口服有效持久","<b class='k'>N 取代基</b>越大越偏 β，越小/无越偏 α","β-碳羟基(R 构型活性高)"],
+    drugs:[
+      {n:"去甲肾上腺素",en:"Norepinephrine",s:"NCC(O)c1ccc(O)c(O)c1",imp:1,p:["儿茶酚+伯胺；偏 α","升压、抗休克"],meta:"主要被 COMT(甲基化)与 MAO(氧化脱氨)代谢，作用短暂。"},
+      {n:"肾上腺素",en:"Epinephrine",s:"CNCC(O)c1ccc(O)c(O)c1",imp:1,p:["N-甲基；α、β 均激动","抗过敏性休克、心脏复苏、平喘"],meta:"经 COMT、MAO 代谢；儿茶酚结构使其口服无效。"},
+      {n:"异丙肾上腺素",en:"Isoprenaline",s:"CC(C)NCC(O)c1ccc(O)c(O)c1",imp:0,p:["N-异丙基→β 激动（非选择性）"]},
+      {n:"沙丁胺醇",en:"Salbutamol",s:"CC(C)(C)NCC(O)c1ccc(O)c(CO)c1",imp:1,p:["3-OH→羟甲基避开 COMT；N-叔丁基→β₂","口服有效、平喘"],meta:"非儿茶酚结构、不被 COMT 代谢，作用持久。"},
+      {n:"多巴胺",en:"Dopamine",s:"NCCc1ccc(O)c(O)c1",imp:0,p:["儿茶酚乙胺；激动 DA/α/β（剂量依赖）"]},
+      {n:"麻黄碱",en:"Ephedrine",s:"CC(NC)C(O)c1ccccc1",imp:0,p:["无儿茶酚，间接促 NE 释放","口服有效、中枢兴奋"]},
+      {n:"可乐定",en:"Clonidine",s:"Clc1cccc(Cl)c1NC1=NCCN1",imp:0,p:["咪唑啉类，中枢 α₂ 激动，降压"]}
+    ]}
+ ]},
+ {id:"antih",ic:"🤧",name:"抗组胺（过敏）",desc:"组胺 H₁ 受体拮抗剂",classes:[
+   {name:"H₁ 受体拮抗剂",core:"通式 Ar₂CH–X–CH₂CH₂–NR₂",coreSmiles:"CN(C)CCOC(c1ccccc1)c1ccccc1",
+    sar:["通式：两个芳环(Ar₂CH–) — 连接原子 X — 乙胺侧链","按 X 分类：X=N 乙二胺类、<b class='k'>X=O 氨基醚类</b>、<b class='k'>X=C 丙胺类</b>","<b class='k'>一代</b>脂溶性高入中枢→嗜睡；<b class='k'>二代</b>不易入中枢→少嗜睡"],
+    drugs:[
+      {n:"苯海拉明",en:"Diphenhydramine",s:"CN(C)CCOC(c1ccccc1)c1ccccc1",imp:1,p:["氨基醚类(X=O)；一代，嗜睡","兼镇静、镇吐、抗晕动"]},
+      {n:"氯苯那敏",en:"Chlorpheniramine（扑尔敏）",s:"CN(C)CCC(c1ccc(Cl)cc1)c1ccccn1",imp:1,p:["丙胺类(X=C)；一代，作用强"]},
+      {n:"异丙嗪",en:"Promethazine",s:"CC(CN1c2ccccc2Sc2ccccc21)N(C)C",imp:0,p:["吩噻嗪类抗组胺；强镇静、镇吐"]},
+      {n:"氯雷他定",en:"Loratadine",s:"CCOC(=O)N1CCC(=C2c3ccc(Cl)cc3CCc3cccnc32)CC1",imp:0,p:["三环/哌啶类；二代，不嗜睡"]},
+      {n:"西替利嗪",en:"Cetirizine",s:"OC(=O)COCCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1",imp:0,p:["哌嗪类；二代"]}
+    ]}
+ ]},
+ {id:"la",ic:"💉",name:"局部麻醉（麻醉）",desc:"局部麻醉药",classes:[
+   {name:"局部麻醉药（酯型 / 酰胺型）",core:"芳环—中间链(酯/酰胺)—叔胺",coreSmiles:"CCN(CC)CCOC(=O)c1ccc(N)cc1",
+    sar:["通式：<b class='k'>亲脂芳环 — 中间键(酯或酰胺) — 亲水叔胺</b>","<b class='k'>酯型</b>：酯酶水解→作用短、代谢出 PABA→过敏多","<b class='k'>酰胺型</b>：稳定→作用持久、过敏少","机制：阻断神经膜 Na⁺ 通道"],
+    drugs:[
+      {n:"普鲁卡因",en:"Procaine（酯型）",s:"CCN(CC)CCOC(=O)c1ccc(N)cc1",imp:1,p:["对氨基苯甲酸酯；酯酶水解→PABA","作用短，可致过敏"],meta:"血浆酯酶水解为对氨基苯甲酸(PABA)+二乙氨基乙醇，作用时间短。"},
+      {n:"利多卡因",en:"Lidocaine（酰胺型）",s:"CCN(CC)CC(=O)Nc1c(C)cccc1C",imp:1,p:["酰胺键稳定→持久、过敏少","兼抗心律失常"],meta:"主要经肝 CYP 代谢(N-脱乙基)，首过效应明显、口服不宜。"},
+      {n:"丁卡因",en:"Tetracaine（酯型）",s:"CCCCNc1ccc(C(=O)OCCN(C)C)cc1",imp:0,p:["酯型，强效长效"]},
+      {n:"布比卡因",en:"Bupivacaine（酰胺型）",s:"CCCCN1CCCCC1C(=O)Nc1c(C)cccc1C",imp:0,p:["酰胺型，长效；注意心脏毒性"]}
+    ]}
+ ]}
+];
+
+const DATA6=[
+ {id:"bb",ic:"🛡️",name:"β受体阻断剂（高血压/心绞痛/心律失常）",desc:"β-Adrenergic Antagonists",classes:[
+   {name:"β受体阻断剂（芳氧丙醇胺类）",core:"芳氧基丙醇胺 ArO–CH₂CH(OH)CH₂–NHR",coreSmiles:"CC(C)NCC(O)COc1ccccc1",
+    sar:["在苯乙醇胺与芳环间插入 <b class='k'>–OCH₂–</b>→芳氧丙醇胺，活性更强","N 上多为<b class='k'>异丙基/叔丁基</b>","芳环<b class='k'>对位</b>取代→β₁ 选择性(美托洛尔、阿替洛尔)"],
+    drugs:[
+      {n:"普萘洛尔",en:"Propranolol",s:"CC(C)NCC(O)COc1cccc2ccccc12",imp:1,p:["萘氧丙醇胺，非选择性 β 阻断","抗高血压/心绞痛/心律失常"],meta:"经 CYP 芳环羟基化(4-羟基普萘洛尔，有活性)及 N-脱异丙基；首过效应大、有遗传多态性。"},
+      {n:"美托洛尔",en:"Metoprolol",s:"COCCc1ccc(OCC(O)CNC(C)C)cc1",imp:1,p:["对位取代→β₁ 选择性","常用降压、抗心绞痛"],meta:"主要经 CYP2D6 代谢(O-脱甲基、α-羟基化)，有快/慢代谢者差异。"},
+      {n:"阿替洛尔",en:"Atenolol",s:"CC(C)NCC(O)COc1ccc(CC(N)=O)cc1",imp:0,p:["对位酰胺，β₁ 选择，水溶性大、不入中枢"]}
+    ]}
+ ]},
+ {id:"ccb",ic:"🧱",name:"钙通道阻滞剂（高血压/心绞痛）",desc:"Calcium Channel Blockers",classes:[
+   {name:"1,4-二氢吡啶类",core:"1,4-二氢吡啶",coreSmiles:"[NH:1]1[C:2](C)=[C:3](C(=O)OC)[CH:4](c2ccccc2)[C:5](C(=O)OC)=[C:6]1C",
+    sar:["<b class='k'>1,4-二氢吡啶环</b>为必需药效团","<b class='k'>4位芳基</b>(邻/间位吸电子取代增效，不宜对位)","<b class='k'>3,5位酯基</b>不对称→产生手性、影响血管选择性","2,6位甲基"],
+    drugs:[
+      {n:"硝苯地平",en:"Nifedipine",s:"COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-]",imp:1,p:["4-(2-硝基苯基)，3,5-二甲酯，2,6-二甲基","短效，可反射性心动过速"],meta:"经 CYP3A4 氧化(二氢吡啶→吡啶而失活)；首过效应明显。"},
+      {n:"氨氯地平",en:"Amlodipine",s:"CCOC(=O)C1=C(COCCN)NC(C)=C(C(=O)OC)C1c1ccccc1Cl",imp:1,p:["2位侧链带氨基(碱性)→长效、平稳"],meta:"经 CYP3A4 缓慢代谢，半衰期长(约 35–50 h)。"}
+    ]},
+   {name:"非二氢吡啶类",core:"苯硫氮䓬 / 苯烷基胺",coreSmiles:"CC(=O)OC1C(c2ccc(OC)cc2)Sc2ccccc2N(CCN(C)C)C1=O",
+    sar:["苯硫氮䓬类(地尔硫䓬)、苯烷基胺类(维拉帕米)结合位点不同","对<b class='k'>心脏</b>作用更强(负性肌力/传导)→抗心律失常"],
+    drugs:[
+      {n:"地尔硫䓬",en:"Diltiazem",s:"CC(=O)OC1C(c2ccc(OC)cc2)Sc2ccccc2N(CCN(C)C)C1=O",imp:0,p:["苯硫氮䓬类；抗心绞痛、抗室上速"]},
+      {n:"维拉帕米",en:"Verapamil",s:"COc1ccc(CCN(C)CCCC(C#N)(C(C)C)c2ccc(OC)c(OC)c2)cc1OC",imp:0,p:["苯烷基胺类；抗室上性心律失常"]}
+    ]}
+ ]},
+ {id:"aa",ic:"📈",name:"抗心律失常药（钠/钾通道）",desc:"Na⁺/K⁺ Channel Blockers",classes:[
+   {name:"钠通道阻滞剂（Ⅰ类）/ 钾通道阻滞剂（Ⅲ类）",core:"普鲁卡因胺（Ⅰa 类示例）",coreSmiles:"CCN(CC)CCNC(=O)c1ccc(N)cc1",
+    sar:["Ⅰ类阻断<b class='k'>钠通道</b>(奎尼丁、普鲁卡因胺、利多卡因、普罗帕酮)","Ⅲ类阻断<b class='k'>钾通道</b>延长复极(胺碘酮)"],
+    drugs:[
+      {n:"普鲁卡因胺",en:"Procainamide",s:"CCN(CC)CCNC(=O)c1ccc(N)cc1",imp:0,p:["普鲁卡因的酰胺类似物(更稳定)，Ⅰa 类"]},
+      {n:"胺碘酮",en:"Amiodarone",s:"CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1",imp:1,p:["Ⅲ类，阻钾通道延长复极","含碘、半衰期极长，注意甲状腺/肺/角膜毒性"],meta:"经 CYP3A4→去乙基胺碘酮(活性)；脂溶性极高、组织广泛蓄积，半衰期数十天。"}
+    ]}
+ ]},
+ {id:"acei",ic:"💧",name:"ACEI / ARB（高血压/心衰）",desc:"ACEI & ARB",classes:[
+   {name:"ACEI（血管紧张素转换酶抑制剂）",core:"含与 Zn²⁺ 结合基团",coreSmiles:"CC(CS)C(=O)N1CCCC1C(=O)O",
+    sar:["与 ACE 活性中心 <b class='k'>Zn²⁺</b> 结合：巯基(卡托普利)/羧基(依那普利拉)/膦酸基","多为<b class='k'>前药</b>(羧酸酯)，体内水解为活性二羧酸"],
+    drugs:[
+      {n:"卡托普利",en:"Captopril",s:"CC(CS)C(=O)N1CCCC1C(=O)O",imp:1,p:["含巯基与 Zn 结合","巯基相关：干咳、皮疹、味觉障碍"],meta:"部分以原形经肾排，部分氧化成二硫化物代谢物。"},
+      {n:"依那普利",en:"Enalapril",s:"CCOC(=O)C(CCc1ccccc1)NC(C)C(=O)N1CCCC1C(=O)O",imp:1,p:["含酯基的前药","体内水解为依那普利拉(活性二羧酸)"],meta:"肝酯酶水解为依那普利拉，作用更持久。"}
+    ]},
+   {name:"ARB（沙坦类）",core:"联苯四氮唑 + 咪唑",coreSmiles:"CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",
+    sar:["多含<b class='k'>联苯四氮唑</b>(酸性基，模拟羧基)","阻断 AT₁ 受体，<b class='k'>不引起干咳</b>"],
+    drugs:[
+      {n:"氯沙坦",en:"Losartan",s:"CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",imp:1,p:["联苯四氮唑 + 咪唑；AT₁ 拮抗"],meta:"经 CYP2C9/3A4 氧化为羧酸代谢物 E-3174(活性强 10–40 倍)。"}
+    ]}
+ ]},
+ {id:"angina",ic:"💥",name:"抗心绞痛药（硝酸酯）",desc:"Antianginal (Nitrates)",classes:[
+   {name:"硝酸酯类（NO 供体）",core:"多元醇硝酸酯",coreSmiles:"O=[N+]([O-])OCC(O[N+](=O)[O-])CO[N+](=O)[O-]",
+    sar:["体内释放 <b class='k'>NO</b> → 激活鸟苷酸环化酶 → 血管扩张","多元醇硝酸酯；<b class='k'>首过效应大</b>→舌下/贴剂给药"],
+    drugs:[
+      {n:"硝酸甘油",en:"Nitroglycerin",s:"O=[N+]([O-])OCC(O[N+](=O)[O-])CO[N+](=O)[O-]",imp:1,p:["丙三醇三硝酸酯；舌下含服速效"],meta:"经肝谷胱甘肽-有机硝酸酯还原酶迅速代谢，首过大、半衰期短。"},
+      {n:"硝酸异山梨酯",en:"Isosorbide dinitrate",s:"O=[N+]([O-])OC1COC2C(O[N+](=O)[O-])COC12",imp:0,p:["二硝酸酯，作用较持久"]}
+    ]}
+ ]},
+ {id:"cardiotonic",ic:"❤️",name:"强心药（心力衰竭）",desc:"Cardiotonic Drugs",classes:[
+   {name:"强心苷类",core:"甾核 + 不饱和内酯 + 糖（图为苷元示意）",coreSmiles:"CC12CCC(O)CC1CCC1C2CCC2(C)C(C3=CC(=O)OC3)CCC12O",
+    sar:["结构＝<b class='k'>甾体核 + C17-α,β-不饱和内酯环 + C3-糖</b>","抑制 Na⁺/K⁺-ATP 酶→正性肌力；<b class='k'>治疗窗窄</b>，低血钾增敏易中毒"],
+    drugs:[
+      {n:"地高辛",en:"Digoxin（图示苷元）",s:"CC12CCC(O)CC1CCC1C2C(O)CC2(C)C(C3=CC(=O)OC3)CCC12O",imp:1,p:["强心苷，正性肌力","治疗窗窄、易中毒(监测血药浓度)"]}
+    ]}
+ ]},
+ {id:"lipid",ic:"🟡",name:"调血脂药（高血脂）",desc:"Lipid Regulators",classes:[
+   {name:"他汀类（HMG-CoA 还原酶抑制剂）",core:"含 3,5-二羟基戊酸/内酯",coreSmiles:"CC(C)c1c(-c2ccc(F)cc2)c(-c2ccccc2)c(C(=O)Nc2ccccc2)n1CCC(O)CC(O)CC(=O)O",
+    sar:["含 <b class='k'>3,5-二羟基戊酸(或其δ-内酯)</b>，模拟 HMG-CoA 中间体","竞争性抑制 HMG-CoA 还原酶→降 LDL"],
+    drugs:[
+      {n:"洛伐他汀",en:"Lovastatin",s:"CCC(C)C(=O)OC1CC(C)C=C2C=CC(C)C(CCC3CC(O)CC(=O)O3)C12",imp:1,p:["天然来源，δ-内酯<b>前药</b>","体内开环为活性 β-羟酸"],meta:"洛伐他汀/辛伐他汀为内酯前药，体内水解开环成活性 β-羟酸；经 CYP3A4 代谢。"},
+      {n:"阿托伐他汀",en:"Atorvastatin",s:"CC(C)c1c(-c2ccc(F)cc2)c(-c2ccccc2)c(C(=O)Nc2ccccc2)n1CCC(O)CC(O)CC(=O)O",imp:0,p:["全合成，开环二羟酸结构(非前药)，强效长效"]}
+    ]},
+   {name:"其他调血脂药",core:"贝特类（苯氧基烷酸）",coreSmiles:"CC(C)(Oc1ccc(Cl)cc1)C(=O)OCC",
+    sar:["贝特类(苯氧基烷酸)激活 PPARα→降甘油三酯","其他：烟酸、依折麦布(胆固醇吸收抑制)、考来烯胺(胆汁螯合)"],
+    drugs:[
+      {n:"非诺贝特",en:"Fenofibrate",s:"CC(C)OC(=O)C(C)(C)Oc1ccc(C(=O)c2ccc(Cl)cc2)cc1",imp:0,p:["贝特类，主要降甘油三酯"]}
+    ]}
+ ]},
+ {id:"antithrombo",ic:"🩸",name:"抗血栓药（血栓性疾病）",desc:"Antithrombotic Drugs",classes:[
+   {name:"抗血小板药",core:"环氧酶不可逆乙酰化 / P2Y₁₂受体拮抗前药",coreSmiles:"CC(=O)Oc1ccccc1C(=O)O",
+    sar:["阿司匹林的乙酰基<b class='k'>不可逆乙酰化 COX-1 Ser530</b>，阻断血栓素A₂合成→抑制血小板聚集","氯吡格雷为<b class='k'>前药</b>，经肝 CYP2C19 活化为含游离硫醇的活性代谢物，不可逆阻断 P2Y₁₂ 受体"],
+    drugs:[
+      {n:"阿司匹林",en:"Aspirin",s:"CC(=O)Oc1ccccc1C(=O)O",imp:1,p:["小剂量长期用于抗血小板(与解热镇痛剂量不同，易混淆点)","不可逆抑制 COX-1，作用持续至血小板更新(约7-10天)"],meta:"体内迅速水解为水杨酸(有活性)，再经肝结合/氧化代谢；与解热镇痛章节中的水杨酸类同属一药不同剂量不同用途。"},
+      {n:"氯吡格雷",en:"Clopidogrel",s:"COC(=O)C(N1CCc2sccc2C1)c1ccccc1Cl",imp:1,p:["噻吩并吡啶类前药，需 CYP2C19 活化","CYP2C19 慢代谢基因型患者疗效降低(易考点，需基因检测/换药)"],meta:"经肝 CYP2C19(主)等代谢生成含硫醇活性代谢物，再不可逆结合 P2Y₁₂受体；原药本身无抗血小板活性。"}
+    ]},
+   {name:"抗凝血药",core:"维生素K拮抗剂 / 直接凝血因子抑制剂",coreSmiles:"CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O",
+    sar:["华法林为<b class='k'>香豆素类</b>，结构与维生素K相似，竞争性抑制环氧化型维生素K还原酶(VKORC1)→阻断凝血因子Ⅱ/Ⅶ/Ⅸ/Ⅹ的γ-羧化激活","肝素为天然<b class='k'>黏多糖硫酸酯</b>(大分子，无法以小分子结构表示)，通过激活抗凝血酶Ⅲ间接抑制凝血酶"],
+    drugs:[
+      {n:"华法林",en:"Warfarin",s:"CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O",imp:1,p:["4-羟基香豆素类，维生素K拮抗剂","起效慢(需数日)、治疗窗窄，需监测 INR","与多种食物/药物相互作用(易错点：维生素K丰富食物会拮抗其作用)"],meta:"经 CYP2C9 代谢(S-华法林为主要活性形式)，CYP2C9 与 VKORC1 基因多态性显著影响个体化剂量(经典药物基因组学考点)。"}
+    ]}
+ ]},
+ {id:"othercirc",ic:"🔧",name:"其他循环系统药物",desc:"Other Circulatory System Drugs",classes:[
+   {name:"血管活性药 / 交感神经末梢药",core:"α受体激动剂(升压) / 交感末梢去甲肾上腺素耗竭剂",coreSmiles:"CC(N)C(O)c1cccc(O)c1",
+    sar:["间羟胺等<b class='k'>α受体激动剂</b>直接收缩血管升压，用于休克/低血压","胍乙啶进入肾上腺素能神经末梢，<b class='k'>耗竭囊泡内去甲肾上腺素</b>→降压(现已少用，了解即可)","硝普钠属<b class='k'>NO 供体类血管平滑肌松弛药</b>(无机配合物，结构不要求记忆)，静脉用于高血压急症"],
+    drugs:[
+      {n:"间羟胺",en:"Metaraminol",s:"CC(N)C(O)c1cccc(O)c1",imp:0,p:["直接激动 α受体，升压用于休克辅助治疗"]},
+      {n:"胍乙啶",en:"Guanethidine",s:"NC(=N)NCCN1CCCCCCC1",imp:0,p:["进入交感神经末梢取代并耗竭去甲肾上腺素，曾用于重度高血压，现少用"]}
+    ]}
+ ]}
+];
+
+const DATA7=[
+ {id:"ulcer",ic:"🔥",name:"抗溃疡药（消化性溃疡）",desc:"Antiulcer Drugs",classes:[
+   {name:"H₂受体拮抗剂",core:"咪唑/呋喃/噻唑环 + 极性侧链模拟胍基",coreSmiles:"Cc1nc[nH]c1CSCCNC(=NC#N)NC",
+    sar:["杂环演进：<b class='k'>咪唑(西咪替丁)→呋喃(雷尼替丁)→噻唑(法莫替丁)</b>，效价与安全性逐步提升","侧链末端为<b class='k'>氰基亚胍/硝基烯二胺/磺酰胍</b>等极性基团，模拟组胺侧链末端的胍基","中间 <b class='k'>–S–CH₂CH₂–</b> 链长与柔性利于结合 H₂ 受体"],
+    drugs:[
+      {n:"西咪替丁",en:"Cimetidine",s:"Cc1nc[nH]c1CSCCNC(=NC#N)NC",imp:1,p:["咪唑环+氰基亚胍侧链，第一代 H₂ 拮抗剂","抑制肝药酶 CYP(易致药物相互作用，与多种药并用需注意)","抗雄激素样副作用(男性乳房发育)"],meta:"主要经肝 CYP 代谢（亚硫氧化）及部分肾排原形；本身抑制 CYP1A2/2D6/3A4，与华法林、苯妥英等合用易蓄积。"},
+      {n:"雷尼替丁",en:"Ranitidine",s:"CNC=C([N+](=O)[O-])NCCSCc1ccc(CN(C)C)o1",imp:1,p:["呋喃环替代咪唑环，侧链为硝基烯二胺","效价强于西咪替丁，对肝酶抑制弱很多"],meta:"经肝代谢(N-氧化、S-氧化)及肾排原形为主；2020年因检出致癌物 NDMA 多国撤市(易考点)。"},
+      {n:"法莫替丁",en:"Famotidine",s:"NC(=N)Nc1nc(CSCCC(N)=NS(N)(=O)=O)cs1",imp:1,p:["噻唑环+磺酰胺基胍，第三代","效价最强、几乎不抑制肝药酶、安全性最高"]},
+      {n:"尼扎替丁",en:"Nizatidine",s:"CN(C)Cc1csc(CSCCNC=C([N+](=O)[O-])NC)n1",imp:0,p:["噻唑环+硝基烯二胺侧链，与雷尼替丁同类侧链"]}
+    ]},
+   {name:"质子泵抑制剂（PPIs）",core:"苯并咪唑5位 + 亚甲基亚磺酰基 + 吡啶3,4位",coreSmiles:"[cH:5]1ccc2[nH]c(nc2c1)S(=O)Cc1nc[cH:3][cH:4]c1",
+    sar:["母核＝<b class='k'>苯并咪唑–CH₂–S(=O)–吡啶</b>三段式，亚磺酰基为药效团","弱碱性吡啶氮在胃酸(pH&lt;3)中质子化，分子内重排生成<b class='k'>次磺酰胺活性体</b>，与壁细胞 H⁺/K⁺-ATP 酶上<b class='k'>半胱氨酸残基</b>形成不可逆二硫键","苯并咪唑5位、吡啶3/4位取代基不同→各代 PPI 差异(脂溶性、起效快慢)"],
+    drugs:[
+      {n:"奥美拉唑",en:"Omeprazole",s:"COc1ccc2[nH]c(nc2c1)S(=O)Cc1ncc(C)c(OC)c1C",imp:1,p:["苯并咪唑5-OMe + 吡啶3-Me/4-OMe，第一个上市 PPI","不可逆抑制质子泵，作用强而持久(单次给药抑酸可达24h以上)","为消旋体，含 R/S 两种异构体"],meta:"经 CYP2C9(主)和 CYP3A4(次)代谢；CYP2C9 存在基因多态性，慢代谢者血药浓度显著升高(易考点)。"},
+      {n:"埃索美拉唑",en:"Esomeprazole",s:"COc1ccc2[nH]c([S@@](=O)Cc1ncc(C)c(OC)c1C)nc2c1",imp:1,p:["奥美拉唑的<b class='k'>S-异构体</b>(单一光学异构体)","代谢受 CYP2C9 多态性影响更小，生物利用度更稳定"]},
+      {n:"兰索拉唑",en:"Lansoprazole",s:"Cc1c(OCC(F)(F)F)ccnc1CS(=O)c1nc2ccccc2[nH]1",imp:1,p:["吡啶4位为三氟乙氧基取代(无苯环OMe)","起效较快，常用于幽门螺杆菌联合治疗"]},
+      {n:"泮托拉唑",en:"Pantoprazole",s:"COc1ccnc(CS(=O)c2[nH]c3cc(OC(F)F)ccc3n2)c1OC",imp:0,p:["苯并咪唑5-二氟甲氧基+吡啶3,4-二甲氧基","对 CYP 酶系影响最小、药物相互作用最少"]},
+      {n:"雷贝拉唑",en:"Rabeprazole",s:"COCCCOc1ccnc(CS(=O)c2nc3ccccc3[nH]2)c1C",imp:0,p:["吡啶4位为甲氧丙氧基侧链，起效最快"]}
+    ]}
+ ]},
+ {id:"antiemetic",ic:"🤢",name:"镭吐药（呕吐/化疗止吐）",desc:"Antiemetic Drugs",classes:[
+   {name:"5-HT₃受体拮抗剂",core:"咔唑酮/吲哚酮 + 咪唑甲基",coreSmiles:"Cc1nccn1CC1C(=O)CCc2c1n(C)c1ccccc12",
+    sar:["母核多为<b class='k'>四氢咔唑酮</b>(昂丹司琼)或吲哚类似环系，模拟5-HT分子构象","侧链含<b class='k'>咪唑/吲唑</b>等芳杂环，与受体形成 π-π 堆积","对化疗、放疗及术后呕吐的<b class='k'>中枢及外周5-HT₃受体</b>均有拮抗"],
+    drugs:[
+      {n:"昂丹司琼",en:"Ondansetron",s:"CN1c2ccccc2c2c1CCC(=O)C2Cn1ccnc1C",imp:1,p:["四氢咔唑酮+2-甲基咪唑甲基，第一个上市5-HT₃拮抗剂","主用于化疗/放疗及术后恶心呕吐"],meta:"经肝 CYP3A4/1A2/2D6 多途径氧化代谢(芳环羟化+葡萄糖醛酸结合)，几乎无原形排出。"},
+      {n:"格拉司琼",en:"Granisetron",s:"CN1c2ccccc2c(C(=O)NC3CC4CCC(C3)N4C)n1",imp:0,p:["吲唑甲酰胺+氮杂双环胺(类托烷结构)","作用更强、半衰期更长"]},
+      {n:"托烷司琼",en:"Tropisetron",s:"O=C(OC1CC2CCC(C1)N2C)c1c[nH]c2ccccc12",imp:0,p:["吲哚-3-甲酸的托烷醇酯，与可卡因/阿托品同源托烷骨架"]}
+    ]},
+   {name:"NK₁受体拮抗剂",core:"3-芳基-2-芳氧基吗啉环 + 1,2,4-三氮唑酮侧链",coreSmiles:"O1C(OC(C)c2ccccc2)C(c2ccccc2)N(CC3=NNC(=O)N3c4ccccc4)CC1",
+    sar:["P 物质(Substance P)与中枢/外周 <b class='k'>NK₁受体</b>结合是化疗呕吐(尤其延迟性呕吐)的重要通路，与5-HT₃机制互补——临床常<b class='k'>三联用药</b>(NK₁拮抗剂+5-HT₃拮抗剂+地塞米松)","母核为<b class='k'>吗啉环</b>：2位连双三氟甲基苯基乙氧基、3位连4-氟苯基，氮上接1,2,4-三氮唑-3-酮(4-苯基)侧链"],
+    drugs:[
+      {n:"阿瑞匹坦",en:"Aprepitant",s:"O1C(OC(C)c2cc(C(F)(F)F)cc(C(F)(F)F)c2)C(c2ccc(F)cc2)N(CC3=NNC(=O)N3c4ccccc4)CC1",imp:1,p:["选择性 NK₁受体拮抗剂，对<b class='k'>延迟性化疗呕吐</b>效果突出于5-HT₃拮抗剂","为 CYP3A4 底物，同时是 CYP3A4 弱诱导剂/CYP2C9 诱导剂，与多种化疗药、激素类避孕药存在相互作用(易考点)"],meta:"主要经 CYP3A4(及少量 CYP1A2/2C9)氧化代谢，以粪便排出为主。"}
+    ]}
+ ]},
+ {id:"gikinetic",ic:"🌀",name:"胃肠促动药（胃排空障碍/反流）",desc:"Gastro-kinetic Drugs",classes:[
+   {name:"多巴胺D₂受体拮抗剂",core:"苯甲酰胺类（普鲁卡因胺样母核）",coreSmiles:"CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC",
+    sar:["苯环<b class='k'>邻位OMe、4位NH₂、5位Cl</b>取代的苯甲酰胺，与抗心律失常药普鲁卡因胺同源母核但作用靶点不同(D₂受体)","拮抗中枢催吐化学感受区及胃肠D₂受体→促胃肠动力+中枢镇吐"],
+    drugs:[
+      {n:"甲氧氯普胺",en:"Metoclopramide",s:"CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC",imp:1,p:["可透过血脑屏障，长期/大剂量可致<b class='k'>锥体外系反应</b>(易错点：与抗精神病药氟哌啶醇机制不同但副作用相似)"],meta:"经肝 N-去乙基化及芳环羟化代谢，部分以原形经肾排出。"},
+      {n:"多潘立酮",en:"Domperidone",s:"O=C1Nc2cc(Cl)ccc2N1C1CCN(CCCN2C(=O)Nc3ccccc23)CC1",imp:1,p:["苯并咪唑酮结构，<b class='k'>极性大、几乎不透过血脑屏障</b>→中枢副作用(锥体外系)远少于甲氧氯普胺","可致 QT 间期延长(高剂量/静注禁用)"]}
+    ]},
+   {name:"5-HT₄受体激动剂",core:"苯甲酰胺 + 含氮杂环侧链",coreSmiles:"CCOc1cc(N)c(Cl)cc1C(=O)NCC1CN(Cc2ccc(F)cc2)CCO1",
+    sar:["苯甲酰胺母核与D₂拮抗剂相似(邻OMe/OEt、氨基、氯)，但侧链含<b class='k'>哌啶/吗啉环</b>转而激动5-HT₄受体→促动力","西沙必利因<b class='k'>阻断 hERG 钾通道、致QT延长及致命性心律失常已撤市</b>(易考点)"],
+    drugs:[
+      {n:"莫沙必利",en:"Mosapride",s:"CCOc1cc(N)c(Cl)cc1C(=O)NCC1CN(Cc2ccc(F)cc2)CCO1",imp:1,p:["吗啡啉环侧链，选择性5-HT₄激动，几乎不阻断钾通道","安全性优于已撤市的西沙必利，临床常用"]},
+      {n:"西沙必利",en:"Cisapride（已撤市）",s:"COc1cc(N)c(Cl)cc1C(=O)NC1CCN(CCCOc2ccc(F)cc2)CC1OC",imp:0,p:["哌啶环侧链；因阻断 hERG 钾通道致QT延长、严重心律失常多国已撤市","易错点：与莫沙必利结构相似但安全性截然不同，对比记忆"]}
+    ]}
+ ]},
+ {id:"hepatobiliary",ic:"🫘",name:"肝胆疾病辅助治疗",desc:"Adjuvant Therapeutic Drugs for Hepatic and Biliary Diseases",classes:[
+   {name:"肝脏辅助治疗药物",core:"无统一母核：联苯类/三萜皂苷类/糖类/氨基酸衍生物等多来源",coreSmiles:"COC(=O)c1cc2OCOc2c(OC)c1-c1cc2OCOc2c(OC)c1C(=O)OC",
+    sar:["机制多样：<b class='k'>降转氨酶(ALT)、抗氧化清除自由基、保护肝细胞膜、促进肝细胞再生</b>等，无统一构效关系，俗称“保肝药”","合成联苯类(联苯双酯/双环醇)由<b class='k'>五味子木脂素结构简化</b>而来，为全合成联苯双酯(DDB)类似物","<b class='k'>双环醇＝联苯双酯一侧甲酯还原为羟甲基</b>的结构优化物，降酶疗效更优且停药反跳更少(易考点)","天然产物类(齐墩果酸、甘草酸、水飞蓟宾)分别为五环三萜、三萜皂苷、黄酮木脂素，结构复杂，机制以保护肝细胞膜及抗炎抗纤维化为主"],
+    drugs:[
+      {n:"联苯双酯",en:"Bifendate",s:"COC(=O)c1cc2OCOc2c(OC)c1-c1cc2OCOc2c(OC)c1C(=O)OC",imp:1,p:["全合成<b class='k'>联苯双酯(DDB)</b>，结构来自五味子丙素简化改造","降低谷丙转氨酶(ALT)，用于迁延性肝炎及慢性肝炎转氨酶升高","起效较慢，<b class='k'>停药易反跳</b>(易考点)"]},
+      {n:"双环醇",en:"Bicyclol",s:"COC(=O)c1cc2OCOc2c(OC)c1-c1cc2OCOc2c(OC)c1CO",imp:1,p:["联苯双酯的结构优化物：<b class='k'>一侧甲酯→羟甲基</b>","保护肝细胞膜、清除自由基，降酶疗效优于联苯双酯且停药反跳更少"]},
+      {n:"葡醛内酯",en:"Glucurolactone",s:"OCC1OC(=O)C(O)C1O",imp:0,p:["D-葡萄糖醛酸的内酯形式，属糖类","增强肝脏解毒功能，常用于急慢性肝炎辅助治疗及肝硬化"]},
+      {n:"硫普罗宁",en:"Tiopronin",s:"CC(S)C(=O)NCC(=O)O",imp:0,p:["N-(2-巡基丙酰)甘氨酸，含游离<b class='k'>巡基(–SH)</b>的氨基酸衍生物","清除自由基、降低肝细胞线粒体ATP酶活性，用于脂肪肝、肝硬化、急性肝炎"]}
+    ]},
+   {name:"胆道辅助治疗药物",core:"5β-胆烷酸(胆酸)甾体骨架",coreSmiles:"CC(CCC(O)=O)C1CCC2C1(C)C(O)CC3C2CCC4C3(C)CCC(O)C4",
+    sar:["以<b class='k'>胆烷酸</b>甾体骨架为母核，3α,7β-二羟基构型者即为熊去氧胆酸","与<b class='k'>鹅去氧胆酸(3α,7α-二羟基)</b>互为7位构型异构体(易错点：α/β构型对比)","可溶解胆固醇型结石、改善胆汁淤积、保护肝细胞膜"],
+    drugs:[
+      {n:"熊去氧胆酸",en:"Ursodeoxycholic acid (UDCA)",s:"CC(CCC(O)=O)C1CCC2C1(C)C(O)CC3C2CCC4C3(C)CCC(O)C4",imp:1,p:["3α,7β-二羟基-5β-胆烷酸，鹅去氧胆酸的7位构型异构体(易错点)","溶解胆固醇型胆结石、治疗原发性胆汁性胆管炎(PBC)、改善肝内胆汁淤积"],meta:"经肝肠循环；部分经肠道菌7-脱羟基转化为石胆酸；与硫酸根/葡萄糖醛酸结合后经胆汁/粪便排出。"}
+    ]}
+ ]}
+];
+
+const DATA8=[
+ {id:"fever-pain",ic:"🌡️",name:"解热镇痛药",desc:"Antipyretic Analgesics",classes:[
+   {name:"水杨酸类",core:"邻羟基苯甲酸(水杨酸)母核——邻位酚羟基与羧基缺一不可",coreSmiles:"Oc1ccccc1C(=O)O",
+    sar:["苯环上<b class='k'>邻位的酚羟基与羧基</b>是解热镖痰活性必需的结构特征，间位/对位异构体活性显著下降","羧基或酚羟基酯化(如乙酰化得阿司匹林)可增强脂溶性、提高口服吸收并降低胃肠道直接刺激"],
+    drugs:[
+      {n:"阿司匹林",en:"Aspirin (Acetylsalicylic acid)",s:"CC(=O)Oc1ccccc1C(=O)O",imp:1,p:["<b class='k'>不可逆乙酰化COX的Ser530位丝氨酸残基</b>：小剂量(40~300mg/d)选择性抑制血小板COX-1产生TXA₂→抗血小板聚集；大剂量(>2g/d)抑制COX-1/2产生PG→解热镇痛抗炎(易考点：剂量决定效应)","遇湿易水解失效，须密闭干燥保存；可致水杨酸反应(耳鸣、过度通气)，儿童病毒感染期使用有诱发<b class='k'>瑞氏综合征</b>风险(易考点)"],meta:"口服后迅速水解为水杨酸；水杨酸在肝内与葡糖醛酸/甘氨酸结合后经肾排出，大剂量时结合途径饱和呈零级动力学，半衰期显著延长（易蓄积中毒）。"}
+    ]},
+   {name:"苯胺类",core:"对乙酰氨基酚骨架——氨基须酰化掩蔽以降低毒性",coreSmiles:"Nc1ccc(O)cc1",
+    sar:["苯胺类母体(对氨基苯酚)本身肝肾毒性大、可致甲血红蛋白血症，将氨基<b class='k'>酰化(乙酰化)</b>成酰胺可显著降低毒性同时保留解热镇痛活性——是该类构效关系核心","对乙酰氨基酚外周组织中过氧化物含量高，使其COX抑制作用在外周失效，仅中枢有效，故<b class='k'>无明显抗炎作用</b>，不属于NSAID(易错点)"],
+    drugs:[
+      {n:"非那西丁",en:"Phenacetin",s:"CCOc1ccc(NC(C)=O)cc1",imp:0,p:["体内经CYP脱乙基代谢为对乙酰氨基酚发挥药效，自身即为前药","长期使用有肾毒性、溶血性贫血及膀胱癌风险，已基本被淘汰(易考点)"]},
+      {n:"对乙酰氨基酚",en:"Acetaminophen (Paracetamol)",s:"CC(=O)Nc1ccc(O)cc1",imp:1,p:["仅有解热镇痛作用、无明显抗炎作用，治疗量安全，是儿童及NSAID禁忌人群的首选解热镖痰药","过量(>10g)可致急性肝坏死：经CYP2E1氧化生成有毒中间体<b class='k'>NAPQI</b>，正常时被谷胱甘肽迅速结合解毒，过量时谷胱甘肽耗竭、NAPQI蓄积致肝细胞坏死，临床用<b class='k'>N-乙酰半胱氨酸</b>解救(超经典考点)"],meta:"约90%经Ⅱ相结合反应（与葡糖醛酸/硫酸结合）由肾排出；约5%~10%经CYP2E1氧化为NAPQI，正常被谷胱甘肽解毒，过量时蓄积致肝损伤。"}
+    ]},
+   {name:"吡唑酮类",core:"吡唑啉酮(pyrazol-5-one)环——4位可被多种基团修饰",coreSmiles:"CC1=CC(=O)N(c2ccccc2)N1C",
+    sar:["5位酮基、2位苯基、3位甲基为基本结构，<b class='k'>4位</b>可被氨基、烃基、磺酸基等多种取代基修饰，显著改变活性、水溶性与毒性","4-氨基衍生物(氨基比林等)因可致严重<b class='k'>粒细胞缺乏症</b>已多被淘汰，现仅安乃近(水溶性磺酸钠盐，供注射)仍少量使用","4-丁基衍生物(保泰松类)兼有促尿酸排泄作用，曾用于抗炎及抗痛风，但血液系统/胃肠道毒性大已基本淘汰"],
+    drugs:[
+      {n:"安替比林",en:"Antipyrine (Phenazone)",s:"CC1=CC(=O)N(c2ccccc2)N1C",imp:0,p:["最早的吡唑酮类解热镇痛药，现已少用，主要体现吡唑酮母核的历史意义"]},
+      {n:"氨基比林",en:"Aminopyrine",s:"CN1C(C)=C(N(C)C)C(=O)N1c1ccccc1",imp:0,p:["4位二甲氨基取代，解热镇痛作用强于安替比林，但可致<b class='k'>粒细胞缺乏症</b>(严重血液系统毒性)，已基本被淘汰"]},
+      {n:"安乃近",en:"Metamizole sodium",s:"CN1C(C)=C(N(C)CS(=O)(=O)[O-])C(=O)N1c1ccccc1.[Na+]",imp:1,p:["氨基比林4位氮再磺酸甲基化得到的<b class='k'>水溶性钠盐</b>，适于注射给药，起效快，仍用于高热急救","有粒细胞缺乏症等严重血液系统不良反应风险，我国部分地区已严格限制使用(易考点)"]},
+      {n:"保泰松",en:"Phenylbutazone",s:"O=C1C(CCCC)C(=O)N(c2ccccc2)N1c2ccccc2",imp:0,p:["4位丁基取代的双苯基吡唑烷二酮，兼具解热镇痛抗炎与促尿酸排泄作用，可用于痛风性关节炎","胃肠道刺激及血液系统毒性大，现已少用"]},
+      {n:"羟布宗",en:"Oxyphenbutazone",s:"O=C1C(CCCC)C(=O)N(c2ccccc2)N1c2ccc(O)cc2",imp:0,p:["保泰松的体内活性代谢物(苯环对位羟基化)，作用相似、毒性略低"]},
+      {n:"磺吡酮",en:"Sulfinpyrazone",s:"O=C1C(CCS(=O)c2ccccc2)C(=O)N(c2ccccc2)N1c2ccccc2",imp:0,p:["保泰松类似物，侧链为苯亚硫酰基乙基，解热镖痰抗炎作用弱，但促尿酸排泄作用突出，曾用于慢性痛风(体现吡唑酮类的多用途，易混淆点)"]}
+    ]}
+ ]},
+ {id:"nsaid",ic:"🦴",name:"非甾体抗炎药",desc:"Nonsteroidal Anti-inflammatory Drugs",classes:[
+   {name:"芳基乙酸类",core:"吲哚-3-乙酸骨架——1位N-酰化、3位乙酸侧链",coreSmiles:"COc1ccc2c(c1)c([CH2:3]C(=O)O)c(C)[n:1]2C(=O)c1ccc(Cl)cc1",
+    sar:["吲哚环<b class='k'>1位N上的对氯苯甲酰基</b>是强抗炎活性的关键(疏水苯甲酰基模拟5-HT与吲哚环结合)，<b class='k'>3位乙酸侧链</b>提供COX结合所需的羧基","吲哚美辛抗炎作用强但胃肠道/中枢不良反应显著，由此发展出前药策略：舒林酸(亚硫氧化物前药，需肠道菌还原为活性硫化物)、阿西美辛(羟乙酸酯前药)，体内水解释放活性母体后起效","双氯芬酸为苯乙酸类的另一支(二苯胺基乙酸)，临床最常用NSAID之一"],
+    drugs:[
+      {n:"吲哚美辛",en:"Indomethacin",s:"COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1",imp:1,p:["吲哚环1位N-(4-氯苯甲酰基)、3位乙酸侧链为活性必需基团；抗炎、解热、镖痰作用均强，但胃肠道刺激及中枢不良反应(头痛、眩晕)发生率高","可用于早产儿动脉导管未闭的关闭治疗(易考点：特殊适应证)"],meta:"主要经肝脏去甲基化、去苯甲酰化及葡糖醛酸结合代谢，代谢产物大部分经肾排出，部分经胆汁排出。"},
+      {n:"舒林酸",en:"Sulindac",s:"CS(=O)c1ccc(C=C2c3cc(F)ccc3C(CC(=O)O)=C2C)cc1",imp:1,p:["本身为亚硫氧化物前药，无活性；经<b class='k'>肠道菌群还原</b>为硫化物(sulindac sulfide)才是真正的活性代谢物，胃黏膜刺激相对较小"],meta:"口服后经肠道菌群还原为活性硫化物，存在显著肝肠循环；也可氧化为无活性的硫为酮代谢物。"},
+      {n:"阿西美辛",en:"Acemetacin",s:"COc1ccc2c(c1)c(CC(=O)OCC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1",imp:0,p:["吲哚美辛3位乙酸的<b class='k'>羟乙酸酯前药</b>，体内酯酶水解释放吲哚美辛发挥作用，胃肠道刺激较吲哚美辛轻"]},
+      {n:"双氯芬酸钠",en:"Diclofenac sodium",s:"O=C([O-])Cc1ccccc1Nc1c(Cl)cccc1Cl.[Na+]",imp:1,p:["二苯胺基乙酸结构，两个邻位氯原子使两苯环呈扭曲不共平面构象，是活性所需的特殊立体构型","抗炎、镖痰、解热作用均强，是临床最常用的NSAID之一"],meta:"主要经CYP2C9催化4'-羟基化（占代谢产物的大部分），也有少量5-羟基化代谢物，结合后经尿/胆汁排出。"},
+      {n:"萘丁美酮",en:"Nabumetone",s:"COc1ccc2cc(CCC(C)=O)ccc2c1",imp:0,p:["本身不含羧基、<b class='k'>无COX抑制活性</b>，是真正意义上的前药——经肝脏氧化代谢为活性代谢物6-甲氧基-2-萘乙酸(6-MNA)才发挥抗炎镖痰作用，胃肠道刺激相对较小"]}
+    ]},
+   {name:"芳基丙酸类",core:"2-芳基丙酸骨架——α-碳引入甲基是核心构效改造",coreSmiles:"CC(C(=O)O)c1ccccc1",
+    sar:["在苯乙酸的<b class='k'>α-碳上引入甲基</b>大幅增强活性并降低毒性，是该类药物核心构效关系；芳环上再引入异丁基/甲氧基/苯氧基等取代基可调节活性强弱","多以外消旋体上市，但活性主要在<b class='k'>S(+)构型</b>，体内R(-)型可经“单向转化”部分转化为S(+)型(易考点)"],
+    drugs:[
+      {n:"布洛芬",en:"Ibuprofen",s:"CC(C)Cc1ccc(C(C)C(=O)O)cc1",imp:1,p:["α-甲基苯乙酸结构，对位为异丁基取代；解热镖痰抗炎作用均良好、胃肠道不良反应相对较轻，临床广泛使用的OTC药物","外消旋体，体内R(-)型可部分代谢转化为活性更强的S(+)型（单向转化现象，易考点）"],meta:"主要经肝脏氧化代谢（侧链异丁基氧化为羟基/羧基产物），代谢产物结合后经肾排出，约1%以原型排出。"},
+      {n:"萘普生",en:"Naproxen",s:"COc1ccc2cc(C(C)C(=O)O)ccc2c1",imp:1,p:["萘环2位甲氧基取代，以单一<b class='k'>S(+)构型</b>上市(活性显著高于R型)，半衰期较布洛芬长（约13小时），可每日2次给药","芳基丙酸类中活性最强、安全性较好的代表之一"],meta:"主要经肝脏去甲基代谢及葡糖醛酸结合，代谢产物经肾排出。"},
+      {n:"氟比洛芬",en:"Flurbiprofen",s:"CC(C(=O)O)c1ccc(-c2ccccc2F)cc1",imp:0,p:["布洛芬苯环对位以4-氟苯基取代，抗炎镖痰作用强于布洛芬"]},
+      {n:"非诺洛芬",en:"Fenoprofen",s:"CC(C(=O)O)c1cccc(Oc2ccccc2)c1",imp:0,p:["苯环间位以苯氧基取代的布洛芬类似物，活性与布洛芬相近"]}
+    ]},
+   {name:"1,2-苯并噻嗪类(oxicam)",core:"4-羟基-2H-1,2-苯并噻嗪-3-甲酰胺-1,1-二氧化物",coreSmiles:"OC1=C(C(=O)Nc2ccccn2)C(=O)N(C)S(=O)(=O)c2ccccc21",
+    sar:["母核为邻磺酰苯胺环内酯化生成的1,2-苯并噻嗪-1,1-二氧化物，<b class='k'>4位烯醖羟基与3位酰胺</b>形成分子内氢键，增强酸性(pKa~5)及COX结合活性","2位N-甲基为典型取代，3位酰胺上的杂环种类决定不同药物：吡罗昔康为2-氨基吡啶，<b class='k'>美洛昔康为5-甲基-2-氨基噠唑</b>，后者对COX-2选择性更高","分子呈高度共轹平面结构，血浆蛋白结合率高、半衰期长，可每日1次给药，但也意味着体内蓄积风险"],
+    drugs:[
+      {n:"吡罗昔康",en:"Piroxicam",s:"OC1=C(C(=O)Nc2ccccn2)C(=O)N(C)S(=O)(=O)c2ccccc21",imp:1,p:["半衰期长达约50小时，每日1次给药即可维持疗效，是长效NSAID代表","抑制COX-1为主，胃肠道不良反应发生率较高"],meta:"主要经CYP2C9催化吡啶环5位羟基化后与葡糖醛酸结合排出，肝肠循环明显。"},
+      {n:"美洛昔康",en:"Meloxicam",s:"OC1=C(C(=O)Nc2nc(C)cs2)C(=O)N(C)S(=O)(=O)c2ccccc21",imp:1,p:["3位酰胺上的杂环换为5-甲基噻唑，对<b class='k'>COX-2选择性</b>显著优于吡罗昔康，胃肠道不良反应相对减少","半衰期约20小时，可每日1次给药"],meta:"几乎完全由CYP2C9代谢（甲基氧化为羟甲基、再氧化为羧酸），代谢产物经肾/胆汁排出，原型药排出极少。"}
+    ]},
+   {name:"选择性COX-2抑制剂",core:"1,2-二芳基杂环骨架——一环带甲基磺酰基/磺酰胺",coreSmiles:"Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+    sar:["COX-2较COX-1活性口袋更大(多一个侧袋)，需要一个体积较大的疏水芳环+一个极性的<b class='k'>甲基磺酰(SO₂CH₃)或磺酰胺(SO₂NH₂)</b>基团才能选择性进入COX-2口袋，是该类共同构效特征","磺酰胺基(如塞来昔布)与磺胺类药物结构相似，可能引发交叉过敏(易考点)","<b class='k'>罗非昔布因显著增加心血管血栓事件风险已于2004年撤市</b>——COX-2选择性抑制使血管内皮PGI₂生成减少而血小板TXA₂不受影响，破坏两者平衡，是“减少胃肠道不良反应但增加心血管风险”机制权衡的经典考点"],
+    drugs:[
+      {n:"塞来昔布",en:"Celecoxib",s:"Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",imp:1,p:["吡唑环上分别连对甲基磺酰胺苯基、三氟甲基、对甲苯基，是首个上市的选择性COX-2抑制剂","磺酰胺基与磺胺类药物相似，对磺胺过敏者慎用(易考点)"],meta:"主要经CYP2C9代谢（甲基氧化为羟甲基、再氧化为羧酸），代谢产物经胆汁/粪便排出为主。"},
+      {n:"罗非昔布",en:"Rofecoxib",s:"O=C1OCC(=C1c1ccccc1)c1ccc(S(C)(=O)=O)cc1",imp:0,p:["呋喃酮环结构，COX-2选择性极高，但因显著增加心肌梗死/卒中等心血管血栓事件风险，2004年由默克公司主动撤市，是药物安全性的经典案例(易考点)"]},
+      {n:"艾托昔布",en:"Etoricoxib",s:"Cc1cc(-c2cc(Cl)cnc2-c2ccc(S(C)(=O)=O)cc2)ccn1",imp:0,p:["吡啶环为母核的选择性COX-2抑制剂，选择性及疗效均较好，但因心血管安全性顾虑未在美国上市"]},
+      {n:"帕瑞昔布",en:"Parecoxib",s:"Cc1onc(-c2ccccc2)c1-c1ccc(S(=O)(=O)NC(=O)CC)cc1",imp:1,p:["为伐地昔布(valdecoxib)的<b class='k'>N-酰化前药</b>，水溶性大幅提高，可制成注射剂用于术后镖痰(唯一可注射的COX-2抑制剂)"],meta:"肌注/静注后迅速被肝脏酶水解为活性体伐地昔布，再经CYP3A4/CYP2C9代谢失活。"}
+    ]}
+ ]},
+ {id:"gout",ic:"🦶",name:"痛风",desc:"Antigout Drugs",classes:[
+   {name:"秋水仙碱类(抗炎，非降尿酸)",core:"秋水仙三环母核——含七元环酮的稠合骨架",coreSmiles:"CC(=O)NC1CCc2cc(OC)c(OC)c(OC)c2-c2ccc(=O)c(OC)cc12",
+    sar:["秋水仙的三环生物碱，含一个特殊的七元环酮(类阿托酚酮环)，作用机制是结合<b class='k'>微管蛋白</b>阻止微管聚合，从而抑制白细胞向炎症部位的趋化与浸润——并<b class='k'>非降尿酸药</b>，只能缓解急性痛风性关节炎的炎症反应(易混淆点)","治疗窗很窄、毒性大(腹泻、骨髓抑制)，过量易中毒致死"],
+    drugs:[
+      {n:"秋水仙碱",en:"Colchicine",s:"CC(=O)NC1CCc2cc(OC)c(OC)c(OC)c2-c2ccc(=O)c(OC)cc12",imp:1,p:["与微管蛋白结合阻止微管装配，抑制中性粒细胞趋化与吞噬功能，用于急性痛风性关节炎发作期的镶痛抗炎，对慢性高尿酸血症<b class='k'>无降尿酸作用</b>","治疗窗很窄，剂量稍大即可引起严重胃肠道反应、骨髓抑制甚至死亡(易考点)"],meta:"主要经CYP3A4代谢，部分以原型经胆汁/粪便排出，肾功能不全者需减量。"}
+    ]},
+   {name:"黄嘌呤氧化酶抑制剂",core:"别嘌醇＝次黄嘌呤的吡唑并嘧啶酮同分异构体(假嘌呤)",coreSmiles:"O=c1[nH]cnc2nc[nH]c12",
+    sar:["别嘌醇与次黄嘌呤(hypoxanthine)互为类似物(氮、碳原子位置互换的“假嘌呤”结构)，作为黄嘌呤氧化酶的假底物被氧化为活性代谢物<b class='k'>奥昔嘌醇(oxypurinol)</b>，后者才是真正强效持久的酶抑制剂(自杀性底物+活性代谢物双重机制)","非布司他为<b class='k'>非嘌呤类</b>选择性XO抑制剂，结构与嘌呤无关，对XO的选择性和亲和力均高于别嘌醇","<b class='k'>HLA-B*5801</b>等位基因携带者(汉族、泰国人多见)使用别嘌醇发生重症药疹(SJS/TEN)风险显著升高，用药前基因检测已成临床推荐(易考点)"],
+    drugs:[
+      {n:"别嘌醇",en:"Allopurinol",s:"O=c1[nH]cnc2nc[nH]c12",imp:1,p:["次黄嘌呤的同分异构体(假嘌呤结构)，被黄嘌呤氧化酶代谢为活性更强、半衰期更长的奥昔嘌醇，二者协同持续抑制黄嘌呤氧化酶、阻断尿酸生成","HLA-B*5801基因阳性人群使用本药发生重症皮肤不良反应风险大幅增高，用药前宜行基因筛查(易考点)"],meta:"约70%经黄嘌呤氧化酶代谢为奥昔嘌醇(活性代谢物，t1/2约18~30小时)经肾排出；别嘌醇原型t1/2很短(1~2小时)。"},
+      {n:"非布司他",en:"Febuxostat",s:"CC(C)COc1ccc(-c2nc(C)c(C(=O)O)s2)cc1C#N",imp:1,p:["非嘌呤类选择性黄嘌呤氧化酶抑制剂，对XO抑制作用强于别嘌醇且选择性更高，轻中度肾功能不全者无需调整剂量"],meta:"主要经肝脏（UGT结合及少量CYP氧化）代谢，代谢产物经肾和粪便双途径排出。"}
+    ]},
+   {name:"尿酸盐转运蛋白1(URAT1)抑制剂",core:"无统一母核：芳基磺酰胺/多溴苯甲酰基苯并呋喃等",coreSmiles:"CCc1oc2ccccc2c1C(=O)c1cc(Br)c(O)c(Br)c1",
+    sar:["通过抑制肾近曲小管刷状缘膜上的<b class='k'>URAT1</b>（负责尿酸重吸收）促进尿酸随尿液排出，属“促排泄”机制，与黄嘌呤氧化酶抑制剂的“减少生成”机制互补，必要时可联合用药","用药期间须大量饮水并碱化尿液（如服用碳酸氢钠），避免尿酸盐在尿路结晶沉积引发肾结石或急性肾损伤(易考点)","苯溴马隆因个别患者发生严重肝毒性，在部分国家已撤市或限制使用"],
+    drugs:[
+      {n:"丙磺舒",en:"Probenecid",s:"CCCN(CCC)S(=O)(=O)c1ccc(C(=O)O)cc1",imp:1,p:["苯磺酰胺结构，竭争性抑制URAT1从而减少肾小管对尿酸的重吸收，促进尿酸排泄","也可用于延长青霉素类抗生素的血药浓度（竭争肾小管分泌通道，与抗痛风机制无关的经典联用考点）"],meta:"主要在肝脏代谢为葡糖醛酸结合物及羟基化代谢物，经肾排出。"},
+      {n:"苯溴马隆",en:"Benzbromarone",s:"CCc1oc2ccccc2c1C(=O)c1cc(Br)c(O)c(Br)c1",imp:1,p:["苯并呋喃骨架，3,5-二溴-4-羟基苯甲酰基取代，促尿酸排泄作用强于丙磺舒，每日服用一次即可","存在罕见但严重的肝毒性风险，用药期间需监测肝功能并充分水化、碱化尿液"],meta:"主要经CYP2C9氧化代谢，代谢产物经胆汁/粪便排出为主。"}
+    ]}
+ ]}
+];
+
+const DATA9=[
+  {id:"alkylating",ic:"💉",name:"生物烷化药",desc:"利用强反应性烷基与DNA碱基（主要是N7-鸟嘌呤）形成共价交联，破坏DNA双链结构与复制，是最经典的细胞毒类抗肿瘤药。",
+   classes:[
+    {name:"氮芥类",core:"双(2-氯乙基)氨基",coreSmiles:"ClCCN(C)CCCl",
+     sar:["N-N双(2-氯乙基)结构经分子内成环形成高反应性的乙撙亚胺离子，进攻DNA鸟嘌呤N7形成单/双链烷化交联","脂肪氮芥（氮芥原型）反应性太强、选择性差，毒性大；引入芳环(苯丁酸氮芥/美法仑)降低反应性、提高肿瘤选择性，引入环状磷酰胺(环磷酰胺)则需肝脏活化才显效"],
+     drugs:[
+      {n:"氮芥",en:"Chlormethine (Mustargen)",s:"CN(CCCl)CCCl",imp:1,p:["最早的烷化剂，反应性极强，全身毒性大，现仅个别淋巴瘤方案使用","经典DNA双螫合烷化机制研究原型药"],meta:"体内迅速水解失活，半衰期极短，需即配即用静脉注射。"},
+      {n:"美法仑",en:"Melphalan",s:"OC(=O)C(N)Cc1ccc(N(CCCl)CCCl)cc1",imp:1,p:["苯丙氨酸氮芥，借助氨基酸转运体被肿瘤细胞主动摄取，选择性优于氮芥","主要用于多发性骨髓瘤"],meta:"血浆中可被水解失活，部分经肝代谢。"},
+      {n:"苯丁酸氮芥",en:"Chlorambucil",s:"OC(=O)CCCc1ccc(N(CCCl)CCCl)cc1",imp:1,p:["苯环上的烷基链使其口服吸收稳定、起效缓和，毒性较氮芥低","用于慢性淋巴细胞白血病等"],meta:"经β-氧化代谢为苯乙酸氮芥仍保留活性。"},
+      {n:"环磷酰胺",en:"Cyclophosphamide",s:"O=P1(N(CCCl)CCCl)OCCCN1",imp:1,p:["本身无烷化活性的前药，需经肝脏CYP450氧化为4-羟基环磷酰胺，再分解为磷酰胺氮芥(真正活性体)和丙烯醛(acrolein)","丙烯醛蓄积可致出血性膀胱炎，临床需大量水化并联用美司钠(mesna)解救（易考点）"],meta:"肝CYP2B6/3A4氧化活化；丙烯醛经膀胱排出致泌尿系毒性。"},
+      {n:"异环磷酰胺",en:"Ifosfamide",s:"O=P1(NCCCl)OCCCN1CCCl",imp:0,p:["环磷酰胺的环位同分异构体，氯乙基移至环内N上，需更大剂量美司钠预防膀胱毒性"],meta:"同样经肝CYP450氧化活化为活性磷酰胺氮芥。"}
+     ]},
+    {name:"乙烯亚胺类",core:"三乙烯亚胺基",coreSmiles:"S=P(N1CC1)(N1CC1)N1CC1",
+     sar:["乙烯亚胺环在酸性条件下质子化开环生成正碳离子，与氮芥的乙撙亚胺离子机制相似，同样进攻DNA形成交联"],
+     drugs:[
+      {n:"塞替派",en:"Thiotepa",s:"S=P(N1CC1)(N1CC1)N1CC1",imp:0,p:["三个乙烯亚胺基对称连接在硫代磷酰基上，膀胱腔内灌注用于浅表性膀胱癌"],meta:"体内经氧化脱硫代谢为替哌(TEPA)，仍有一定活性。"}
+     ]},
+    {name:"亚硝基脲类",core:"N-亚硝基脲",coreSmiles:"ClCCNC(=O)N(CCCl)N=O",
+     sar:["N-NO亚硝基脲结构在体内分解生成烷化片段(氯乙基正离子)和氨甲酰化片段，兼具烷化和氨甲酰化DNA/蛋白质双重作用","脂溶性高，可透过血脑屏障，是治疗脑瘤的代表性烷化剂（易考点）"],
+     drugs:[
+      {n:"卡莫司汀",en:"Carmustine (BCNU)",s:"ClCCNC(=O)N(CCCl)N=O",imp:1,p:["脂溶性强，可穿过血脑屏障，用于脑肿瘤及恶性淋巴瘤","骨髓抑制为迟发性、蓄积性，需监测血常规"],meta:"非酶性分解为氯乙基重氮氢氧化物(烷化片段)和异氰酸酯(氨甲酰化片段)。"},
+      {n:"洛莫司汀",en:"Lomustine",s:"ClCCNC(=O)N(N=O)C1CCCCC1",imp:0,p:["环己基取代使其口服有效、半衰期延长，作用机制与卡莫司汀相同"],meta:"肝脏代谢为多种羟化中间体后再分解为活性烷化片段。"}
+     ]},
+    {name:"甲烷磺酸盐类",core:"双甲磺酸酯",coreSmiles:"CS(=O)(=O)OCCCCOS(C)(=O)=O",
+     sar:["四碳链两端的甲磺酸酯基为离去基团，被细胞内核酸碱基的亲核中心(如鸟嘌呤N7)双分子取代而交联DNA"],
+     drugs:[
+      {n:"白消安",en:"Busulfan",s:"CS(=O)(=O)OCCCCOS(C)(=O)=O",imp:1,p:["对粒系造血干细胞有高度选择性，曾是慢性粒细胞白血病(CML)的经典用药，现多被伊马替尼等靶向药取代","大剂量可用于造血干细胞移植前的预处理方案"],meta:"经GST(谷胱甘肽转移酶)结合代谢清除。"}
+     ]},
+    {name:"铂类配合物",core:"顺式铂(II)配合物",coreSmiles:"N[Pt](N)(Cl)Cl",
+     sar:["顺铂的两个氯离子被细胞内水分子取代后生成的水合阳离子才是与DNA鸟嘌呤N7结合的活性形式，**顺式构型是抗肿瘤活性必需的**，反式异构体几乎无活性（经典考点）","卡铂(carboplatin)以环丁烷二甲酸为离去基团，反应性更低、肾毒性显著减轻；奥沙利铂(oxaliplatin)以反式二氨基环己烷为载体配体，对结直肠癌有效且无顺铂样肾毒性"],
+     drugs:[
+      {n:"顺铂",en:"Cisplatin",s:"N[Pt](N)(Cl)Cl",imp:1,p:["第一代铂类药，顺式构型的两个氯为活性必需的离去基团，水合活化后与DNA链间/链内交联引发细胞凋亡","肾毒性、耳毒性、严重恶心呕吐为主要剂量限制性不良反应，需水化+甘露醇利尿+5-HT₃拮抗剂预防"],meta:"主要以原型经肾脏排出，蓄积性肾毒性是限制因素。"}
+     ]}
+   ]},
+  {id:"antimetabolite",ic:"🧬",name:"抗代谢药",desc:"结构上与核酸合成所需的天然代谢物（嘧啶、嘌呤、叶酸）相似，通过竭争性抑制相应酶或伪装掺入核酸而阻断DNA/RNA合成。",
+   classes:[
+    {name:"嘧啶拮抗药",core:"5-取代尿嘧啶",coreSmiles:"O=c1[nH]c(=O)c(F)c[nH]1",
+     sar:["氟尿嘧啶（5-FU）以氟原子取代尿嘧啶5位氢，体内转化为5-FdUMP后与胸苷酸合酶(TS)及其辅酶四氢叶酸形成三元共价复合物，竭争性抑制TS从而阻断胸苷酸(dTMP)合成（核心考点）","替加氟、卡莫氟、去氧氟尿苷均为5-FU前药，旨在改善口服生物利用度、降低胃肠道毒性，体内经肝代谢释放出5-FU才起效"],
+     drugs:[
+      {n:"氟尿嘧啶",en:"Fluorouracil (5-FU)",s:"O=c1[nH]c(=O)c(F)c[nH]1",imp:1,p:["竭争性抑制胸苷酸合酶(TS)，阻断dTMP合成；也可掺入RNA干扰其功能","广谱抗肿瘤药，是结直肠癌等消化道肿瘤化疗的基石药物之一"],meta:"主要经二氢嘧啶脱氢酶(DPD)代谢失活；DPD缺陷患者毒性显著增加(易考点)。"},
+      {n:"替加氟",en:"Tegafur",s:"O=c1[nH]c(=O)c(F)cn1C1CCCO1",imp:1,p:["5-FU的呋喃环N-取代前药，口服吸收好，经肝CYP450缓慢释放5-FU，毒性较5-FU注射给药更缓和"],meta:"肝脏CYP2A6氧化呋喃环释放出5-FU。"},
+      {n:"卡莫氟",en:"Carmofur",s:"O=C(NCCCCCC)n1cc(F)c(=O)[nH]c1=O",imp:0,p:["5-FU的N-己氨基甲酰基前药，可缓慢释放5-FU，用于消化道肿瘤术后辅助化疗"],meta:"体内酯酶/氨基甲酸酶水解释放5-FU。"},
+      {n:"阿糖胞苷",en:"Cytarabine",s:"Nc1ccn(C2OC(CO)C(O)C2O)c(=O)n1",imp:1,p:["阿拉伯糖构型的胞嘧啶核苷，磷酸化为Ara-CTP后竭争性抑制DNA多聚酶并掺入DNA终止链延伸","主要用于急性白血病诱导化疗，对实体瘤效果差"],meta:"经胞嘧啶脱氨酶迅速脱氨失活，故需持续静脉滴注维持血药浓度。"},
+      {n:"吉西他滨",en:"Gemcitabine",s:"Nc1ccn(C2OC(CO)C(O)C2(F)F)c(=O)n1",imp:1,p:["2′,2′-二氟胞苷，氟原子的引入显著增强了对脱氨酶的抵抗力及细胞内蓄积时间","胰腺癌一线化疗药之一，也用于肺癌、乳腺癌"],meta:"同样需先经脱氧胞苷激酶磷酸化活化为三磷酸物。"}
+     ]},
+    {name:"嘌呤拮抗药",core:"6-取代嘌呤",coreSmiles:"Sc1ncnc2[nH]cnc12",
+     sar:["巯嘌呤(6-MP)以硫原子取代次黄嘌呤6位羰基氧，经HGPRT催化生成硫代肌苷酸(T-IMP)伪装成嘌呤核苷酸竭争性抑制嘌呤从头合成及补救合成途径","6-MP与别嘌醇合用（[[第八章]]黄嘌呤氧化酶抑制剂）会使6-MP因XO抑制而代谢减慢、毒性显著增加，临床需减量至1/3~1/4（经典跨章考点）"],
+     drugs:[
+      {n:"巯嘌呤",en:"Mercaptopurine (6-MP)",s:"Sc1ncnc2[nH]cnc12",imp:1,p:["经HGPRT活化为伪核苷酸抑制嘌呤合成，用于急性淋巴细胞白血病维持治疗","与别嘌醇合用因竭争同一XO代谢通路需大幅减量"],meta:"主要经黄嘌呤氧化酶(XO)氧化代谢为无活性的硫尿酸，经肾排出。"},
+      {n:"硫唑嘌呤",en:"Azathioprine",s:"Cn1cc([N+](=O)[O-])nc1Sc1ncnc2[nH]cnc12",imp:0,p:["6-MP的硝基咪唑前药，体内缓慢释放6-MP，主要用于器官移植抗排异及自身免疫病，而非抗肿瘤"],meta:"经谷胱甘肽S-转移酶分解释放6-MP后同样经XO代谢。"}
+     ]},
+    {name:"叶酸拮抗药",core:"2,4-二氨基蝶啶",coreSmiles:"Nc1nc2nc(CN)cnc2c(N)n1",
+     sar:["将叶酸母核4位羰基替换为氨基(2,4-二氨基蝶啶)后，对二氢叶酸还原酶(DHFR)的亲和力比天然叶酸高约1000倍，竭争性、几乎不可逆地抑制DHFR","DHFR被抑制后四氢叶酸耗竭，嘌呤、胸苷酸合成均受阻；大剂量甲氨蝶呤治疗后须用亚叶酸钙(甲酰四氢叶酸)解救正常细胞（核心考点）"],
+     drugs:[
+      {n:"甲氨蝶呤",en:"Methotrexate (MTX)",s:"Nc1nc2nc(CN(C)c3ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc3)cnc2c(N)n1",imp:1,p:["竭争性抑制二氢叶酸还原酶(DHFR)，阻断四氢叶酸再生，间接抑制嘌呤、胸苷酸及蛋白质合成","大剂量化疗须联用亚叶酸钙(甲酰四氢叶酸)解救，是经典的'解救疗法'考点；也用于类风湿关节炎等自身免疫病的小剂量治疗"],meta:"主要以原型经肾小管分泌排出，肾功能不全时蓄积毒性显著增加。"}
+     ]}
+   ]},
+  {id:"antibiotic",ic:"🦠",name:"抗肿瘤抗生素",desc:"来源于微生物发酵的天然产物，多通过嵌入DNA双链或产生自由基损伤DNA发挥细胞毒作用，结构复杂（多肽/糖苷），不强行画出结构，重点记机制与代表药名。",
+   classes:[
+    {name:"多肽类抗生素",core:"环肽/糖肽（结构复杂，仅文字记忆）",coreSmiles:"",
+     sar:["放线菌素D(actinomycin D)为含两个环状五肽侧链的吩噁嗪酮类化合物，嵌入DNA双螫旋的GC碱基对之间抑制RNA多聚酶转录","博来霉素(bleomycin)为糖肽类抗生素，通过螫合Fe²⁺并活化分子氧产生自由基，直接氧化断裂DNA链；其特征性不良反应是肺纤维化（与其他细胞毒药物骨髓抑制为主不同，是重要鉴别考点）"],
+     drugs:[]},
+    {name:"蒽环类抗生素",core:"蒽环母核+氨基糖（结构复杂，仅文字记忆）",coreSmiles:"",
+     sar:["蒽环类（柔红霄素daunorubicin、多柔比星doxorubicin、表柔比星epirubicin）共同的四环蒽环母核可嵌入DNA碱基对之间，并通过抑制拓扑异构酶Ⅱ阻止DNA解旋/复制，兼具嵌入和拓扑酶抑制双重机制","蒽环类母核上的醖酮结构经醖还原酶/细胞色素P450还原可产生半醖自由基与活性氧，是其**剂量累积性、不可逆心脏毒性**的分子基础——这是蒽环类最经典的考点，需与博来霉素的肺毒性、铂类的肾毒性区分记忆","米托蒽琼(mitoxantrone)为非糖苷蒽环类似物，心脏毒性相对较轻，常作为蒽环类心脏毒性已达累积上限患者的替代选择"],
+     drugs:[]}
+   ]},
+  {id:"plant",ic:"🌿",name:"抗肿瘤的植物来源成分",desc:"从喜树、长春花、红豆杉等植物中提取或半合成的天然产物，作用于拓扑异构酶或微管蛋白；结构均为复杂多环/大环天然产物，不强行画出结构，重点记机制对比。",
+   classes:[
+    {name:"喜树碱类",core:"喜树碱五环母核（结构复杂，仅文字记忆）",coreSmiles:"",
+     sar:["喜树碱(camptothecin)为含内酯E环的五环喜树碱母核，特异性抑制拓扑异构酶Ⅰ(Topo Ⅰ)，稳定Topo Ⅰ-DNA可裂解复合物，导致DNA单链断裂不能重新连接","羟喜树碱、伊立替康(irinotecan，前药)、拓扑替康(topotecan)均为喜树碱半合成衍生物，旨在改善水溶性/口服性并降低内酯环水解失活的速率"],
+     drugs:[]},
+    {name:"长春碱类",core:"长春碱二聚吲哚母核（结构复杂，仅文字记忆）",coreSmiles:"",
+     sar:["长春碱(vinblastine)、长春新碱(vincristine)为长春花来源的二聚吲哚生物碱，**抑制微管蛋白聚合**（阻止微管装配），使纺锤体不能形成，将细胞阻滞于M期","与紫杉烷类**机制相反**（紫杉烷是促进微管聚合并使其过度稳定），但两者最终都通过破坏纺锤体动态平衡阻滞M期——这一对比是经典易混淆考点","长春新碱的特征性剂量限制性毒性是周围神经毒性，而非骨髓抑制，与长春碱（以骨髓抑制为主）形成对比（易错点）"],
+     drugs:[]},
+    {name:"紫杉烷类",core:"紫杉烷二萜母核（结构复杂，仅文字记忆）",coreSmiles:"",
+     sar:["紫杉醇(paclitaxel)从红豆杉树皮提取的复杂二萜类化合物，**促进微管蛋白聚合并抑制其解聚**，使微管异常稳定而不能正常完成纺锤体功能","多西他赛(docetaxel)为紫杉醇的半合成衍生物，水溶性和活性均有所改善","紫杉醇原料来源稀少推动了半合成/全合成及紫杉烷类似物的发展"],
+     drugs:[]}
+   ]},
+  {id:"targeted",ic:"🎯",name:"新型分子靶向抗肿瘤药",desc:"针对肿瘤细胞特异性过度激活的信号通路蛋白（酪氨酸激酶、HDAC、蛋白酶体等）设计的小分子药物，选择性远高于传统细胞毒药物，是近20年抗肿瘤药物研发的主流方向。",
+   classes:[
+    {name:"激酶小分子抑制剂",core:"2-氨基嘧啶/喹唑啉激酶抑制剂骨架",coreSmiles:"c1ccc(Nc2ncccn2)cc1",
+     sar:["此类药物多竭争性结合于蛋白激酶的ATP结合口袋，通过氢键模拟ATP腺嘌呤与铰链区残基的相互作用而阻断激酶磷酸化下游底物","伊马替尼为首个成功的小分子靶向药，靶向BCR-ABL融合蛋白(费城染色体阳性CML的致病基础)，开创了'分子靶向治疗'时代（核心考点）","EGFR-TKI存在明显的代际演进：一代(吉非替尼/厄洛替尼)为竭争性可逆抑制剂，治疗后约50%~60%患者会因EGFR T790M突变产生耐药；三代(奥希替尼，本表未画结构)通过与Cys797形成不可逆共价键，对T790M突变仍有效（易考点）","此外还有多靶点TKI索拉非尼(VEGFR/PDGFR/B-Raf)、ALK/c-Met抑制剂克唢替尼、CDK4/6抑制剂帕博西林、二代BCR-ABL抑制剂达沙替尼/尼洛替尼(克服除T315I外的耐药突变)等，因结构复杂这里仅记药名与靶点，见SAR文字"],
+     drugs:[
+      {n:"伊马替尼",en:"Imatinib",s:"Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",imp:1,p:["竭争性结合BCR-ABL融合蛋白的ATP结合位点，阻断其酪氨酸激酶活性，是费城染色体阳性慢性粒细胞白血病(CML)的一线靶向药","开创了小分子靶向治疗时代的标志性药物"],meta:"主要经CYP3A4代谢，活性代谢物仍有一定抑制作用。"},
+      {n:"吉非替尼",en:"Gefitinib",s:"COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",imp:1,p:["第一代EGFR-TKI，竭争性可逆抑制EGFR酪氨酸激酶活性区，用于EGFR敏感突变(如19del/L858R)的非小细胞肺癌","治疗约一年后多数患者因继发T790M突变产生耐药（易考点，与三代奥希替尼形成对比）"],meta:"经CYP3A4/2D6代谢为O-去甲基化产物。"},
+      {n:"厄洛替尼",en:"Erlotinib",s:"COCCOc1cc2ncnc(Nc3cccc(C#C)c3)c2cc1OCCOC",imp:0,p:["一代EGFR-TKI，作用机制与吉非替尼相同，喹唑啉母核+苯乙炔基苯胺取代"],meta:"主要经CYP3A4代谢。"}
+     ]},
+    {name:"组蛋白去乙酰化酶抑制剂",core:"异羟肟酸锌螫合基团",coreSmiles:"ONC(=O)CCCCCCC(=O)Nc1ccccc1",
+     sar:["分子一端的异羟肟酸基团螫合HDAC活性中心的锌离子从而抑制酶活性，另一端芳香基团占据酶口袋表面，中间疏水碳链填充酶的通道","HDAC抑制后组蛋白维持高乙酰化状态，染色质松弛，促进抑癌基因重新表达"],
+     drugs:[
+      {n:"伏立诺他",en:"Vorinostat (SAHA)",s:"ONC(=O)CCCCCCC(=O)Nc1ccccc1",imp:1,p:["首个上市的HDAC抑制剂，异羟肟酸基团螫合HDAC活性中心锌离子","用于治疗皮肤T细胞淋巴瘤"],meta:"经β-氧化和葡糖醛酸结合代谢清除。"}
+     ]},
+    {name:"蛋白酶体抑制剂",core:"硼酸二肽",coreSmiles:"CC(C)CC(NC(=O)c1cnccn1)C(=O)NC(Cc1ccccc1)B(O)O",
+     sar:["分子末端的硼酸基团与26S蛋白酶体催化亚基的苏氨酸羟基形成可逆的共价四面体复合物，竭争性抑制蛋白酶体的糜蛋白酶样活性","蛋白酶体被抑制后细胞内促凋亡蛋白(如p53、Bax)及细胞周期抑制蛋白蓄积，诱导肿瘤细胞凋亡，对增殖活跃的浆细胞(多发性骨髓瘤)尤为敏感","二代药物卡非佐米(Carfilzomib)为四肽环氧酮类似物，与蛋白酶体催化位点形成不可逆共价结合，作用更强且对硼替佐米耐药患者有效，但结构为复杂多肽环氧酮，因无网络核实，本卡仅文字记忆，不画结构"],
+     drugs:[
+      {n:"硼替佐米",en:"Bortezomib",s:"CC(C)CC(NC(=O)c1cnccn1)C(=O)NC(Cc1ccccc1)B(O)O",imp:1,p:["含硼酸结构的二肽类似物，竭争性、可逆性抑制26S蛋白酶体的糜蛋白酶样活性","多发性骨髓瘤的标志性靶向药；特征性不良反应为周围神经病变及血小板减少"],meta:"主要经CYP3A4/2C19氧化代谢。"}
+     ]}
+   ]}
+];
+
+const DATA10=[
+ {id:"betalactam",ic:"💊",name:"β-内酰胺类抗生素",desc:"以四元β-内酰胺环为核心药效结构，通过竭争性抑制细菌细胞壁合成中的转肽酶(青霉素结合蛋白PBP)而杀菌——β-内酰胺环结构与细菌细胞壁合成所需的D-Ala-D-Ala末端结构相似，是这类药物共同的杀菌基础与过敏原结构基础。",
+  classes:[
+   {name:"天然青霉素与半合成青霉素",core:"6-氨基青霉烷酸(6-APA)，[6]位酰胺侧链是抗菌谱/耐酸/耐酶的关键，[3]位羧基成盐影响溶解性",coreSmiles:"CC1(C)SC2[CH:6](N)C(=O)N2[CH:3]1C(=O)O",
+    sar:["天然青霉素(青霉素G/苄青霉素)由产黄青霉发酵产生，[6]位侧链为苄基，抗革兰阳性菌强但不耐酸(口服易被胃酸破坏β-内酰胺环)、不耐酶(易被细菌产生的β-内酰胺酶水解失活)、易致过敏","半合成青霉素通过改造[6]位酰胺侧链解决天然青霉素的缺陷：耐酸(苯氧基类，可口服)、耐酶(大体积侧链如异噁唑基阻止酶分子靠近β-内酰胺环)、广谱(侧链引入氨基/羧基，增强对革兰阴性菌的穿透力)、抗假单胞菌(侧链引入羧基/酰脲基，进一步扩大革兰阴性谱)"],
+    drugs:[
+     {n:"苄青霉素(青霉素G)",en:"Benzylpenicillin",s:"CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O",imp:1,p:["天然青霉素的代表，对革兰阳性菌(链球菌/葡萄球菌等)杀菌力强","不耐酸、不耐酶、易过敏(必须先做青霉素皮试)，是临床青霉素类用药安全的核心考点"],meta:"体内基本不代谢，主要以原形经肾小管主动分泌排出，丙磺舒可竭争性抑制其排泄而延长半衰期。"},
+     {n:"苯唑西林",en:"Oxacillin",s:"CC1(C)SC2C(NC(=O)c3c(C)onc3-c3ccccc3)C(=O)N2C1C(=O)O",imp:1,p:["侧链为体积较大的3-苯基-5-甲基异噁唑环，空间屏蔽β-内酰胺环不被酶接近","耐青霉素酶，主要用于耐药金黄色葡萄球菌感染"],meta:"主要经肝代谢及肾排出。"},
+     {n:"氨苄西林",en:"Ampicillin",s:"CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O",imp:1,p:["侧链引入α-氨基，增强对革兰阴性菌外膜的穿透力，为广谱青霉素的代表","不耐酸效果一般、不耐酶，口服吸收不完全易致皮疹"],meta:"部分经肝代谢，主要以原形经肾排出。"},
+     {n:"阿莫西林",en:"Amoxicillin",s:"CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O",imp:1,p:["氨苄西林苯环对位多一个羟基，口服吸收率显著优于氨苄西林(70%~90%比40%)","广谱青霉素中口服首选，常与克拉维酸复方使用对抗β-内酰胺酶"],meta:"主要以原形经肾排出，部分经胆汁排泄。"},
+     {n:"哌拉西林",en:"Piperacillin",s:"CCN1CCN(C(=O)NC(c2ccccc2)C(=O)NC3C(=O)N4C(C(=O)O)C(C)(C)SC34)C(=O)C1=O",imp:0,p:["侧链为哌嗪二酮酰脲基团，抗假单胞菌等革兰阴性杆菌活性突出","常与他唑巴坦(β-内酰胺酶抑制剂)复方使用，是重症感染常用广谱青霉素"]}
+    ]},
+   {name:"头孢菌素类(按发现先后分代)",core:"7-氨基头孢烷酸(7-ACA)，[7]位酰胺侧链与青霉素[6]位地位相同(决定抗菌谱)，[3]位取代基影响药代动力学",coreSmiles:"C[C:3]1=C(N2C(=O)[CH:7](N)C2SC1)C(=O)O",
+    sar:["头孢菌素母核来自头孢菌素C(天然产物)的水解产物7-ACA，比青霉素母核多一个环上双键，对酸和β-内酰胺酶相对更稳定，过敏反应发生率低于青霉素(但与青霉素仍有部分交叉过敏)","按抗菌谱与上市先后分一、二、三、四代：一代以革兰阳性菌为主；二代革兰阴性菌活性增强、对部分β-内酰胺酶稳定；三代革兰阴性菌(含铜绿假单胞菌)活性强、可透过血脑屏障；四代再增强抗革兰阴性菌活性并恢复部分抗阳性菌活性——代数升高总体趋势为阴性菌活性增强、阳性菌活性相对减弱","[7]位侧链引入甲氧亚胺基(如头孢呋辛、头孢噫肟)显著提高对β-内酰胺酶的稳定性，是二、三代头孢的共同结构特征"],
+    drugs:[
+     {n:"头孢氨苄",en:"Cephalexin",s:"CC1=C(N2C(=O)C(NC(=O)C(N)c3ccccc3)C2SC1)C(=O)O",imp:1,p:["第一代头孢菌素，[7]位侧链与氨苄西林相同(α-氨基苄基)，可口服","抗菌谱以革兰阳性菌为主，对革兰阴性菌作用弱"],meta:"基本不代谢，以原形经肾排出。"},
+     {n:"头孢呋辛",en:"Cefuroxime",s:"NC(=O)OCC1=C(N2C(=O)C(NC(=O)/C(=N\\OC)c3ccco3)C2SC1)C(=O)O",imp:1,p:["第二代头孢菌素，[7]位侧链含甲氧亚胺基(顺式构型)，对多种β-内酰胺酶稳定","[3]位氨甲酰氧基甲基提高代谢稳定性，可注射也有口服酯化前药(头孢呋辛酯)"],meta:"以原形经肾排出，口服酯化前药需肠壁酯酶水解释放活性体。"},
+     {n:"头孢噫肟",en:"Cefotaxime",s:"CC(=O)OCC1=C(N2C(=O)C(NC(=O)/C(=N\\OC)c3csc(N)n3)C2SC1)C(=O)O",imp:1,p:["第三代头孢菌素，[7]位侧链为2-氨基噻唑基+甲氧亚胺基(顺式)，革兰阴性菌活性强、可透过血脑屏障","可用于细菌性脑膜炎；同类药还有头孢曲松(半衰期长可一日一次)、头孢他啶(抗铜绿假单胞菌最强)，结构均为该侧链的不同[3]位衍生物"],meta:"约40%~50%经肝代谢为去乙酰头孢噫肟，其余以原形经肾排出。"}
+    ]},
+   {name:"非经典β-内酰胺类抗生素",core:"克拉维酸/舒巴坦为β-内酰胺酶抑制剂；氨曲南为单环β-内酰胺(monobactam)",coreSmiles:"",
+    sar:["克拉维酸、舒巴坦本身抗菌活性很弱，但能与细菌β-内酰胺酶活性中心的丝氨酸不可逆结合(自杀性抑制)，使酶失活——临床上不单用，与阿莫西林/氨苄西林等青霉素复方使用以保护其不被酶水解，是“复方制剂保护抗生素”这一设计思路的经典代表","氨曲南是仅有的单环β-内酰胺类抗生素，N1上的磺酸基替代了青霉素/头孢的二环硫杂环结构，对革兰阴性杆菌(含铜绿假单胞菌)活性强、对革兰阳性菌和厌氧菌几乎无效，且与青霉素/头孢菌素无交叉过敏，是青霉素过敏患者治疗革兰阴性菌感染的重要选择(经典考点)"],
+    drugs:[
+     {n:"克拉维酸",en:"Clavulanic acid",s:"OC(=O)C1N2C(=O)CC2OC1=CCO",imp:1,p:["氧青霉烷结构(环硫被环氧替代)的β-内酰胺酶抑制剂，本身抗菌活性极弱","与阿莫西林复方(如阿莫西林克拉维酸钾)，竭争性、不可逆抑制β-内酰胺酶，恢复阿莫西林对耐药菌的疗效"]},
+     {n:"舒巴坦",en:"Sulbactam",s:"CC1(C)S(=O)(=O)C2CC(=O)N2C1C(=O)O",imp:0,p:["青霉烷酸砜类β-内酰胺酶抑制剂，硫原子被氧化为砜","常与氨苄西林复方(舒他西林)使用"]},
+     {n:"氨曲南",en:"Aztreonam",s:"CC1N(S(=O)(=O)O)C(=O)C1NC(=O)/C(=N\\OC(C)(C)C(=O)O)c1nc(N)cs1",imp:1,p:["唯一的单环β-内酰胺类(monobactam)抗生素，N1上磺酸基是维持其抗菌活性所必需的结构(取代了二环结构的稳定作用)","仅对革兰阴性菌(含铜绿假单胞菌)有效，对革兰阳性菌、厌氧菌无效；与青霉素类无交叉过敏，可用于青霉素过敏患者"],meta:"主要以原形经肾排出。"}
+    ]}
+  ]},
+ {id:"tetracycline",ic:"🟫",name:"四环素类抗生素",desc:"放线菌产生的天然广谱抗生素及其半合成衍生物，共同的氢化并四苯(四个线性融合六元环)母核结构复杂，因无网络核实，本卡仅以文字记忆其结构特征与构效关系，不画出原子级结构式。",
+  classes:[
+   {name:"天然四环素与半合成四环素",core:"氢化并四苯（四环，线性融合）母核——结构复杂仅文字记忆",coreSmiles:"",
+    sar:["母核由四个线性融合的六元环组成(A、B、C、D环)，A环上有[C1]-[C2]-[C3]构成的烯醇化三酰基/酰胺体系、[C4]上有二甲氨基，这一区域连同[C12a]-[C1]附近的多个羰基/羟基共同构成与Ca²⁺/Mg²⁺等金属离子螫合的活性中心","[C4]位二甲氨基易在酸性条件下发生构型转化(C4-epimerization)生成4-epi-四环素，抗菌活性显著下降，是四环素类药物保存/制剂稳定性的经典考点","[C6]位羟基(连同邻位氢)在酸性条件下易发生脱水生成脱水四环素(anhydrotetracycline)，毒性增加且活性丧失——多西环素、米诺环素通过去除/改造[C6]位羟基提高了稳定性和半衰期","因其多个羰基/羟基排列成可螫合金属离子的结构，四环素类可与体内Ca²⁺结合沉积于骨骼和牙齿，导致儿童牙齿黄染及骨发育抑制——8岁以下儿童及孕妇禁用，是本类药物最重要的安全性考点；同样的螫合机制也是其与含钙/镁/铁制剂、奶制品同服会降低吸收的原因","天然四环素(四环素/土霉素/金霉素)由链霉菌发酵产生，抗菌谱广(革兰阳性、阴性菌、立克次体、支原体、衣原体均有效)但口服吸收一般、半衰期短；半合成的多西环素、米诺环素脂溶性更高，口服吸收好、半衰期长(可一日1~2次)，是现在临床的主流选择"],
+    drugs:[]}
+  ]},
+ {id:"aminoglycoside",ic:"🟦",name:"氨基糖苷类抗生素",desc:"由氨基环醇(aminocyclitol)与氨基糖经苷键连接而成的多环、多羟基、多氨基天然产物，结构含多个糖环和立体中心，因无网络核实，本卡仅以文字记忆其结构特征、作用机制与毒性，不画出原子级结构式。",
+  classes:[
+   {name:"氨基环醇苷类抗生素",core:"氨基环醇(链霉胍醇/2-脱氧链霉胍)与一至多个氨基糖经苷键连接——结构复杂仅文字记忆",coreSmiles:"",
+    sar:["分子中含多个氨基(胺基/胍基)，在生理pH下高度质子化带正电(多阳离子)，依靠静电作用强力结合细菌核糖体30S亚基的16S rRNA，使mRNA密码子被错误识读、抑制蛋白质合成起始并导致膜损伤，是为数不多能单独直接杀菌（不依赖细菌分裂）的抑制蛋白质合成类抗生素，对静止期细菌也有杀菌作用(浓度依赖性杀菌)","因多阳离子结构对细胞膜有非特异性结合作用，本类药物共同的剂量限制性毒性为耳毒性(损伤内耳毛细胞，不可逆)和肾毒性(在近曲小管蓄积)，是本类药物最重要的安全性考点，临床需监测血药浓度及听力/肾功能","链霉素是最早应用的氨基糖苷类，曾是抗结核一线药，因耳毒性突出现少用；庆大霉素、卡那霉素抗菌谱更广，是临床常用的氨基糖苷类；阿米卡星为卡那霉素的半合成衍生物，[1]位氨基经酰化(1-N-酰化)后空间屏蔽了细菌氨基糖苷修饰酶的作用位点，因而对多数氨基糖苷修饰酶耐药菌仍有效，是临床抗菌谱最广的氨基糖苷类(经典考点：1-N-酰化→抗修饰酶→广谱)"],
+    drugs:[]}
+  ]},
+ {id:"macrolide",ic:"⭕",name:"大环内酯类抗生素",desc:"以12~16元大环内酯（macrolactone）为母核、环上连接一至两个氨基糖/中性糖的天然及半合成抗生素，多环多羟基立体结构复杂，因无网络核实，本卡仅以文字记忆其结构特征、酸降解机制与构效关系，不画出原子级结构式。",
+  classes:[
+   {name:"14/15/16元环大环内酯类",core:"大环内酯母核按环上原子数分14元环(红霉素类)、15元环(阿奇霉素，氮杂内酯azalide)、16元环(螺旋霉素类)——结构复杂仅文字记忆",coreSmiles:"",
+    sar:["大环内酯类通过结合细菌核糖体50S亚基，阻断肽链延伸过程中的转位(translocation)反应而抑制蛋白质合成，为快速抑菌剂(高浓度时可杀菌)，主要用于革兰阳性菌及支原体、衣原体、军团菌等非典型病原体感染","红霉素(14元环)的酸不稳定性是其口服生物利用度低、胃肠道反应明显的结构基础：分子内[C6]-羟基在酸性条件下进攻[C9]酮基形成半缩酮，继而[C12]-羟基进一步进攻形成螺缩酮，使分子失活并刺激胃肠蠕动(胃肠道不良反应)","克拉霉素将红霉素[C6]-羟基甲基化(6-OCH3)，阻断了上述酸催化分子内成酮反应，显著提高酸稳定性和口服生物利用度，抗菌谱与红霉素相近但组织渗透性更好","阿奇霉素是15元环氮杂内酯(azalide)，通过Beckmann重排将一个氮原子插入红霉素大环的[C9a]位，是结构上区别于14元环红霉素类的标志性改造，半衰期长(可一日一次、短程3日疗法)，且新增了对部分革兰阴性菌的活性","罗红霉素将红霉素[C9]酮基改造为甲氧亚胺基(肟醚)，同样提高了酸稳定性和血药浓度维持时间"],
+    drugs:[]}
+  ]},
+ {id:"chloramphenicol",ic:"🧪",name:"氯霉素类抗生素",desc:"结构简单的硝基苯/甲砜基苯丙二醇酰胺类抗生素，通过结合核糖体50S亚基抑制肽酰转移酶而抑制蛋白质合成。",
+  classes:[
+   {name:"苯丙二醇二氯乙酰胺类",core:"对位取代苯丙二醇二氯乙酰胺骨架，仅D-苏式(D-threo)构型有抗菌活性",coreSmiles:"O=C(C(Cl)Cl)NC(CO)C(O)c1ccccc1",
+    sar:["分子有2个手性中心、理论上4个立体异构体(D-苏式、L-苏式、D-红式、L-红式)，仅D-苏式(D-threo)构型具有抗菌活性，其余三种基本无效——这是立体化学与药效关系的经典考点","分子中的二氯乙酰胺基是与核糖体50S亚基肽酰转移酶结合、产生抑菌作用的关键药效结构；苯环对位的硝基/甲砜基对活性影响较小，但硝基可在体内被肠道菌群还原为有毒的芳香胺代谢物，是其严重不良反应(再生障碍性贫血、新生儿灰婴综合征)的结构基础","甲砜霉素将硝基替换为甲基磺酰基，避免了硝基还原产生的骨髓抑制风险，安全性优于氯霉素，但抗菌活性也略有下降"],
+    drugs:[
+     {n:"氯霉素",en:"Chloramphenicol",s:"O=C(C(Cl)Cl)NC(CO)C(O)c1ccc([N+](=O)[O-])cc1",imp:1,p:["对位硝基苯结构，仅D-苏式构型有效，广谱抑菌(对伤寒沙门菌、立克次体尤为敏感)","严重不良反应为可逆性骨髓抑制及罕见但致命的再生障碍性贫血，新生儿用药可致灰婴综合征(肝脏葡糖醛酸结合能力不足致药物蓄积)——现已少用"],meta:"主要经肝脏与葡糖醛酸结合代谢，结合物经肾排出；新生儿肝酶系统未成熟，易蓄积中毒。"},
+     {n:"甲砜霉素",en:"Thiamphenicol",s:"O=C(C(Cl)Cl)NC(CO)C(O)c1ccc(S(C)(=O)=O)cc1",imp:0,p:["以甲基磺酰基替代氯霉素的硝基，避免硝基还原毒性，骨髓抑制及再生障碍性贫血风险显著低于氯霉素","抗菌谱与氯霉素相近，活性略低，临床用于呼吸道、泌尿道等感染"],meta:"主要以原形经肾排出，不经肝脏硝基还原代谢途径。"}
+    ]}
+  ]}
+];
+
+const DATA11=[
+ {id:"quinolone",ic:"💊",name:"喹诺酮类抗菌药物",desc:"以4-喹诺酮-3-羧酸为母核的全合成抗菌药，通过抑制细菌DNA螫旋酶(DNA gyrase)/拓扑异构酶Ⅳ阻断DNA复制而杀菌。",
+  classes:[
+   {name:"氟喹诺酮类",core:"4-喹诺酮-3-羧酸母核，[N:1]位取代基影响抗菌活性与中枢毒性，[6]位F大幅增强抗菌活性，[7]位哌嗪基影响抗菌谱与药代动力学",coreSmiles:"CC[N:1]1C=[C:3](C(=O)O)C(=O)c2cc([F:6])c([N:7]3CCNCC3)cc21",
+    sar:["[1]位N-取代基：乙基(诺氟沙星)、环丙基(环丙沙星)活性均较强；环丙基对DNA螫旋酶亲和力更高，是目前广泛使用的结构","[6]位氟原子是喹诺酮类从第一代(萎啶酸等，无6-F)发展到第二代“氟喹诺酮”的关键突破，大幅提高抗菌活性及对革兰阴性/阳性菌的覆盖广度","[7]位哌嗪基增强对革兰阳性菌及厌氧菌活性，并影响药物的组织分布与肾排泄；将哌嗪环甲基化、或与苯环并合成三环(如氧氟沙星/左氧氟沙星的吡啶并苯并噁嗪环)可进一步提高生物利用度和半衰期，但因稠合环系结构复杂，本卡仅文字记忆，不画结构","共同不良反应：可致跟腱炎/软骨发育损害(儿童及孕妇慎用)、光敏反应、QT间期延长，部分品种偶有中枢神经系统不良反应(头痛/失眠/惊厥)"],
+    drugs:[
+     {n:"诺氟沙星",en:"Norfloxacin",s:"CCN1C=C(C(=O)O)C(=O)c2cc(F)c(N3CCNCC3)cc21",imp:0,p:["第二代氟喹诺酮，[1]位乙基，主要用于泌尿道/肠道感染，口服吸收一般"],meta:"部分经肝脏代谢为氧化/N-脱乙基产物，主要以原形经肾排出。"},
+     {n:"环丙沙星",en:"Ciprofloxacin",s:"C1CC1N2C=C(C(=O)O)C(=O)c3cc(F)c(N4CCNCC4)cc32",imp:1,p:["[1]位环丙基，对DNA螫旋酶亲和力增强，抗菌谱广(含铜绿假单胞菌)，是临床最常用的氟喹诺酮之一","与含金属离子制剂(钙/镁/铁/锌)、奶制品同服会螫合形成不溶性复合物，显著降低吸收——经典用药交代考点"],meta:"少量经肝脏代谢，主要以原形经肾排泄，部分经胆汁排出。"}
+    ]},
+   {name:"三环氟喹诺酮类(吡啶并苯并噁嗪)",core:"",coreSmiles:"",
+    sar:["氧氟沙星/左氧氟沙星在[1]位N与[8]位O之间多并合一个含甲基的氧杂环，形成三环吡啶并[1,2,3-de]苯并噁嗪结构，[7]位为4-甲基哌嗪基；左氧氟沙星是氧氟沙星的左旋光学活性体，抗菌活性约为氧氟沙星的2倍，是目前呼吸道感染常用药——因稠合三环结构复杂、立体异构关系易出错，无网络核实，本卡仅文字记忆，不画具体结构式"],
+    drugs:[]}
+  ]},
+ {id:"sulfonamide",ic:"💊",name:"磺胺类抗菌药及抗菌增效剂",desc:"通过竭争性抑制细菌二氢叶酸合成酶(以PABA为底物)阻断叶酸合成而抑菌；抗菌增效剂(TMP)进一步抑制二氢叶酸还原酶，与磺胺类形成序贯抑制、协同增效。",
+  classes:[
+   {name:"磺胺类药物",core:"对氨基苯磺酰胺(磺胺)母核，[N:4]位氨基为活性必需基团(与PABA结构相似是抑菌基础)，[N:1]位磺酰胺N上取代杂环影响抗菌效价、溶解度及半衰期",coreSmiles:"[NH2:4]c1ccc(S(=O)(=O)[NH2:1])cc1",
+    sar:["[N:4]位氨基必须为游离氨基(或可在体内代谢释放出游离氨基的基团)，该氨基与对氨基苯甲酸(PABA)结构相似，是与二氢叶酸合成酶竭争性结合、阻断二氢蝶酸合成的关键药效结构；该氨基若被酰化(如某些前药)需在体内水解释放才有效","[N:1]位磺酰胺N上引入杂环(嘧啶、噁唑等芳杂环)可显著提高抗菌效价并改变血浆蛋白结合率、半衰期；引入嘧啶环(磺胺嘧啶)效价提高，引入噁唑环(磺胺甲噁唑)兼顾效价与半衰期适中，是与TMP复方(复方新诺明)的常用搭配","代谢方面，磺胺类在肝脏经N4-乙酰化代谢为乙酰化物，乙酰化物在尿液中溶解度可能更低，析出结晶损伤肾小管——经典“磺胺结晶尿”考点，临床需多饮水/碱化尿液预防"],
+    drugs:[
+     {n:"磺胺嘧啶",en:"Sulfadiazine",s:"Nc1ccc(S(=O)(=O)Nc2ncccn2)cc1",imp:1,p:["[N1]位为嘧啶环，抗菌效价高、易透过血脑屏障，曾用于流脑治疗(磺胺嘧啶银外用于烧伤创面抗感染)"],meta:"肝脏N4-乙酰化为乙酰化代谢物，经肾排出；乙酰化物尿中溶解度低，碱性尿中溶解度提高，需注意结晶尿。"},
+     {n:"磺胺甲噁唑(SMZ)",en:"Sulfamethoxazole",s:"Cc1cc(NS(=O)(=O)c2ccc(N)cc2)on1",imp:1,p:["[N1]位为5-甲基噁唑环，半衰期与TMP相近(约10小时)，是复方新诺明(SMZ+TMP，5:1)的磺胺组分，治疗呼吸道/泌尿道感染常用"],meta:"肝脏乙酰化代谢，原形及代谢物经肾排出，半衰期与TMP匹配是复方设计的药代基础。"}
+    ]},
+   {name:"抗菌增效剂",core:"二氨基嘧啶母核，竭争性抑制细菌二氢叶酸还原酶(DHFR)，与磺胺类序贯阻断叶酸代谢两个不同环节",coreSmiles:"Nc1nc(N)c(Cc2ccccc2)cn1",
+    sar:["甲氧苄啶(TMP)的2,4-二氨基嘧啶结构与二氢叶酸的蝶啉环相似，竭争性结合二氢叶酸还原酶，阻断二氢叶酸还原为四氢叶酸（磺胺类阻断的是更上游的二氢蝶酸合成）——两类药物作用于叶酸代谢的不同环节，序贯抑制产生协同(增效)作用，单用各自抑菌、合用可达到杀菌效果","TMP对细菌DHFR的选择性远高于人体DHFR(约5万至10万倍)，是其安全性的结构基础"],
+    drugs:[
+     {n:"甲氧苄啶(TMP)",en:"Trimethoprim",s:"COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC",imp:1,p:["3,4,5-三甲氧基苯基为其特征结构，与磺胺甲噁唑5:1复方(复方新诺明/SMZco)是经典抗菌增效剂复方"],meta:"部分经肝脏代谢(羟化、氧化)，主要以原形及代谢物经肾排出。"}
+    ]}
+  ]},
+ {id:"antitb",ic:"🫁",name:"抗结核药",desc:"分为合成抗结核药与抗结核抗生素两类，多以抑制结核分枝杆菌细胞壁(分枝菌酸)合成或核酸/蛋白质合成为靶点。",
+  classes:[
+   {name:"合成抗结核药",core:"",coreSmiles:"",
+    sar:["异烟肼(雷米封)为吡啶-4-甲酰肼，体内经结核分枝杆菌特有的katG催化的过氧化氢酶激活，生成活性代谢物与NAD⁺形成共价加合物，抑制InhA酶阻断分枝菌酸合成而杀菌——是经典的“前药需细菌自身酶激活”考点；与异烟肼分子中肼基相关的不良反应为肝毒性及周围神经炎(维生素B6拮抗，需同服维生素B6预防)","对氨基水杨酸(PAS)结构与PABA相似，通过竭争性干扰叶酸代谢抑制结核菌(机制与磺胺类思路相通)，现已少用，主要因消化道不良反应及耐药问题","乙胺丁醇通过螫合Mg²⁺抑制阿拉伯糖基转移酶，阻断细胞壁阿拉伯半乳聚糖合成；特征不良反应为剂量相关的视神经炎(视力下降、红绿色盲)，用药需定期检查视力","吡嗪酰胺为烟酰胺类似物，在酸性环境(如巨噬细胞内吞噬溶酶体)中经结核菌烟酰胺酶激活为吡嗪酸而起杀菌作用，对静止期/巨噬细胞内细菌特别有效，是现代短程化疗方案的关键组分；不良反应为肝毒性及高尿酸血症","新型抗结核药贝达喹啉(二芳基喹啉类)、德拉马尼(硝基双氢咪唑噁唑类)均为近年上市、用于耐多药结核的新药，结构含多环/硝基杂环体系，因结构较复杂且无网络核实，本卡仅文字记忆"],
+    drugs:[
+     {n:"异烟肼",en:"Isoniazid",s:"NNC(=O)c1ccncc1",imp:1,p:["吡啶-4-甲酰肼，需结核菌katG酶激活为活性代谢物才能起效(前药)，抑制分枝菌酸合成","主要不良反应：肝毒性、周围神经炎(维生素B6拮抗)，慢乙酰化代谢者血药浓度高、不良反应风险增加"],meta:"肝脏N-乙酰化代谢（乙酰化酶活性具遗传多态性，分快/慢乙酰化型），代谢物经肾排出。"},
+     {n:"对氨基水杨酸(PAS)",en:"Aminosalicylic acid",s:"Nc1ccc(C(=O)O)c(O)c1",imp:0,p:["结构与PABA相似，竭争干扰叶酸代谢；现已少用，主要因胃肠道不良反应及耐药"],meta:"部分经肝脏乙酰化代谢，经肾排出。"},
+     {n:"乙胺丁醇",en:"Ethambutol",s:"CCC(CO)NCCNC(CC)CO",imp:1,p:["螫合Mg²⁺抑制阿拉伯糖基转移酶，阻断细胞壁合成；特征不良反应为剂量相关视神经炎(视力下降/红绿色盲)，需定期查视力——经典易考点"],meta:"约80%以原形经肾排出，部分经代谢为无活性的醛/酸氧化产物。"},
+     {n:"吡嗪酰胺",en:"Pyrazinamide",s:"NC(=O)c1cnccn1",imp:1,p:["烟酰胺类似物，需经结核菌烟酰胺酶激活为吡嗪酸(前药)；在酸性环境(巨噬细胞内)杀菌效果尤强，对静止期菌有效，是短程化疗方案关键组分","不良反应：肝毒性、高尿酸血症(竭争抑制尿酸排泄)"],meta:"肝脏水解为吡嗪酸(活性代谢物)，再经羟化为无活性产物，经肾排出。"}
+    ]},
+   {name:"抗结核抗生素",core:"",coreSmiles:"",
+    sar:["利福平为利福霉素类大环螤(ansamycin)抗生素，含一个芳香萞核与一个大环螤桥连接的复杂结构，通过抑制细菌DNA依赖性RNA聚合酶β亚基阻断mRNA合成而杀菌，对结核菌及部分革兰阳性菌有效；特征不良反应为体液(尿、汗、泪)橙红色染色及肝毒性，并是强效肝药酶(CYP3A4)诱导剂，与多种药物(如华法林、避孕药)有相互作用——因大环结构复杂，无网络核实，本卡仅文字记忆，不画结构","链霉素(氨基糖苷类，见第十章)、环丝氨酸等也用于联合抗结核方案"],
+    drugs:[]}
+  ]},
+ {id:"antifungal",ic:"🍄",name:"抗真菌药",desc:"按结构分抗真菌抗生素、唑类、棒白菌素类及其他抗真菌药，主要靶点为真菌细胞膜麦角固醇合成或细胞壁β-1,3-葡聚糖合成。",
+  classes:[
+   {name:"抗真菌抗生素",core:"",coreSmiles:"",
+    sar:["灰黄霉素为螺环苯并呋喃酮类抗生素，干扰真菌微管蛋白聚合，仅对皮肤癣菌有效，需长期口服；两性霉素B为多烯大环内酯类(7个共轭双键)，与真菌细胞膜麦角固醇结合形成孔道破坏膜完整性，为深部真菌感染重症用药，肾毒性显著——两者结构均为复杂多环/多烯体系，无网络核实，本卡仅文字记忆"],
+    drugs:[]},
+   {name:"唑类抗真菌药",core:"唑环(咪唑/三氮唑)为母核，通过抑制真菌细胞色素P450 14α-脱甲基酶(CYP51)阻断麦角固醇合成而抑菌/杀菌",coreSmiles:"",
+    sar:["咪唑类(酮康唑、咪康唑、益康唑等)咪唑环上的N原子与CYP450血红素铁配位结合，阻断14α-脱甲基化反应；因对人体CYP450酶选择性较低，全身毒性(肝毒性、内分泌干扰)较明显，目前以局部外用为主","三氮唑类(氟康唑、伊曲康唑、伏立康唑、泊沙康唑)在唑环上多一个N原子，对真菌CYP51选择性显著提高于人体CYP450，全身毒性降低，可口服/静脉全身用药；氟康唑水溶性好、可透过血脑屏障，是隐球菌性脑膜炎首选；伊曲康唑/伏立康唑/泊沙康唑因侧链/三环结构复杂多变，无网络核实，本卡仅文字记忆侧链特点，不画完整结构"],
+    drugs:[
+     {n:"酮康唑",en:"Ketoconazole",s:"CC(=O)N1CCN(c2ccc(OCC3COC(Cn4ccnc4)(c5ccc(Cl)cc5Cl)O3)cc2)CC1",imp:0,p:["咪唑类代表，因肝毒性及内分泌干扰(抑制睾酮/皮质醇合成)风险，目前主要外用，全身用药已少用"],meta:"主要经肝脏CYP3A4代谢，原形及代谢物经胆汁/粪便排出。"},
+     {n:"氟康唑",en:"Fluconazole",s:"OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F",imp:1,p:["三氮唑类，水溶性好、口服吸收完全、可透过血脑屏障，是念珠菌病及隐球菌性脑膜炎的常用/首选药物之一"],meta:"约80%以原形经肾排出，体内代谢极少，半衰期长(约30小时)，可每日一次给药。"}
+    ]},
+   {name:"棒白菌素类抗真菌药",core:"",coreSmiles:"",
+    sar:["卡泊芬净等为半合成环脊肽类化合物，抑制真菌细胞壁特有的β-1,3-葡聚糖合成酶，作用靶点为细胞壁(不同于唑类作用于细胞膜)，对念珠菌、曲霉菌等有效，因人体细胞无细胞壁，毒性相对较低；因环脊肽结构复杂(多个氨基酸残基环合)，无网络核实，本卡仅文字记忆"],
+    drugs:[]},
+   {name:"其他抗真菌药(丙烯胺类)",core:"丙烯胺类母核，抑制真菌角鲨烯环氧化酶，阻断麦角固醇合成上游步骤(与唑类不同靶点)",coreSmiles:"CC(C)(C)C#CC=CCN(C)Cc1cccc2ccccc12",
+    sar:["特比萘芬通过抑制角鲨烯环氧化酶，使角鲨烯堆积、麦角固醇合成减少双重起效，对皮肤癣菌杀菌作用强，口服/外用均可，主要用于甲癣/体癣"],
+    drugs:[
+     {n:"特比萘芬",en:"Terbinafine",s:"CC(C)(C)C#CC=CCN(C)Cc1cccc2ccccc12",imp:1,p:["丙烯胺类代表，抑制角鲨烯环氧化酶(唑类作用于更下游的14α-脱甲基酶)，对皮肤癣菌活性强于念珠菌"],meta:"肝脏广泛代谢(CYP2D6等多种酶)，代谢物经肾排出；脂溶性高、在皮肤角质层蓄积浓度高，停药后仍可维持疗效。"}
+    ]}
+  ]},
+ {id:"antiviral",ic:"🦠",name:"抗病毒药",desc:"按作用环节分为抑制病毒复制初始期药物、干扰病毒核酸复制药物、抗艾滋病药物、抗丙肝病毒药物等，因病毒种类多样，结构类型也最为多样化。",
+  classes:[
+   {name:"抑制病毒复制初始期的药物",core:"金刚烷胺类母核(三环十面体笼状烃)，阻断流感病毒M2离子通道蛋白，抑制病毒脱壳",coreSmiles:"NC1CC2CC3CC1CC(C2)C3",
+    sar:["金刚烷胺/金刚乙胺通过阻断甲型流感病毒M2蛋白离子通道，抑制病毒颗粒在细胞内脱壳释放RNA，仅对甲型流感有效(对乙型无效)，因病毒易耐药目前已少用；金刚烷胺同时也用于帕金森病治疗(见第四章)，是“一药两用”的经典考点","神经氨酸酶(NA)抑制剂(奥司他韦/扎那米韦)模拟病毒NA天然底物唾液酸的反应过渡态，竭争性抑制NA，阻止子代病毒颗粒从感染细胞表面释放扩散，对甲、乙型流感均有效；奥司他韦为口服前药，体内经肝脏酯酶水解为活性羧酸代谢物；扎那米韦因口服生物利用度低，须吸入给药"],
+    drugs:[
+     {n:"金刚烷胺",en:"Amantadine",s:"NC1CC2CC3CC1CC(C2)C3",imp:0,p:["阻断M2离子通道抑制病毒脱壳；现已少用于流感(广泛耐药)，仍用于帕金森病(见第四章第6节)"],meta:"几乎完全以原形经肾排出，不经肝脏代谢，肾功能不全者需调整剂量。"},
+     {n:"奥司他韦",en:"Oseltamivir",s:"CCC(CC)OC1C=C(C(=O)OCC)CC(N)C1NC(C)=O",imp:1,p:["神经氨酸酶抑制剂，口服前药，模拟唾液酸过渡态结构竭争性抑制NA，阻止子代病毒释放；甲、乙型流感均有效，需发病48小时内用药效果最佳"],meta:"口服后经肝脏羧酸酯酶水解为活性代谢物奥司他韦羧酸，经肾排出。"}
+    ]},
+   {name:"干扰病毒核酸复制的药物",core:"无环核苷类母核(嘌啶/嘧啶碱基+开链糖醇侧链替代环状核糖)，需经病毒/细胞胸苷激酶磷酸化激活后竭争性抑制病毒DNA多聚酶",coreSmiles:"Nc1nc2c(ncn2COCCO)c(=O)[nH]1",
+    sar:["阿昔洛韦为无环鸟苷类似物，选择性优势在于：单磷酸化第一步主要依赖HSV/VZV病毒自身编码的胸苷激酶完成(细胞胸苷激酶效率极低)，因此优先在感染细胞内被活化、磷酸化为三磷酸物后竭争性抑制病毒DNA多聚酶并造成链终止(因无3'-OH，无法继续延伸)，对未感染细胞毒性很低——这种“病毒选择性激活”机制是无环核苷类抗病毒药的共同设计核心","更昔洛韦在阿昔洛韦侧链多一个羟甲基，对巨细胞病毒(CMV)活性显著提高，是CMV视网膜炎等的首选药；伐昔洛韦为阿昔洛韦的L-丙氨酸酯前药，口服吸收率大幅提高(可达55%，阿昔洛韦仅15-20%)，吸收后迅速水解释放出阿昔洛韦","利巴韦林(病毒唑)为合成核苷类广谱抗病毒药，磷酸化后通过多重机制(抑制IMP脱氢酶耗竭细胞内GTP池、干扰病毒mRNA加帽等)发挥广谱抗RNA/DNA病毒作用，曾与干扰素联用治疗丙肝(现已被直接抗病毒药取代)，也用于呼吸道合胞病毒感染","核苷类反转录酶抑制剂(齐多夫定/拉米夫定/司他夫定等，详见下方抗艾滋病药物)结构上也属于此类无环/修饰核苷设计思路的延伸"],
+    drugs:[
+     {n:"阿昔洛韦",en:"Aciclovir",s:"Nc1nc2c(ncn2COCCO)c(=O)[nH]1",imp:1,p:["无环鸟苷类似物，依赖病毒胸苷激酶选择性激活，对HSV-1/HSV-2/VZV高度选择性抑制，口服生物利用度较低(15-20%)"],meta:"经病毒/细胞胸苷激酶及细胞激酶逐步磷酸化为三磷酸物而起效，主要以原形经肾排出。"},
+     {n:"更昔洛韦",en:"Ganciclovir",s:"Nc1nc2c(ncn2COC(CO)CO)c(=O)[nH]1",imp:1,p:["较阿昔洛韦多一羟甲基，对巨细胞病毒(CMV)活性显著增强，是CMV视网膜炎/肺炎的首选治疗药物"],meta:"经细胞激酶磷酸化为活性三磷酸物，主要以原形经肾排出，骨髓抑制是其主要剂量限制性毒性。"},
+     {n:"伐昔洛韦",en:"Valaciclovir",s:"CC(N)C(=O)OCCOCn1cnc2c1nc(N)[nH]c2=O",imp:0,p:["阿昔洛韦的L-丙氨酸酯前药，口服吸收率提高至约55%，体内迅速水解释放出阿昔洛韦发挥作用"],meta:"口服后经肝脏/肠道酯酶迅速水解为阿昔洛韦，再经胸苷激酶磷酸化激活。"},
+     {n:"利巴韦林",en:"Ribavirin",s:"NC(=O)c1ncn(n1)C2OC(CO)C(O)C2O",imp:0,p:["合成三氮唑核苷，广谱抗RNA/DNA病毒，多重机制(耗竭GTP池、干扰mRNA加帽等)，曾与干扰素联用治疗丙肝(现已被直接抗病毒药取代)"],meta:"细胞内磷酸化为活性三磷酸物，部分经肝脏脱核糖/水解代谢，半衰期长、组织蓄积明显。"}
+    ]},
+   {name:"抗艾滋病药物(核苷类反转录酶抑制剂)",core:"双脱氧核苷类母核，缺失3'-OH，磷酸化后竭争性抑制HIV反转录酶并造成DNA链终止",coreSmiles:"Cc1cn(C2CC(N=[N+]=[N-])C(CO)O2)c(=O)[nH]c1=O",
+    sar:["齐多夫定(AZT)为第一个上市的抗HIV药物，3'位以叠氮基取代羟基，缺失3'-OH使新合成的病毒DNA无法继续延伸而链终止；对HIV反转录酶的抑制作用强于对人体DNA多聚酶γ的抑制(选择性基础)，但仍有骨髓抑制等不良反应","拉米夫定(3TC)为环内氧被硫取代的双脱氧胞苷类似物(噁噻烷糖环)，对HBV聚合酶也有抑制作用，临床兼用于慢性乙肝治疗——“一药两用”易考点","司他夫定3',4'位引入双键替代3'-OH，同样造成链终止；多种NRTIs常联合使用(如AZT+3TC)以降低耐药及不良反应叠加风险","非核苷类反转录酶抑制剂(NNRTIs，如奈韦拉平/依非韦伦)直接变构结合于反转录酶活性位点附近的疏水口袋，非竭争性抑制酶活性(不需磷酸化激活)；蛋白酶抑制剂(沙奎那韦/利托那韦/茶非那韦等)为肽类似物，竭争性抑制HIV蛋白酶阻止gag-pol多肽前体加工成熟病毒颗粒；整合酶抑制剂(拉替拉韦)抑制病毒DNA整合入宿主基因组；融合抑制剂(恩夫韦肽，多肽)、CCR5拮抗剂(马拉韦罗)阻断病毒进入细胞——这几类药物均为结构复杂的肽类似物或多环大分子，无网络核实，本卡仅文字记忆作用环节，不画结构；临床采用多种机制药物联合的“高效抗反转录病毒治疗”(HAART)以降低耐药"],
+    drugs:[
+     {n:"齐多夫定(AZT)",en:"Zidovudine",s:"Cc1cn(C2CC(N=[N+]=[N-])C(CO)O2)c(=O)[nH]c1=O",imp:1,p:["第一个上市的抗HIV药物，3'-叠氮基取代羟基致链终止；主要不良反应为骨髓抑制(贫血/白细胞减少)"],meta:"经肝脏葡糖醛酸结合代谢为失活产物，经肾排出；细胞内需经三次磷酸化为活性三磷酸物。"},
+     {n:"拉米夫定(3TC)",en:"Lamivudine",s:"Nc1ccn(C2CSC(CO)O2)c(=O)n1",imp:1,p:["环内氧被硫取代的双脱氧胞苷类似物，对HIV反转录酶及HBV聚合酶均有抑制作用，临床兼用于慢性乙型肝炎治疗"],meta:"细胞内磷酸化为活性三磷酸物，主要以原形经肾排出，几乎不经肝脏代谢。"},
+     {n:"司他夫定(d4T)",en:"Stavudine",s:"Cc1cn(C2C=CC(CO)O2)c(=O)[nH]c1=O",imp:0,p:["3',4'位双键替代3'-OH致链终止；长期使用可致周围神经病变及脂肪萎缩，现已较少作为一线用药"],meta:"细胞内磷酸化为三磷酸物起效，部分经肾排出。"}
+    ]},
+   {name:"抗丙型肝炎病毒药物(直接抗病毒药)",core:"",coreSmiles:"",
+    sar:["现代丙肝治疗以“直接抗病毒药”(DAAs)联合方案为主，按作用靶点分三类：NS3/4A蛋白酶抑制剂(特拉匹韦/帕利瑞韦等，阻断病毒多蛋白前体加工)、NS5B聚合酶抑制剂(索磷布韦/达萨布韦，阻断病毒RNA复制)、NS5A复制复合物抑制剂(雷迪帕韦/达拉他韦，阻断病毒RNA复制复合物组装)；三类药物联合使用(如索磷布韦+雷迪帕韦)可达到治愈率95%以上、且耗时短(8-12周)的效果，是近十年药物化学的重大进展之一","上述DAAs结构均为多环/肽模拟复杂大分子(含多个稠合杂环及氨基酸残基样侧链)，无网络核实，本卡仅文字记忆作用靶点分类，不画具体结构"],
+    drugs:[]}
+  ]},
+ {id:"antiparasitic",ic:"🪱",name:"抗寄生虫药",desc:"按目标寄生虫分驱肠虫药、抗血吸虫药、抗疟药三类，结构类型多样，作用机制各异。",
+  classes:[
+   {name:"驱肠虫药(苯并咪唑类)",core:"苯并咪唑氨基甲酸酯母核，竭争性结合寄生虫β-微管蛋白、抑制其聚合，阻断虫体细胞骨架及营养吸收(对人体微管蛋白亲和力低，选择性较好)",coreSmiles:"COC(=O)Nc1nc2ccccc2[nH]1",
+    sar:["阿苯达唑(丙硫苯咪唑)在苯环引入丙硫基，抗虫谱广(蛔虫/钩虫/蛲虫/绦虫/包虫等)，口服吸收后经肝脏迅速代谢为有活性的亚硫酰化物，对组织内寄生虫(如囊虫病、包虫病)也有效","甲苯达唑在苯环引入苯甲酰基，几乎不经肠道吸收(全身浓度低)，主要作用于肠道局部寄生虫，全身不良反应少，安全性较好"],
+    drugs:[
+     {n:"阿苯达唑",en:"Albendazole",s:"CCCSc1ccc2nc(NC(=O)OC)[nH]c2c1",imp:1,p:["广谱驱肠虫药，口服后经肝脏代谢为活性亚硫酰化物，对肠道内及组织内(囊虫病/包虫病)寄生虫均有效"],meta:"首过效应显著，经肝脏氧化为亚硫酰化代谢物(具活性)，再氧化为无活性的硫酰化物，经胆汁/尿排出。"},
+     {n:"甲苯达唑",en:"Mebendazole",s:"COC(=O)Nc1nc2cc(C(=O)c3ccccc3)ccc2[nH]1",imp:0,p:["口服几乎不吸收，主要作用于肠道局部寄生虫(蛔虫/蛲虫/钩虫)，全身不良反应少"],meta:"少量吸收部分经肝脏代谢，绝大部分以原形随粪便排出。"}
+    ]},
+   {name:"抗血吸虫药",core:"吡嗪异喜啉酮母核",coreSmiles:"O=C1N2CCc3ccccc3C2CN1C(=O)C1CCCCC1",
+    sar:["吡喹酮通过增加血吸虫体表膜对Ca²⁺的通透性，致虫体肌肉持续收缩痉挛性麻痹，并使虫体表膜损伤暴露隐蔽抗原而被宿主免疫系统识别清除，对各种血吸虫均高效，是目前血吸虫病治疗的首选药物"],
+    drugs:[
+     {n:"吡喹酮",en:"Praziquantel",s:"O=C1N2CCc3ccccc3C2CN1C(=O)C1CCCCC1",imp:1,p:["增加虫体膜Ca²⁺通透性致痉挛性麻痹，并暴露隐蔽抗原促宿主免疫清除；广谱抗血吸虫及其他多种吸虫/绦虫感染"],meta:"口服后经肝脏广泛首过代谢(羟化)，代谢物经肾排出，生物利用度受首过效应影响显著。"}
+    ]},
+   {name:"抗疟药(喹啉类)",core:"4-氨基喹啉母核，与疟原虫食物泡内血红素结合阻止其解毒聚合为无毒疟色素，使游离血红素蓄积产生细胞毒性而杀虫",coreSmiles:"CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+    sar:["氯喹为4-氨基喹啉类代表，对红细胞内期疟原虫(裂殖体)杀灭作用强、起效快，但因疟原虫食物泡膜药物外排泵介导的耐药已在全球广泛流行，现多用于氯喹敏感地区或与其他抗疟药联合；不良反应包括视网膜病变(长期大剂量)及心脏传导阻滞","伯氨喹为8-氨基喹啉类，对肝细胞内迟发型子孢子/休眠体(间日疟/卵形疟)有独特的根治作用(其他抗疟药对此无效)，是疟疾“根治”复发的关键药物；但可致G6PD缺乏症患者发生急性溶血性贫血——经典的药物基因组学/个体化用药考点","乙胺嘧啶为二氨基嘧啶类，与TMP结构类似，竭争性抑制疟原虫二氢叶酸还原酶，起效慢、主要用于病因性预防及与磺胺类联合治疗","青蒿素及其衍生物(蒿甲醚/青蒿琰酸等)为含过氧桥的倍半萞内酯类天然产物及其衍生物，通过血红素/Fe²⁺催化过氧桥断裂产生自由基、烷基化疟原虫蛋白而快速杀虫，起效极快(数小时内大幅降低虫血症)，是世界卫生组织推荐的一线抗疟方案(青蒿素联合疗法ACT)核心组分，2015年屠呦呦因此获诺贝尔生理学或医学奖；因含过氧桥的复杂倍半萞内酯结构难以无网络核实准确绘制，本卡仅文字记忆，不画结构——同样，奎宁(金鸡纳树提取的喹啉-喹核啉碱)结构复杂多立体中心，亦仅文字记忆"],
+    drugs:[
+     {n:"氯喹",en:"Chloroquine",s:"CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12",imp:1,p:["4-氨基喹啉类，对红内期疟原虫杀灭快，但耐药已广泛流行；不良反应含视网膜病变、心脏传导阻滞"],meta:"经肝脏N-脱乙基代谢，原形及代谢物经肾缓慢排出，组织(尤其肝/脾/视网膜)蓄积明显、半衰期很长。"},
+     {n:"伯氨喹",en:"Primaquine",s:"COc1ccc2nccc(NC(C)CCCN)c2c1",imp:1,p:["8-氨基喹啉类，唯一对肝内迟发型子孢子/休眠体有根治作用的抗疟药(用于间日疟/卵形疟根治)","G6PD缺乏症患者使用可致急性溶血性贫血，用药前需筛查G6PD酶活性——经典个体化用药考点"],meta:"经肝脏氧化代谢(单胺氧化酶/CYP)为多种代谢物，原形及代谢物经肾排出。"},
+     {n:"乙胺嘧啶",en:"Pyrimethamine",s:"CCc1nc(N)nc(N)c1-c1ccc(Cl)cc1",imp:0,p:["二氨基嘧啶类，竭争性抑制疟原虫二氢叶酸还原酶；起效慢，主要用于病因性预防及与磺胺类(如磺胺多辛)联合治疗"],meta:"经肝脏代谢，半衰期长(约4天)，可支持每周给药的预防方案。"}
+    ]}
+  ]}
+];
+
+const DATA12=[
+ {id:"antidiabetic",ic:"🩸",name:"降血糖药",desc:"按机制分胰岛素及其类似物、促胰岛素分泌剂、胰岛素增敏剂、α-葡萄糖苷酶抑制剂、DPP-4抑制剂、SGLT2抑制剂共6类，治疗2型糖尿病多为口服小分子，1型糖尿病须依赖胰岛素替代。",
+  classes:[
+   {name:"胰岛素及其类似物",core:"",coreSmiles:"",
+    sar:["胰岛素为由A链(21个氨基酸)、B链(30个氨基酸)经2对二硫键链间交联、A链内1对二硫键链内交联组成的51个氨基酸多肽激素，结合胰岛素受体(酪氨酸激酶受体)促进葡萄糖摄取利用、抑制糖原分解及糖异生；因肽链结构复杂、无网络核实，本卡仅文字记忆，不画结构","通过基因重组技术改变B链末端氨基酸序列可调整自身聚合速度，获得不同起效/作用时间的“胰岛素类似物”：门冬胰岛素/赖谷胰岛素(B28位天冬氨酸/赖氨酸替换)为速效，皮下注射后迅速解聚单体吸收，餐时注射；甘精胰岛素(A21位甘氨酸替换+B链末端加2个精氨酸)、地特胰岛素(B29位赖氨酸连接十四酸侧链促白蛋白结合)为长效，皮下缓慢吸收提供基础血糖控制——这是“一个氨基酸序列改动→起效时间大不同”的经典考点","低血糖反应是胰岛素及其类似物最常见、最重要的不良反应，需警惕“黎明现象”与“苏木杰效应”等血糖波动机制的区分"],
+    drugs:[]},
+   {name:"胰岛素分泌促进剂——磺脲类",core:"磺脲类母核：芳基磺酰脲，[Ar]环上取代基及脲N上的R基团共同决定与磺脲受体(SUR1)结合力、起效快慢及半衰期长短",coreSmiles:"Cc1ccc(cc1)S(=O)(=O)NC(=O)NC",
+    sar:["磺脲类与胰岛β细胞膜上ATP敏感性钾通道(KATP)的磺脲受体(SUR1)结合，阻断K⁺外流，使细胞膜去极化、电压依赖性Ca²⁺通道开放，促进胰岛素颗粒释放——前提是患者尚有一定的胰岛β细胞功能储备，对1型糖尿病无效","第一代(甲苯磺丁脲、氯磺丙脲)效价低、半衰期差异大(氯磺丙脲半衰期长达36小时，易蓄积致低血糖)，现已少用；第二代(格列本脲/优降糖、格列吡嗪、格列齐特)在苯环上引入更大取代基，效价提高百倍以上、不良反应相对减少；格列美脲(第三代)进一步用环己基替代部分结构、兼具促泌及胰外增敏作用，每日一次给药即可","与磺胺类药物同属含磺酰胺结构的合成史渊源，但磺脲类的脲基(-NH-CO-NH-)是降糖活性必需基团，与磺胺类的抗菌机制完全不同——经典“结构渊源相似但药理作用迥异”辨析考点","格列本脲因半衰期长、活性代谢物经肾排出，老年人/肾功能不全者低血糖风险高且持续时间长，是临床重点防范对象"],
+    drugs:[
+     {n:"甲苯磺丁脲",en:"Tolbutamide",s:"CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1",imp:0,p:["第一代磺脲类，效价较低、半衰期短(约6-12小时)，现已少用"],meta:"肝脏氧化代谢为羟甲基/羧基代谢物后经肾排出，几乎不以原形排出。"},
+     {n:"格列本脲(优降糖)",en:"Glibenclamide",s:"COc1ccc(Cl)cc1C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1",imp:1,p:["第二代磺脲类代表，效价显著高于第一代，但半衰期长、活性代谢物经肾排出，低血糖风险高且持续时间长，老年人/肾功能不全者慎用——经典易考点"],meta:"肝脏氧化代谢为多种羟化代谢物(部分仍有活性)，经肾及胆汁排出。"},
+     {n:"格列美脲",en:"Glimepiride",s:"CCC1=C(C)C(=O)N(C1)C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCC(C)CC1",imp:1,p:["第三代磺脲类，兼具促胰岛素分泌及增强外周组织对胰岛素敏感性的双重作用，每日一次给药，低血糖风险相对低于格列本脲"],meta:"肝脏CYP2C9代谢为羟基/羧基代谢物，经肾及胆汁排出。"}
+    ]},
+   {name:"胰岛素分泌促进剂——格列奈类",core:"非磺脲类促泌剂，结构上无磺酰脲基团，但同样作用于胰岛β细胞SUR1受体的不同结合位点",coreSmiles:"",
+    sar:["格列奈类(瑞格列奈、那格列奈)与磺脲类作用于同一KATP通道但结合位点不同，起效更快、作用时间更短，主要降低餐后血糖峰值(“餐时血糖调节剂”)，需餐前即服、不进餐则不服，低血糖风险及持续时间均低于磺脲类","那格列奈为D-苯丙氨酸衍生物(环己基甲酰基化)，结构相对简单；瑞格列奈结构含苯甲酸衍生物侧链，结构稍复杂——瑞格列奈因侧链结构较复杂、无网络核实，本卡仅文字记忆，不画结构，仅画那格列奈代表该类"],
+    drugs:[
+     {n:"那格列奈",en:"Nateglinide",s:"CC(C)C1CCC(CC1)C(=O)NC(Cc1ccccc1)C(=O)O",imp:1,p:["D-苯丙氨酸衍生物，反式-4-异丙基环己甲酰基化，起效快、作用时间短，专门用于降低餐后血糖峰值，需随餐前服用","瑞格列奈(同类，结构较复杂未画)作用机制相同，起效更快、作用时间略长"],meta:"肝脏CYP2C9/3A4代谢，主要经胆汁/粪便排出。"}
+    ]},
+   {name:"胰岛素增敏剂——噻唑烷二酮类(TZD)",core:"噻唑烷二酮环为母核，通过激活过氧化物酶体增殖物激活受体γ(PPARγ)调节脂肪/糖代谢相关基因表达",coreSmiles:"O=C1NC(=O)SC1Cc1ccccc1",
+    sar:["罗格列酮、吡格列酮均为PPARγ核受体激动剂，促进脂肪细胞分化及葡萄糖转运体表达，改善外周组织(肌肉/脂肪)对胰岛素的敏感性，主要用于胰岛素抵抗明显的2型糖尿病，起效慢(需数周)但不直接刺激胰岛素分泌、单用极少致低血糖","共同不良反应：体液潴留致水肿/体重增加、心力衰竭风险增加(禁用于心衰患者)；罗格列酮因心血管安全性争议在多国受到处方限制","噻唑烷二酮环上的活泼氢具弱酸性，与磷酸盐/亚硫酸盐成盐方式不同会影响溶解度与生物利用度"],
+    drugs:[
+     {n:"罗格列酮",en:"Rosiglitazone",s:"O=C1NC(=O)SC1Cc1ccc(OCCN(C)c2ccccn2)cc1",imp:1,p:["PPARγ激动剂，改善胰岛素抵抗，起效慢；因心血管安全性争议，处方已受限制"],meta:"肝脏CYP2C8代谢为N-去甲基/羟基代谢物，经肾排出。"},
+     {n:"吡格列酮",en:"Pioglitazone",s:"O=C1NC(=O)SC1Cc1ccc(OCCc2ccc(CC)cn2)cc1",imp:0,p:["同类PPARγ激动剂，心血管安全性数据相对罗格列酮稍好，但仍有体液潴留/骨折风险，部分研究提示膀胱癌风险需关注"],meta:"肝脏CYP2C8/3A4代谢为有活性的羟基/酮基代谢物，经胆汁/粪便排出为主。"}
+    ]},
+   {name:"胰岛素增敏剂——双胍类",core:"双胍母核，不经PPARγ途径，主要抑制肝糖原异生、增加外周组织葡萄糖利用",coreSmiles:"CN(C)C(=N)NC(=N)N",
+    sar:["甲福明(二甲双胍)是目前2型糖尿病一线首选口服药，机制主要为抑制肝脏糖原异生(减少肝糖输出)、增加外周组织对葡萄糖的利用、轻度抑制肠道葡萄糖吸收，几乎不刺激胰岛素分泌，单用不致低血糖、且有降体重趋势(与磺脲类/TZD的体重增加相反)","肾功能不全者因双胍类经肾排出受阻可蓄积致乳酸酸中毒(罕见但严重)，是用药禁忌核查的重点；含碘造影剂检查前后需暂停使用以防肾功能急性受损时蓄积"],
+    drugs:[
+     {n:"二甲双胍",en:"Metformin",s:"CN(C)C(=N)NC(=N)N",imp:1,p:["2型糖尿病一线首选口服降糖药，抑制肝糖原异生为主，不刺激胰岛素分泌、几乎不致低血糖，且有助于减重","肾功能不全者蓄积可致乳酸酸中毒，碘造影剂检查前后需暂停——经典用药安全考点"],meta:"几乎不经肝脏代谢，以原形经肾小管分泌及滤过排出。"}
+    ]},
+   {name:"α-葡萄糖苷酶抑制剂",core:"",coreSmiles:"",
+    sar:["阿卡波糖为放线菌产生的伪四糖类似物，伏格列波糖、米格列醇为其简化衍生物，均通过竭争性抑制小肠刷状缘α-葡萄糖苷酶，延缓淀粉/双糖分解为单糖的速度，降低餐后血糖峰值而不影响空腹血糖明显，需与餐同服(第一口饭嚼服)才有效","特征不良反应为腹胀/腹泻/排气增多(未消化糖类在结肠经细菌发酵产气)；若发生低血糖须用葡萄糖纠正(蔗糖/淀粉类食物因吸收延缓纠正低血糖效果差)——经典用药指导考点；因均为复杂寡糖/糖苷结构、无网络核实，本卡仅文字记忆，不画结构"],
+    drugs:[]},
+   {name:"DPP-4抑制剂",core:"",coreSmiles:"",
+    sar:["西格列汀、维格列汀通过抑制二肽基肽酶-4(DPP-4)，减少内源性胰高血糖素样肽-1(GLP-1)的降解，提高GLP-1水平，从而以葡萄糖依赖的方式促进胰岛素分泌、抑制胰高血糖素分泌，低血糖风险低、不增加体重，是相对“温和”的新型口服降糖药","因含氟代芳烃及三氮唑/腈基等取代的复杂含氮杂环结构、无网络核实难以保证绘制准确，本卡仅文字记忆，不画结构"],
+    drugs:[]},
+   {name:"SGLT2抑制剂",core:"",coreSmiles:"",
+    sar:["达格列净、卡格列净、恩格列净均为C-芳基葡萄糖苷类结构，抑制肾近曲小管钠-葡萄糖共转运蛋白2(SGLT2)，减少肾小管对葡萄糖的重吸收、促进尿糖排出而降血糖，作用不依赖胰岛素分泌，且有减重、降血压及心肾保护(尤其恩格列净/达格列净的心衰获益证据)等额外获益，是近年指南地位迅速提升的一类新药","特征不良反应为泌尿生殖道感染(尿糖增多利于细菌/真菌繁殖)及罕见的糖尿病酮症酸中毒(可发生于血糖正常时，需警惕)；因均含葡萄糖苷结构、糖环立体化学复杂，无网络核实，本卡仅文字记忆，不画结构"],
+    drugs:[]}
+  ]},
+ {id:"osteoporosis",ic:"🦴",name:"骨质疏松症治疗药物",desc:"分骨吸收抑制剂(双膀酸盐类/降钙素/SERM)及骨形成促进剂(甲状旁腺素类)两大类，分别从抑制破骨细胞活性及刺激成骨细胞活性两个方向防治骨质疏松。",
+  classes:[
+   {name:"骨吸收抑制剂——双膀酸盐类",core:"双膀酸盐母核：中心碳连接2个磷酸基团(P-C-P骨架，区别于天然焦磷酸的P-O-P)，对骨矿化羟磷灰石有高亲和力，[中心C]上的羟基及侧链氨基决定抑制破骨细胞活性的强弱",coreSmiles:"OC(P(=O)(O)O)P(=O)(O)O",
+    sar:["P-C-P骨架不被体内磷酸酶水解(天然焦磷酸的P-O-P骨架则易被水解)，是该类药物能长期稳定蓄积于骨基质、发挥持久抗骨吸收作用的结构基础","中心碳上引入羟基(依替膦酸、帕米膦酸、阿仑膦酸)可显著增强对羟磷灰石的亲和力及抑制破骨细胞活性；侧链引入氨基(阿仑膦酸的氨丙基)及含氮杂环(如更高代的唇膦酸类)可进一步增强活性百倍至千倍，是双膀酸盐从第一代(氯屈膦酸，无羟基也无氨基，活性最弱)到第三代(含氮杂环类)构效关系演变的核心考点","口服生物利用度普遍很低(不足1%)，且与食物/钙剂同服螫合后吸收几乎为零，故须晨起空腹、大量白水送服，并保持直立位30分钟以上以减少食管刺激(食管炎/食管溃疡为特征不良反应)——经典用药交代考点；颌骨坏死及非典型股骨骨折为长期使用需警惕的少见严重不良反应"],
+    drugs:[
+     {n:"氯屈膦酸",en:"Clodronate",s:"OP(=O)(O)C(Cl)(Cl)P(=O)(O)O",imp:0,p:["第一代双膀酸盐，中心碳无羟基(以双氯取代)，抑制破骨细胞活性相对较弱"],meta:"不经代谢，以原形经肾排出，部分长期蓄积于骨基质。"},
+     {n:"依替膦酸",en:"Etidronate",s:"CC(O)(P(=O)(O)O)P(=O)(O)O",imp:0,p:["第二代，中心碳引入羟基及甲基，活性高于氯屈膦酸；长期大剂量可矫枉过正抑制骨矿化(影响新骨形成)，现已少用"],meta:"不经代谢，以原形经肾排出。"},
+     {n:"阿仑膦酸(钠)",en:"Alendronate",s:"NCCCC(O)(P(=O)(O)O)P(=O)(O)O",imp:1,p:["第三代含氨基双膀酸盐，活性较第一代提高百倍以上，是目前防治骨质疏松最常用的双膀酸盐类药物，每周一次口服给药即可","须晨起空腹、大量白水送服并保持直立30分钟，防食管刺激；长期使用需警惕颌骨坏死及非典型股骨骨折"],meta:"口服生物利用度低于1%，不经代谢，以原形经肾排出，骨内蓄积可达数年。"}
+    ]},
+   {name:"骨吸收抑制剂——降钙素及SERM",core:"",coreSmiles:"",
+    sar:["降钙素(鲑鱼降钙素等)为32个氨基酸的多肽激素，直接抑制破骨细胞活性、减少骨吸收，兼有中枢镇痛作用(可用于骨质疏松性骨痛)，因肽链结构、无网络核实，本卡仅文字记忆，不画结构","选择性雌激素受体调节剂(SERM，雷洛昔芬、巴多昔芬)在骨组织表现为雌激素受体激动作用(抑制骨吸收)，而在乳腺/子宫组织表现为拮抗作用(不增加乳腺癌/子宫内膜癌风险，甚至可能降低乳腺癌风险)，是“组织选择性”雌激素调节的经典代表，适用于绝经后骨质疏松，但增加静脉血栓栓塞风险；因苯并噻吩并多环结构复杂、无网络核实，本卡仅文字记忆，不画结构"],
+    drugs:[]}
+  ]},
+ {id:"boneformation",ic:"🦴",name:"骨质疏松症治疗药物——骨形成促进剂",desc:"通过间歇性激活甲状旁腺素受体直接刺激成骨细胞活性、促进新骨形成，与骨吸收抑制剂作用方向相反、可互补联用。",
+  classes:[
+   {name:"甲状旁腺素类",core:"",coreSmiles:"",
+    sar:["特立帕肽为重组人甲状旁腺素(PTH)1-34活性片段多肽，间歇性(每日一次皮下注射)给药时主要激活成骨细胞、促进新骨形成(持续给药则反而促进骨吸收)——“间歇给药促成骨、持续给药促破骨”是该类药物作用的经典悖论考点，因肽链结构复杂、无网络核实，本卡仅文字记忆，不画结构","主要用于骨折风险极高的重度骨质疏松患者，疗程通常限制在2年内(动物实验提示长期使用有骨肉瘤风险)"],
+    drugs:[]}
+  ]},
+ {id:"diuretic",ic:"💧",name:"利尿药",desc:"按作用部位及靶点分碳酸酐酶抑制剂、噻嗪类(远曲小管近端)、袢利尿药(髓袢升支粗段)、保钾利尿药及盐皮质激素受体拮抗剂(远曲小管远端/集合管)五类，作用部位越靠近近端利尿作用越强但电解质紊乱风险也越大。",
+  classes:[
+   {name:"碳酸酐酶抑制剂",core:"",coreSmiles:"",
+    sar:["乙酰唑胺为含游离磺酰胺基的噁二唑类化合物，抑制肾近曲小管上皮细胞内碳酸酐酶，减少H⁺生成、间接减少Na⁺-H⁺交换及HCO₃⁻重吸收，利尿作用弱、现已少作利尿药使用，主要用于青光眼(减少房水生成)及急性高山病预防——经典“适应证已转移”考点","与磺胺类药物同样含游离磺酰胺基，对磺胺过敏者交叉过敏风险需警惕"],
+    drugs:[
+     {n:"乙酰唑胺",en:"Acetazolamide",s:"CC(=O)Nc1nnc(s1)S(N)(=O)=O",imp:0,p:["碳酸酐酶抑制剂，弱利尿作用，现主要用于青光眼降眼压及急性高山病预防，已非常用利尿药"],meta:"不经代谢，以原形经肾小管分泌迅速排出，半衰期短。"}
+    ]},
+   {name:"Na⁺-Cl⁻协转运抑制剂(噻嗪类)",core:"苯并噻二嗪-1,1-二氧化物母核，[7]位磺酰胺基为利尿活性必需基团，[6]位卤素及3,4位取代影响效价与脂溶性",coreSmiles:"NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O",
+    sar:["氢氯噻嗪通过抑制远曲小管近端Na⁺-Cl⁻共转运体，减少NaCl重吸收而利尿，作用中等强度、起效平稳，是治疗原发性高血压及轻中度水肿的基础用药之一，长期使用经典不良反应为低血钾、低血钠及高尿酸血症(竭争尿酸排泄，可诱发痛风发作)、并可使血糖/血脂轻度升高","吲达帕胺、美托拉宗为非噻嗪结构但作用机制相同的“噻嗪样利尿药”，吲达帕胺另有直接扩血管降压作用、对肾功能影响相对小，美托拉宗对肾小球滤过率明显降低者仍有一定利尿效果(优于经典噻嗪类)——因吲哚环/喹唑啉酮等稠环结构复杂，本卡仅文字记忆，不画其结构，仅画氢氯噻嗪代表该类"],
+    drugs:[
+     {n:"氢氯噻嗪",en:"Hydrochlorothiazide",s:"NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O",imp:1,p:["噻嗪类代表，抑制远曲小管Na⁺-Cl⁻共转运体，中等强度利尿，是原发性高血压基础用药之一","长期使用经典不良反应：低血钾、低血钠、高尿酸血症(可诱发痛风)、血糖/血脂轻度升高——与袢利尿药的电解质紊乱谱需对比记忆"],meta:"几乎不经代谢，以原形经肾小管分泌排出。"}
+    ]},
+   {name:"Na⁺-K⁺-2Cl⁻协转运抑制剂(袢利尿药)",core:"",coreSmiles:"",
+    sar:["呋塞米抑制髓袢升支粗段Na⁺-K⁺-2Cl⁻共转运体，是利尿作用最强的一类(“强效利尿药”)，起效快、即使肾功能严重受损时仍有一定利尿效果，主要用于急性肺水肿/脑水肿、严重水肿及高血钾/高血钙急症的辅助治疗","布美他尼、托拉塞米作用机制相同但效价更高(布美他尼约为呋塞米的40倍)；依他尼酸为非磺胺结构的袢利尿药(不含磺酰胺基，对磺胺过敏者可选用)，因结构与呋塞米差异较大、本卡仅文字记忆，不画其结构，仅画呋塞米代表该类","共同不良反应：水电解质紊乱(低血钾、低血钠、低血镁、代谢性碱中毒)远比噻嗪类显著，且有耳毒性(尤其与氨基糖苷类合用时风险叠加)——经典联合用药禁忌/谨慎考点"],
+    drugs:[
+     {n:"呋塞米",en:"Furosemide",s:"OC(=O)c1cc(Cl)c(cc1NCc1ccco1)S(N)(=O)=O",imp:1,p:["袢利尿药代表，作用最强的一类利尿药，对肾功能严重受损者仍有效，是急性肺水肿/严重水肿及高血钾急症的常用药","水电解质紊乱(低钾/低钠/低镁/代谢性碱中毒)显著，且有耳毒性，与氨基糖苷类合用风险叠加需避免"],meta:"约2/3以原形经肾排出，部分经肝脏葡糖苷酸化代谢。"}
+    ]},
+   {name:"肾小管上皮Na⁺通道阻滞剂(保钾利尿药)",core:"",coreSmiles:"",
+    sar:["氨苯蝶啶(蝶啉类)、阿米洛利(酰胺嘧啶类)均直接阻滞远曲小管末端及集合管主细胞管腔膜的Na⁺通道(ENaC)，减少Na⁺重吸收的同时减少K⁺分泌通道的驱动力，从而在利尿同时保钾，利尿作用均较弱，常与噻嗪类/袢利尿药联合使用以抵消后者致低血钾的不良反应——“保钾”与“排钾”利尿药联合是经典配伍考点","肾功能不全或与ACEI/ARB/补钾药联用时易致高血钾，需监测血钾——这是保钾利尿药最需警惕的不良反应"],
+    drugs:[
+     {n:"氨苯蝶啶",en:"Triamterene",s:"Nc1nc2nc(N)c(-c3ccccc3)nc2c(N)n1",imp:0,p:["蝶啉类保钾利尿药，直接阻滞集合管Na⁺通道，利尿作用弱，常与噻嗪类/袢利尿药联合使用以减少低血钾"],meta:"肝脏羟化代谢为活性代谢物，原形及代谢物经肾排出。"},
+     {n:"阿米洛利",en:"Amiloride",s:"NC(=N)NC(=O)c1nc(Cl)c(N)nc1N",imp:1,p:["酰胺嘧啶类保钾利尿药，机制与氨苯蝶啶相同，常与氢氯噻嗪复方使用(如复方阿米洛利)","肾功能不全或与ACEI/ARB/补钾药联用易致高血钾，需监测血钾——经典联合用药安全考点"],meta:"不经代谢，以原形经肾排出。"}
+    ]},
+   {name:"盐皮质激素受体拮抗剂(醛固酮拮抗剂)",core:"",coreSmiles:"",
+    sar:["螺内酯结构上模拟醛固酮、竭争性拮抗远曲小管/集合管胞内盐皮质激素受体，阻断醛固酮促进Na⁺重吸收/K⁺分泌的作用而利尿保钾，起效慢(需数日)、利尿作用弱，主要用于醛固酮增多症相关水肿及与其他利尿药联合；因含螺内酯环的甾体结构与雄激素/孕激素受体有一定交叉亲和力，可致男性乳房发育、女性月经紊乱等内分泌不良反应——经典不良反应考点","依普利酮为螺内酯结构基础上引入9,11-环氧桥并优化的第二代选择性醛固酮受体拮抗剂，对雄激素/孕激素受体亲和力大幅降低，内分泌相关不良反应显著减少，耐受性更好，适应证已扩展至原发性高血压及心肌梗死后心力衰竭","两者均含复杂甾体多环骨架(与第十三章激素类药物的甾体核心一脉相承)，因立体化学细节复杂、无网络核实，本卡仅文字记忆，不画具体结构，留待第十三章系统讲解甾体母核时一并处理"],
+    drugs:[]}
+  ]}
+];
+
+const DATA13=[
+ {id:"prostaglandin",ic:"🩸",name:"前列腺素类",desc:"局部激素，由花生四烯酸经环氧化酶(COX)途径生成的20碳不饱和脂肪酸衍生物，按五元环结构分PGA~PGI及血栓素TXA₂多个亚型，天然PG化学性质不稳定，临床用药均为结构修饰后的稳定衍生物。",
+  classes:[
+   {name:"前列腺素类药物",core:"",coreSmiles:"",
+    sar:["前列腺素由磷脂酶A2(PLA2)从膜磷脂释放花生四烯酸后，经环氧化酶(COX)生成环内过氧化物中间体PGG2/PGH2，再经不同合成酶生成PGE2、PGF2α、前列环素PGI2及血栓素TXA2，各亚型在五元环的氧化/取代方式及侧链双键位置上彼此不同，这是各种PG类似物药物设计的结构基础","天然PG的C15位烯丙醇羟基及C1位游离羧基化学性质很不稳定(易被15-羟前列腺素脱氢酶氧化失活、易发生分子内脱水)，故所有上市PG药物均经结构改造以提高代谢/化学稳定性，是该类药物构效关系的核心考点","因前列腺素分子含多个连续手性中心、环状结构上的立体化学关系极为关键(差一个构型活性/选择性即完全不同)，无网络核实难以保证绘制准确，本卡所有前列腺素类药物仅文字记忆其结构特点与临床用途，不画具体结构"],
+    drugs:[]},
+   {name:"前列地尔(alprostadil,PGE1)",core:"",coreSmiles:"",
+    sar:["前列地尔即天然PGE1，用于肺动脉高压、勃起功能障碍、心绞痛及糖尿病足等周围血管病变，因天然PG稳定性差，多制成脂微球载体注射剂以提高稳定性及靶向性"],drugs:[]},
+   {name:"米索前前列醇(misoprostol,PGE1类似物)",core:"",coreSmiles:"",
+    sar:["米索前列醇是PGE1的稳定化衍生物：C1位羧基甲基化为甲酯(消除游离羧酸的不稳定性)、C16位引入甲基取代(阻断15-羟前列腺素脱氢酶对邻近烯丙醇羟基的氧化失活)，二者共同大幅提高了代谢及化学稳定性——“C1甲酯化+C16甲基化=稳定化”是本药结构修饰的经典考点","临床用作C15为非对称异构体混合物，用于保护胃黏膜、防治NSAIDs相关消化道溃疡，也用于妇产科促子宫颈成熟/引产(需警惕子宫过度刺激/破裂风险)"],drugs:[]},
+   {name:"地诺前列酮(dinoprostone,PGE2类似物)及卡前列素(carboprost,PGF2α类似物)",core:"",coreSmiles:"",
+    sar:["地诺前列酮即天然PGE2，主要用于促子宫颈成熟及引产；卡前列素为PGF2α的15-甲基化衍生物(同样借“15位甲基化阻断氧化失活”这一通用稳定化策略)，用于产后出血及扩张支气管"],drugs:[]}
+  ]},
+ {id:"peptidehormone",ic:"🧬",name:"肽类激素",desc:"由基因表达合成的多肽/蛋白质类激素，结构特异性强、构效关系研究依赖氨基酸序列改造(取代/缺失/化学修饰)，因肽链/蛋白结构复杂、无网络核实，本节均仅文字记忆，不画具体结构。",
+  classes:[
+   {name:"缩宫素(oxytocin)",core:"",coreSmiles:"",
+    sar:["缩宫素为9个氨基酸组成的环状多肽(含1对二硫键)，由下丘脑合成、垂体后叶释放，促进子宫收缩及催乳，临床用于催产、引产及产后出血防治"],drugs:[]},
+   {name:"绒促性素(hCG)及生长激素抑制素(somatostatin)",core:"",coreSmiles:"",
+    sar:["人绒促性素(hCG)为糖蛋白激素，作用类似黄体生成素(LH)，临床用于诱导排卵及辅助生殖；生长激素抑制素(somatostatin)为14肽，广泛抑制生长激素、胰岛素、胰高血糖素等多种激素分泌，其长效类似物(奥曲肽)用于肢端肥大症及神经内分泌肿瘤"],drugs:[]},
+   {name:"肽类激素的结构修饰策略",core:"",coreSmiles:"",
+    sar:["肽类激素易被体内肽酶降解、半衰期短，常见稳定化策略包括：N端/C端氨基酸修饰或保护(降低肽酶识别)、关键位点氨基酸替换(改变受体亲和力/选择性)、D型氨基酸替代(抗蛋白酶水解)及连接脂肪酸链促进白蛋白结合延长半衰期(同胰岛素类似物地特胰岛素策略一脉相承，见第十二章)"],drugs:[]}
+  ]},
+ {id:"estrogen",ic:"♀️",name:"雌激素类药物",desc:"分甾体雌激素(天然雌二醇及其酯类/炔类衍生物)、非甾体雌激素(己烯雌酚)及选择性雌激素受体调节剂/下调剂(SERM/SERD，他莫昔芬类)三类，雌酮/雌二醇/雌三醇为人体三种天然雌激素。",
+  classes:[
+   {name:"甾体雌激素母核——雌二醇(estradiol)及其酯类",core:"雌烷(estrane)母核：A环为苯环(C3酚羟基)，C/D环为五/六元饱和环，C17位羟基/酮基的氧化态及成酯方式决定吸收、代谢速度及效价",coreSmiles:"CC12CCC3C(C1CCC2O)CCC4=CC(=CC=C34)O",
+    sar:["天然雌二醇口服后经肠壁及肝脏“首过效应”几乎完全代谢失活(口服生物利用度极低)，故天然雌二醇及其简单酯类多需注射或经皮/阴道给药；C3酚羟基及C17醇羟基均可成酯——成酯位置及链长决定释放速度：苯甲酸雌二醇(C3成酯)起效较快、戊酸雌二醇(C17成酯，长链脂肪酸)经肌注后缓慢水解释放，作用持续时间更长","雌二醇为雌酮(C17为酮)被NADPH依赖的17β-羟基类固醇脱氢酶还原后的产物，雌酮、雌二醇、雌三醇(C16额外羟基)三者可相互转化，雌二醇活性最强、雌三醇活性最弱——经典“同分异构体活性强弱排序”考点"],
+    drugs:[
+     {n:"雌二醇",en:"Estradiol",s:"CC12CCC3C(C1CCC2O)CCC4=CC(=CC=C34)O",imp:1,p:["天然雌激素中活性最强者，口服首过效应显著、生物利用度极低，临床多用其酯类衍生物或经皮制剂"],meta:"肝脏经17β-羟基类固醇脱氢酶氧化为雌酮、再羟化为雌三醇，与葡糖苷酸/硫酸结合后经肾排出。"},
+     {n:"苯甲酸雌二醇",en:"Estradiol benzoate",s:"CC12CCC3C(C1CCC2O)CCC4=CC(=CC=C34)OC(=O)c1ccccc1",imp:0,p:["C3酚羟基成苯甲酸酯，肌注后水解释放雌二醇，起效较戊酸雌二醇快"],meta:"经酯酶水解为雌二醇后按雌二醇途径代谢。"},
+     {n:"戊酸雌二醇",en:"Estradiol valerate",s:"CC12CCC3C(C1CCC2OC(=O)CCCC)CCC4=CC(=CC=C34)O",imp:1,p:["C17位成戊酸酯(长链脂肪酸酯)，肌注后从油溶剂中缓慢释放并被酯酶水解为雌二醇，作用持续时间显著延长——“成酯链越长、释放越慢”的经典考点"],meta:"经酯酶水解为雌二醇后按雌二醇途径代谢。"},
+     {n:"炔雌醇",en:"Ethinyl estradiol",s:"CC12CCC3C(C1CCC2(O)C#C)CCC4=CC(=CC=C34)O",imp:1,p:["C17α引入乙炔基，因乙炔基的强电子效应及空间屏蔽显著降低肝脏对C17羟基的氧化代谢速度，使其口服生物利用度大幅提高，是口服避孕药及绝经期激素补充疗法中最常用的雌激素组分——“C17炔基化＝口服有效化”是雌激素类的核心结构改造考点","也用于复方口服避孕药与各种孕激素组成复方制剂(见后“甾体避孕药物”)"],meta:"肝脏羟化代谢(部分经肠道首过代谢)后与葡糖苷酸/硫酸结合排出，因炔基阻碍17位氧化、代谢速度慢于雌二醇。"},
+     {n:"炔雌醚",en:"Quinestrol",s:"CC12CCC3C(C1CCC2(O)C#C)CCC4=CC(=CC=C34)OC1CCCC1",imp:0,p:["炔雌醇C3酚羟基进一步成环戊醚，脂溶性显著增加，在脂肪组织中蓄积后缓慢释放，为长效雌激素制剂(可数日或每周给药一次)"],meta:"自脂肪组织缓慢释放后水解为炔雌醇，再按炔雌醇途径代谢。"}
+    ]},
+   {name:"结合雌激素(conjugated estrogens)",core:"",coreSmiles:"",
+    sar:["结合雌激素(妊马雌酮，Premarin)是从孕马尿中提取的多种雌激素硫酸盐混合物(主要为雌酮硫酸钠及马烯雌酮硫酸钠等)，口服后经肠道硫酸酯酶水解释放出活性雌激素，用于绝经期激素补充治疗，因属天然混合物、组分结构多样，本卡仅文字记忆，不画具体结构"],drugs:[]},
+   {name:"非甾体雌激素——己烯雌酚",core:"己烯雌酚(diethylstilbestrol,DES)以非甾体的二苯乙烯结构模拟雌二醇两个酚羟基的空间距离而产生雌激素活性，是“非甾体拟雌激素”构效关系研究的经典范例",coreSmiles:"CCC(=C(CC)c1ccc(O)cc1)c1ccc(O)cc1",
+    sar:["己烯雌酚分子中两个苯环上的酚羟基空间距离与雌二醇A环酚羟基-D环醇羟基的距离相近，提示雌激素受体结合活性主要取决于关键官能团的空间排布而非甾体骨架本身——这一发现是非甾体雌激素及后续SERM类药物设计的理论起点","己烯雌酚曾因孕期使用增加女性后代阴道透明细胞癌风险等严重不良反应已被淘汰，现仅作为构效关系教学的经典案例，临床基本不再使用"],
+    drugs:[
+     {n:"己烯雌酚",en:"Diethylstilbestrol(DES)",s:"CCC(=C(CC)c1ccc(O)cc1)c1ccc(O)cc1",imp:0,p:["非甾体雌激素经典代表，曾用于先兆流产/绝经期综合征，因致后代生殖系统肿瘤等严重不良反应已被淘汰，现仅有构效关系教学意义"],meta:"肝脏代谢后与葡糖苷酸结合经肾/胆汁排出。"}
+    ]},
+   {name:"选择性雌激素受体调节剂(SERM)",core:"三苯乙烯母核：三个苯环分别替代雌二醇A环及两个羟基官能团的空间位置，N,N-二甲胺基乙氧基侧链为与受体结合及组织选择性的关键基团",coreSmiles:"CCC(=C(c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1",
+    sar:["SERM类(他莫昔芬、氯米芬、托瑞米芬)在三苯乙烯骨架基础上引入二甲胺基乙氧基侧链，与雌激素受体(ER)结合后在不同组织表现出不同的激动/拮抗活性(“组织选择性”)：他莫昔芬在乳腺组织表现为ER拮抗剂(用于ER阳性乳腺癌内分泌治疗)，但在子宫内膜表现为部分激动剂(长期使用增加子宫内膜癌风险)——经典“同药不同组织活性相反”考点","氯米芬为他莫昔芬的氯代同系物，在下丘脑-垂体表现为ER拮抗剂，阻断雌激素负反馈而促进促性腺激素释放，临床用于诱导排卵(而非乳腺癌治疗)，是“结构相似、临床用途因受体拮抗部位不同而完全不同”的典型对比考点","托瑞米芬为他莫昔芬侧链氯代衍生物，作用与他莫昔芬相似，子宫内膜增生风险略低"],
+    drugs:[
+     {n:"他莫昔芬",en:"Tamoxifen",s:"CCC(=C(c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1",imp:1,p:["三苯乙烯类SERM代表，在乳腺组织拮抗ER，用于ER阳性乳腺癌内分泌治疗及术后辅助治疗","在子宫内膜表现为部分激动作用，长期使用增加子宫内膜癌及静脉血栓栓塞风险——经典不良反应监测考点"],meta:"肝脏CYP2D6代谢活化为活性更强的4-羟基他莫昔芬(endoxifen)，CYP2D6慢代谢型患者疗效可能减弱。"},
+     {n:"氯米芬",en:"Clomiphene",s:"CCC(=C(c1ccccc1)c1ccc(OCCN(CC)CC)cc1)c1ccc(Cl)cc1",imp:1,p:["在下丘脑-垂体拮抗ER负反馈，促进促性腺激素释放，临床用于女性不孕症诱导排卵——区别于他莫昔芬的乳腺癌治疗用途"],meta:"肝脏代谢后主要经胆汁/粪便排出，半衰期长（可达数日至数周）。"},
+     {n:"托瑞米芬",en:"Toremifene",s:"ClCCC(=C(c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1",imp:0,p:["他莫昔芬侧链氯代衍生物，作用机制及临床用途与他莫昔芬相似，用于ER阳性转移性乳腺癌"],meta:"肝脏CYP3A4代谢，经胆汁/粪便排出为主。"}
+    ]},
+   {name:"选择性雌激素受体下调剂(SERD)——氟维司群",core:"",coreSmiles:"",
+    sar:["氟维司群(fulvestrant)为雌二醇C7位引入长链含氟烷基侧链的衍生物，与ER结合后既阻断其激动作用又促进受体蛋白降解(“下调”受体表达水平)，作用强度及对他莫昔芬耐药乳腺癌的疗效优于传统SERM，因侧链结构复杂、无网络核实，本卡仅文字记忆，不画具体结构"],drugs:[]}
+  ]},
+ {id:"androgen",ic:"♂️",name:"雄激素、蛋白同化激素及抗雄激素",desc:"雄激素以睾酮为代表，C17β-羟基酯化或C17α-烷基化可分别调整作用时间及增强蛋白同化(肌肉合成)相对于雄激素化的活性比值；抗雄激素通过竭争受体或抑制5α-还原酶发挥作用。",
+  classes:[
+   {name:"雄激素母核——睾酮(testosterone)及其酯类/烷基化衍生物",core:"雄烷(androstane)母核：C17β-羟基为内服激素活性基团，C17酯化可延长作用时间，C17α-烷基化(如17α-甲基)可阻断肝脏首过氧化代谢使其口服有效",coreSmiles:"CC12CCC3C(C1CCC2O)CCC4=CC(=O)CCC34C",
+    sar:["睾酮口服后经肝脏首过效应迅速氧化失活，生物利用度很低，故内服睾酮多制成酯类(丙酸睾酮等)肌注给药，脂溶性酯链越长释药越慢、作用持续时间越长——与雌二醇成酯策略的构效关系完全一致，可类比记忆","C17α引入甲基(甲睾酮)可阻断C17位的肝脏氧化代谢，使其获得口服活性，但同时也带来肝毒性风险增加(17α-烷基化雄激素类共有的肝毒性是经典不良反应考点)","C19(A/B环交界处角甲基)缺失即为“19-去甲”衍生物(如苯丙酸诺龙)，蛋白同化(促肌肉蛋白合成)作用相对于雄激素化作用的比值显著提高，是“蛋白同化激素”与“雄激素”构效关系分野的关键结构特征"],
+    drugs:[
+     {n:"睾酮",en:"Testosterone",s:"CC12CCC3C(C1CCC2O)CCC4=CC(=O)CCC34C",imp:1,p:["天然雄激素，口服首过效应显著、生物利用度低，临床多用其酯类或经皮制剂用于男性性腺功能减退替代治疗"],meta:"肝脏5α-还原酶/17β-羟基类固醇脱氢酶代谢，与葡糖苷酸/硫酸结合后经肾排出。"},
+     {n:"丙酸睾酮",en:"Testosterone propionate",s:"CC12CCC3C(C1CCC2OC(=O)CC)CCC4=CC(=O)CCC34C",imp:0,p:["C17成丙酸酯，肌注后缓慢水解释放睾酮，作用持续时间较游离睾酮延长"],meta:"经酯酶水解为睾酮后按睾酮途径代谢。"},
+     {n:"甲睾酮",en:"Methyltestosterone",s:"CC12CCC3C(C1CCC2(C)O)CCC4=CC(=O)CCC34C",imp:1,p:["C17α引入甲基，阻断肝脏首过氧化代谢使其获得口服活性，但17α-烷基化雄激素类肝毒性风险较高，长期使用需监测肝功能——经典不良反应考点"],meta:"经肝脏代谢但C17位氧化受阻，部分以原形排出，需警惕肝毒性蓄积。"},
+     {n:"苯丙酸诺龙",en:"Nandrolone phenylpropionate",s:"C12CCC3C(C1CCC2OC(=O)CCc1ccccc1)CCC4=CC(=O)CCC34C",imp:1,p:["19-去甲睾酮(C19角甲基缺失)的苯丙酸酯，蛋白同化作用相对于雄激素化作用的比值明显高于睾酮，临床用于消耗性疾病/严重烧伤等促进蛋白合成，亦曾被滥用于体育竞技增肌——经典“蛋白同化激素”代表"],meta:"经酯酶水解为苯丙酸及诺龙后，诺龙再经肝脏代谢排出。"}
+    ]},
+   {name:"5α-还原酶抑制剂及抗雄激素",core:"",coreSmiles:"",
+    sar:["非那雄胺、度他雄胺通过抑制5α-还原酶阻断睾酮转化为活性更强的双氢睾酮(DHT)，用于良性前列腺增生及男性型脱发，因含氮杂环稠合的复杂甾体结构、无网络核实，本卡仅文字记忆，不画具体结构","环丙孕酮乙酸酯为竭争性抗雄激素(兼弱孕激素活性)，结构上含罕见的环丙烷并环及6位氯取代，因结构复杂、无网络核实，本卡仅文字记忆，不画具体结构"],drugs:[]},
+   {name:"非甾体抗雄激素",core:"非甾体结构竭争性拮抗雄激素受体，[苯环]上的硝基/三氟甲基/腈基等强电负性取代基增强与受体的结合及代谢稳定性",coreSmiles:"CC(C)C(=O)Nc1ccc(cc1[N+](=O)[O-])C(F)(F)F",
+    sar:["氟他胺、比卡鲁胺均为非甾体结构竭争性雄激素受体拮抗剂，不依赖甾体骨架即可与雄激素受体结合，常与GnRH类似物联合用于前列腺癌的“最大限度雄激素阻断”治疗——“非甾体也能拮抗甾体激素受体”是受体结合不依赖骨架相似性的经典认知考点","比卡鲁胺结构中含磺酰基及羟基的丙酰胺侧链，作用持续时间及受体选择性均优于氟他胺(第一代)，是目前临床更常用的抗雄激素之一"],
+    drugs:[
+     {n:"氟他胺",en:"Flutamide",s:"CC(C)C(=O)Nc1ccc(cc1[N+](=O)[O-])C(F)(F)F",imp:1,p:["第一代非甾体抗雄激素，竭争性拮抗雄激素受体，用于前列腺癌联合治疗，因肝毒性风险及需每日多次给药，现已逐渐被比卡鲁胺取代"],meta:"肝脏迅速水解为活性代谢物2-羟基氟他胺，经肾排出。"},
+     {n:"比卡鲁胺",en:"Bicalutamide",s:"CC(CS(=O)(=O)c1ccc(F)cc1)(O)C(=O)Nc1ccc(C#N)cc1C(F)(F)F",imp:1,p:["第二代非甾体抗雄激素，作用时间长(每日一次给药)、受体选择性更优，是目前前列腺癌内分泌治疗的常用抗雄激素之一"],meta:"肝脏代谢为葡糖苷酸结合物经肾/胆汁排出，活性消旋体中(R)-异构体为主要活性成分。"}
+    ]}
+  ]},
+ {id:"progestin",ic:"♀️",name:"孕激素类及甾体避孕药物",desc:"以黄体酮(孕酮)为母核代表，C6/C17位修饰影响效价及雄激素样活性；炔诺酮类19-去甲睾酮衍生物因兼有孕激素及弱雄激素活性，是复方口服避孕药最常用的孕激素组分。",
+  classes:[
+   {name:"孕激素母核——黄体酮(progesterone)及17α-羟基黄体酮",core:"孕烷(pregnane)母核：C17位侧链为乙酰基(-COCH3)，区别于雄烷母核的C17β-羟基/雌烷母核的芳香A环",coreSmiles:"CC(=O)C1CCC2C1(C)CCC3C2CCC4=CC(=O)CCC34C",
+    sar:["黄体酮为天然孕激素，由卵巢黄体及胎盘分泌，维持子宫内膜增厚及妊娠状态，但口服首过效应显著、生物利用度极低，临床多用其各种半合成衍生物","C17α引入羟基(17α-羟基黄体酮)及其长链脂肪酸酯(己酸羟孕酮)可显著延长肌注后的作用时间，用于先兆流产及习惯性流产的保胎治疗——成酯延效策略与雌/雄激素一致","C6位引入甲基/氯/脱氢(Δ6双键)等修饰(甲羟孕酮、甲地孕酮、氯地孕酮)可显著增强孕激素活性并降低雄激素样不良反应，是该类药物构效关系的关键考点，因这些衍生物结构修饰位点较多、细节复杂，本卡仅画母核及17α-羟基黄体酮代表该类，其余衍生物仅文字记忆"],
+    drugs:[
+     {n:"黄体酮",en:"Progesterone",s:"CC(=O)C1CCC2C1(C)CCC3C2CCC4=CC(=O)CCC34C",imp:1,p:["天然孕激素，口服首过效应显著、生物利用度低，临床多注射给药或制成微粒化口服制剂，用于黄体功能不足及辅助生殖"],meta:"肝脏还原代谢为孕二醇等代谢物，与葡糖苷酸结合后经肾排出。"},
+     {n:"17α-羟基黄体酮(己酸羟孕酮)",en:"Hydroxyprogesterone caproate",s:"CC(=O)C1(O)CCC2C1(C)CCC3C2CCC4=CC(=O)CCC34C",imp:0,p:["C17α引入羟基并成己酸长链酯，肌注后缓慢释放，作用持续时间可达1-2周，用于先兆流产保胎治疗"],meta:"经酯酶水解为17α-羟基黄体酮后经肝脏代谢排出。"}
+    ]},
+   {name:"高效孕激素衍生物——甲羟孕酮/甲地孕酮/氯地孕酮",core:"",coreSmiles:"",
+    sar:["甲羟孕酮(C6α-甲基+C17α-醋酸酯)、甲地孕酮(C6位脱氢+C6甲基+C17α-醋酸酯)、氯地孕酮(C6位脱氢+C6氯代+C17α-醋酸酯)均在黄体酮母核基础上经C6/C17修饰大幅提高孕激素活性(可达黄体酮的数十至数百倍)并显著降低雄激素样活性，临床用于黄体功能不足、子宫内膜异位症及作为长效避孕针/避孕药组分；因C6位修饰细节多样、本卡仅文字记忆，不画具体结构"],drugs:[]}
+  ]},
+ {id:"contraceptive",ic:"💊",name:"甾体避孕药物",desc:"1956年Pincus首先用炔诺孕酮(诺孝醚酮)与己烯雌酚复方进行避孕临床试验并获成功，开创激素避孕法；现代复方口服避孕药多用炔雌醇与19-去甲睾酮类孕激素配伍。",
+  classes:[
+   {name:"19-去甲睾酮类孕激素——炔诺酮(norethindrone)及左炔诺孕酮(levonorgestrel)",core:"19-去甲睾酮母核(无C19角甲基)，C17α引入乙炔基获得口服活性，兼有孕激素及弱雄激素样活性，是复方口服避孕药最经典的孕激素组分骨架",coreSmiles:"C12CCC3C(C1CCC2(O)C#C)CCC4=CC(=O)CCC34C",
+    sar:["炔诺酮即19-去甲睾酮的17α-乙炔基衍生物，兼具孕激素活性(抑制排卵、使宫颈黏液变稠)及弱雄激素样活性，C17炔基化使其获得口服活性，是早期复方口服避孕药的经典孕激素组分","左炔诺孕酮为炔诺酮C13位甲基替换为乙基的衍生物(即“去甲炔诺酮”系列中俗称的“18-甲基”改为乙基)，孕激素活性显著提高(约为炔诺酮的数倍)，是目前复方口服避孕药及长效避孕针/皮下埋植剂(左炔诺孕酮宫内系统等)最常用的孕激素成分之一","该类药物雄激素样不良反应(痤疮/多毛/血脂不良影响)是19-去甲睾酮骨架与生俱来的特征，第三代孕激素(去氧孕烯、孕二烯酮等)正是为降低这一不良反应而设计，因结构更复杂、无网络核实，本卡仅文字记忆"],
+    drugs:[
+     {n:"炔诺酮",en:"Norethindrone(Norethisterone)",s:"C12CCC3C(C1CCC2(O)C#C)CCC4=CC(=O)CCC34C",imp:1,p:["19-去甲睾酮的17α-乙炔基衍生物，经典复方口服避孕药孕激素组分，兼有弱雄激素样活性"],meta:"肝脏代谢后与葡糖苷酸/硫酸结合经肾排出，部分可代谢为炔雌醇(微量雌激素样活性)。"},
+     {n:"左炔诺孕酮",en:"Levonorgestrel",s:"C12CCC3C(C1CCC2(O)C#C)CCC4=CC(=O)CCC34CC",imp:1,p:["炔诺酮C13甲基替换为乙基的衍生物，孕激素活性显著增强，广泛用于复方口服避孕药、紧急避孕药(单方大剂量)及宫内缓释系统/皮下埋植剂"],meta:"肝脏CYP3A4代谢为羟化代谢物，与葡糖苷酸结合后经肾/胆汁排出。"}
+    ]},
+   {name:"第三代孕激素及孕激素拮抗剂",core:"",coreSmiles:"",
+    sar:["去氧孕烯、孕二烯酮(孕三烯酮)等“第三代”孕激素在19-去甲睾酮骨架上进一步修饰(如C11亚甲基、增加环内双键)，雄激素样不良反应更低、对脂代谢影响更小，但去氧孕烯类增加静脉血栓栓塞风险需关注","炔诺孕酮二醋酸酯(ethynodiol diacetate)为3β,17β-双醋酸酯化的19-去甲睾酮衍生物(Δ5(10)烯)，口服后水解为活性代谢物炔诺酮发挥孕激素作用","米非司酮为11β-苯基取代的19-去甲睾酮衍生物，竭争性拮抗孕激素受体(及糖皮质激素受体)，与前列腺素类药物(米索前列醇)序贯使用是药物流产的经典方案——因这几类药物均含特殊环系修饰或多环取代、无网络核实，本卡仅文字记忆，不画具体结构"],drugs:[]}
+  ]},
+ {id:"corticosteroid",ic:"🧪",name:"肾上腺皮质激素",desc:"分糖皮质激素(可的松/氢化可的松类，调节糖/蛋白/脂代谢及抗炎)及盐皮质激素(醛固酮类，调节水盐代谢)两大类，孕烷母核C11/C17/C21位含氧官能团是糖皮质激素活性的结构基础。",
+  classes:[
+   {name:"糖皮质激素母核——可的松(cortisone)及氢化可的松(hydrocortisone)",core:"孕烷母核C11/C17/C21三位含氧：C11为羟基(氢化可的松)或酮基(可的松)、C17α-羟基、C21-羟基(与C20酮基组成α-羟基酮侧链)，三者共同构成糖皮质激素活性的最低结构要求",coreSmiles:"CC12CC(O)C3C(C1CCC2(O)C(=O)CO)CCC4=CC(=O)CCC34C",
+    sar:["氢化可的松(可的索)即天然皮质醇，是体内主要的糖皮质激素，C11β-羟基是体内活性形式所必需；可的松为C11酮基的前体药物，须经肝脏11β-羟基类固醇脱氢酶还原为氢化可的松才具活性——“可的松需在肝脏活化、肝功能不全患者效果不可靠”是经典用药考点","C17α-羟基及C21-羟基与C20酮基组成的α-羟基酮侧链是糖皮质激素与盐皮质激素受体结合及抗炎活性的关键基团，缺失C17或C21羟基(如11-去氧皮质酮)则糖皮质激素(抗炎)活性大幅减弱、转而以盐皮质激素(保钠排钾)活性为主","表13-9系统总结了C1-2/C6/C9/C11β/C16/C21位修饰对抗炎活性及钠潴留活性的影响：C1,2位引入双键(地塞米松/泼尼松等)抗炎活性提高但钠潴留活性基本不变；C6位氟代/甲基化抗炎活性提高2-5倍；C9位氟代(α构型)抗炎及钠潴留活性同时大幅提高(需配合C16修饰抵消钠潴留)；C16α/β-甲基化或羟基化可消除C9氟代带来的钠潴留增加同时保留抗炎活性增强——这是地塞米松“C9-氟+C16-甲基”组合设计的理论依据"],
+    drugs:[
+     {n:"可的松",en:"Cortisone",s:"CC12CC(=O)C3C(C1CCC2(O)C(=O)CO)CCC4=CC(=O)CCC34C",imp:0,p:["C11酮基的糖皮质激素前体药，须经肝脏11β-羟基类固醇脱氢酶还原为氢化可的松才发挥活性，肝功能不全患者疗效不可靠"],meta:"肝脏还原为氢化可的松后再代谢，与葡糖苷酸结合经肾排出。"},
+     {n:"氢化可的松",en:"Hydrocortisone",s:"CC12CC(O)C3C(C1CCC2(O)C(=O)CO)CCC4=CC(=O)CCC34C",imp:1,p:["天然糖皮质激素(皮质醇)，直接具有活性(无需肝脏活化)，临床用于肾上腺皮质功能不全替代治疗及多种炎症性/过敏性疾病"],meta:"肝脏氧化还原代谢为多种代谢物，与葡糖苷酸/硫酸结合后经肾排出。"}
+    ]},
+   {name:"盐皮质激素——11-去氧皮质酮及醛固酮",core:"",coreSmiles:"CC12CCC3C(C1CCC2C(=O)CO)CCC4=CC(=O)CCC34C",
+    sar:["11-去氧皮质酮(DOC)缺失C11羟基(亦无C17羟基)，糖皮质激素活性很弱而盐皮质激素(保钠排钾)活性突出，是阐明C11/C17羟基对糖皮质/盐皮质活性分野的经典对比分子","醛固酮为体内最强的盐皮质激素，其C18位由通常的角甲基替换为醛基，并与C11β-羟基形成环状半缩醇结构(本卡为教学简化绘制其开链醛式)，由肾上腺球状带分泌，受肾素-血管紧张素系统调控，促进远曲小管/集合管Na⁺重吸收及K⁺/H⁺排出——与第十二章盐皮质激素受体拮抗剂(螺内酯/依普利酮)的作用靶点正是醛固酮受体，可前后呼应记忆"],
+    drugs:[
+     {n:"11-去氧皮质酮",en:"Deoxycorticosterone",s:"CC12CCC3C(C1CCC2C(=O)CO)CCC4=CC(=O)CCC34C",imp:0,p:["缺失C11/C17羟基，糖皮质激素活性弱而盐皮质激素活性突出，曾用于慢性肾上腺皮质功能减退症的补充治疗，现已少用"],meta:"肝脏代谢后与葡糖苷酸结合经肾排出。"},
+     {n:"醛固酮",en:"Aldosterone",s:"CC12CC(O)C3C(C1CCC2C(=O)CO)CCC4=CC(=O)CCC34C=O",imp:1,p:["体内最强的天然盐皮质激素，C18为醛基(可与C11β-OH形成环状半缩醇)，由球状带分泌、受肾素-血管紧张素-醛固酮系统调控，原发性醛固酮增多症患者水平异常升高，是螺内酯/依普利酮(第十二章)的天然拮抗靶点配体"],meta:"肝脏代谢为四氢醛固酮葡糖苷酸结合物经肾排出，血浆半衰期很短(约20分钟)。"}
+    ]},
+   {name:"高效糖皮质激素衍生物——地塞米松及曲安奈德",core:"",coreSmiles:"",
+    sar:["地塞米松在氢化可的松母核基础上同时引入C1,2位双键、C9α-氟及C16α-甲基：C1,2双键及C9-氟大幅增强抗炎活性，C16-甲基则抵消C9-氟引起的钠潴留增加，三处修饰协同设计使其抗炎活性约为氢化可的松的25-30倍而几乎无盐皮质激素样钠潴留活性——这是“氟代+甲基化”组合策略对抗活性与不良反应分离设计的经典范例","曲安奈德(曲安西龙的丙酮缩合物)、醋酸氟氢可的松等其他高效/长效糖皮质激素均遵循表13-9同样的取代基效应规律，因这些药物氟代位置、缩酮/缩醛环等修饰细节多样、结构复杂，无网络核实，本卡仅文字记忆，不画具体结构，重点掌握表13-9总结的各取代位点对活性影响的规律即可"],drugs:[]}
+  ]}
+];
+
+const DATA14=[
+ {id:"vitaminA",ic:"👁️",name:"维生素A类",desc:"脂溶性维生素，A环为β-异戊烯醇环(三甲基环己烯)，经聚异戊烯链连接末端含氧官能团(醇/醛/酸)，末端官能团的氧化态决定其生理功能侧重。",
+  classes:[
+   {name:"维生素A母核——视黄醇(retinol)及其氧化态衍生物",core:"维生素A母核：β-异戊烯醇环+四个异戊二烯单位构成的共轭多烯侧链，末端C15位为羟基(醇)/醛基(醛)/羧基(酸)，氧化态不同则生理功能侧重不同",coreSmiles:"CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CCO)C)C",
+    sar:["维生素A1(视黄醇,retinol)即通常所称维生素A，环上为单个双键；维生素A2(脱氢视黄醇,dehydroretinol)环上多一个双键，活性约为A1的40%，两者均存在于动物组织(A2主要存在于淡水鱼)","末端C15位羟基(醇)、醛基(醛,retinal)、羧基(酸,retinoic acid)三种氧化态由醇脱氢酶/醛脱氢酶依次氧化生成，分别对应不同生理功能：视黄醇及视黄酸维持上皮组织正常分化(缺乏致夜盲症及上皮干燥角化)，视黄醛是视觉感光色素(11-顺视黄醛与视蛋白结合形成视紫红质)的关键活性形式，视黄酸具有调节基因表达(经RAR/RXR核受体)的作用但本身不能在体内转化为视黄醇/视黄醛(不可逆氧化)——三者功能不能相互替代是易混淆考点","维生素A棕榈酸酯（视黄醇棕榈酸酯）为羟基长链脂肪酸酯，是体内及制剂中维生素A的主要储存/转运形式，口服后经肠道酯酶水解为游离视黄醇再吸收"],
+    drugs:[
+     {n:"维生素A(视黄醇)",en:"Retinol(Vitamin A1)",s:"CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CCO)C)C",imp:1,p:["维持暗视觉(经氧化为视黄醛参与视紫红质合成)及上皮组织正常分化，缺乏致夜盲症、干眼症及皮肤角化；过量(尤其孕期)有致畸性及肝毒性风险，需警惕补充过量"],meta:"经醇脱氢酶氧化为视黄醛、再经醛脱氢酶不可逆氧化为视黄酸；亦可与棕榈酸等长链脂肪酸成酯储存于肝脏，经葡糖苷酸结合后随胆汁/尿排出。"},
+     {n:"维生素A醛(视黄醛)",en:"Retinal",s:"CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC=O)C)C",imp:1,p:["11-顺视黄醛与视蛋白(opsin)结合形成视紫红质，是暗视觉感光的关键活性形式，光照下异构为反式并与视蛋白解离触发神经冲动(漂白反应)"],meta:"可由视黄醇氧化生成，亦可被进一步不可逆氧化为视黄酸；体内存在视黄醛异构酶催化顺/反式互变以维持视觉循环。"},
+     {n:"维生素A酸(全反式视黄酸)",en:"Tretinoin(Retinoic acid)",s:"CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC(=O)O)C)C",imp:1,p:["经RAR/RXR核受体调节基因转录，促进上皮细胞正常分化，外用治疗痤疮/银屑病，口服(全反式或13-顺式异构体)用于急性早幼粒细胞白血病及重度痤疮；致畸性强，孕妇禁用"],meta:"不能在体内还原为视黄醇或视黄醛(末端氧化不可逆)，经细胞色素P450(CYP26)进一步羟化代谢失活后随胆汁排出。"}
+    ]}
+  ]},
+ {id:"vitaminD",ic:"☀️",name:"维生素D类",desc:"9,10-开环甾体(secosteroid)，B环断裂后形成三烯共轭体系，须经肝脏C25位及肾脏C1α位连续两步羟化才能转化为活性形式钙三醇，本节因开环甾体三烯连接关系复杂、无网络核实，仅文字记忆不画结构。",
+  classes:[
+   {name:"维生素D2(麦角钙化醇)及D3(胆钙化醇)",core:"",coreSmiles:"",
+    sar:["维生素D3(胆钙化醇,cholecalciferol)由皮肤7-脱氢胆固醇经紫外线照射开环异构化生成；维生素D2(麦角钙化醇,ergocalciferol)由植物来源的麦角固醇经同样光化学反应生成，两者侧链结构略有差异(D2侧链C22-23为双键且C24多一甲基)，活性相近","维生素D2/D3本身均为前体药，须经肝脏25-羟化酶羟化为25-羟基维生素D(为血液中维生素D的主要储存/检测形式)，再经肾脏1α-羟化酶进一步羟化为1,25-二羟基维生素D(钙三醇,calcitriol)才具有完整的促钙吸收活性——“肝25-羟化+肾1α-羟化”两步活化是本节最核心考点","钙三醇(活性形式)直接作用于肠道、骨及肾脏的维生素D受体(VDR)促进Ca²⁺吸收及骨钙动员，临床用于肾性骨病、甲状旁腺功能减退及骨质疏松；阿法骨化醇(1α-羟基维生素D3)仅需肝脏25-羟化即可活化，绕过肾脏羟化步骤，特别适用于肾功能不全患者"]
+   ,drugs:[]}
+  ]},
+ {id:"vitaminE",ic:"🌾",name:"维生素E类",desc:"苯并二氢吡喃(色满/chroman)环与饱和聚异戊烯尾链构成的生育酚(tocopherol)类抗氧化维生素，环上甲基取代数目及位置决定α/β/γ/δ四种亚型及其活性强弱。",
+  classes:[
+   {name:"维生素E母核——α-生育酚(α-tocopherol)及其酯",core:"色满(chroman)环2位为季碳(连接饱和C16植基尾链)，环上6位酚羟基为还原性抗氧化活性基团，5/7/8位甲基取代数目决定亚型(α=三甲基齐全，活性最强)",coreSmiles:"CC1=C(C)C2=C(C(=C1O)C)CCC(C)(CCCC(C)CCCC(C)CCCC(C)C)O2",
+    sar:["天然维生素E共8种(α/β/γ/δ生育酚+α/β/γ/δ生育三烯酚)，色满环5,7,8位甲基取代齐全者为α型、活性最强(占人体血浆维生素E的90%以上)，取代基越少活性越低(δ型最低)，是结构-活性最直接的对应关系考点","C6位酚羟基是发挥抗氧化(清除自由基)活性的关键基团，遇光、热、碱及重金属离子易被氧化为α-生育醌；故药用制剂常将酚羟基制成醋酸酯(维生素E醋酸酯)以提高化学稳定性，口服后经肠道酯酶水解释放出有活性的游离酚羟基形式再吸收——与雌激素/睾酮“成酯掩蔽活性羟基以提高稳定性、体内水解复原活性”的策略同属一类设计思路","维生素E为体内最重要的脂溶性抗氧化剂，保护细胞膜多不饱和脂肪酸及红细胞免受氧化损伤，缺乏可致溶血性贫血及神经肌肉病变，临床还用于先兆流产及更年期综合征辅助治疗"],
+    drugs:[
+     {n:"维生素E(α-生育酚)",en:"α-Tocopherol",s:"CC1=C(C)C2=C(C(=C1O)C)CCC(C)(CCCC(C)CCCC(C)CCCC(C)C)O2",imp:1,p:["天然维生素E活性最强亚型，色满环C6酚羟基为抗氧化活性基团，遇光/热/氧化剂不稳定，需避光密闭保存"],meta:"酚羟基易被氧化为α-生育醌；体内代谢经肝脏ω-氧化及β-氧化生成水溶性的Simon代谢物(α-生育酸内酯等)随尿排出。"},
+     {n:"维生素E醋酸酯",en:"Tocopherol acetate(Vitamin E acetate)",s:"CC1=C(C)C2=C(C(=C1OC(=O)C)C)CCC(C)(CCCC(C)CCCC(C)CCCC(C)C)O2",imp:1,p:["酚羟基醋酸酯化，化学性质远比游离酚羟基稳定(不易被光/热/氧化剂破坏)，是制剂中最常用的维生素E形式，口服后经肠道酯酶水解释放出有活性的α-生育酚"],meta:"经酯酶水解为α-生育酚后按其途径代谢，水解是其发挥抗氧化活性的前提（本身游离酯不具抗氧化活性）。"}
+    ]}
+  ]},
+ {id:"vitaminK",ic:"🩹",name:"维生素K类",desc:"2-甲基-1,4-萘醌母核，3位侧链长度/饱和度决定天然(K1/K2，长链脂溶性)与合成(K3/K4，短链水溶性)亚型；核心功能为γ-羧化谷氨酸残基、参与凝血因子合成。",
+  classes:[
+   {name:"甲萘醌(维生素K3)——水溶性合成代表",core:"2-甲基-1,4-萘醌母核：萘环并1,4-二酮，2位甲基取代，3位无侧链(对比K1/K2的长侧链)，是水溶性合成代表",coreSmiles:"O=C1C(C)=CC(=O)c2ccccc12",
+    sar:["维生素K1(叶绿醌,phylloquinone)存在于绿色植物，3位连接含1个双键的植基(phytyl)长侧链；维生素K2(甲基萘醌类,menaquinone)由肠道细菌合成，3位为含多个双键的聚异戊烯长侧链(链长不同分MK-4至MK-13等多个亚型)；两者均脂溶性、需借助胆汁乳化吸收","维生素K3(甲萘醌,menadione)为不含侧链的合成代表，水溶性、可口服或注射，体内可被烷基化转化为有完整活性的甲基萘醌类(K2)发挥作用，但因有潜在溶血及肝毒性风险，新生儿慎用","维生素K4(甲萘氢醌二乙酸酯)为甲萘醌的氢醌型二乙酸酯衍生物，水溶性更好、毒性更低，口服后水解、氧化转化为甲萘醌发挥活性，临床作为K3的替代品","维生素K类的共同核心机制：作为γ-谷氨酰羧化酶的辅酶，催化凝血因子Ⅱ/Ⅶ/Ⅸ/Ⅹ及蛋白C/S前体中谷氨酸残基γ-羧化为γ-羧基谷氨酸(Gla)，使其能结合Ca²⁺并附着于磷脂膜表面，是其促凝血活性的分子基础；该羧化反应伴随维生素K氢醌氧化为2,3-环氧化物，须经维生素K环氧化物还原酶(VKOR)还原再生——华法林(第六章抗血栓药)正是通过抑制VKOR阻断维生素K再生循环而发挥抗凝作用，两章可前后呼应记忆"],
+    drugs:[
+     {n:"维生素K3(甲萘醌)",en:"Menadione(Vitamin K3)",s:"O=C1C(C)=CC(=O)c2ccccc12",imp:1,p:["不含侧链的水溶性合成维生素K，体内烷基化转化为甲基萘醌类发挥促凝血活性，用于维生素K缺乏所致出血及华法林过量的拮抗，但起效较维生素K1慢"],meta:"经醌还原后烷基化生成有活性的长链甲基萘醌型，亦可与葡糖苷酸/硫酸结合代谢后经尿排出；大剂量有致新生儿溶血性贫血及高胆红素血症风险。"}
+    ]}
+  ]},
+ {id:"vitaminB",ic:"🍞",name:"维生素B类",desc:"水溶性维生素，结构差异大(含氮杂环为主)，多作为辅酶/辅酶前体参与糖、脂肪、蛋白质代谢的关键酶反应，B9(叶酸)及B12(钴胺素)因稠环/大环结构复杂，无网络核实仅文字记忆。",
+  classes:[
+   {name:"维生素B1(硫胺,thiamine)",core:"",coreSmiles:"CC1=C(CCO)SC=[N+]1CC1=CN=C(C)N=C1N",
+    sar:["硫胺由嘧啶环与噻唑环通过亚甲基桥连接而成，噻唑环为带正电的季氮盐(硫胺盐)结构；体内经硫胺素焦磷酸激酶磷酸化为活性辅酶形式焦磷酸硫胺素(TPP)，是丙酮酸脱氢酶、α-酮戊二酸脱氢酶等氧化脱羧酶的辅酶，缺乏致脚气病及Wernicke脑病(神经系统对糖代谢障碍最敏感)"],
+    drugs:[
+     {n:"维生素B1(硫胺)",en:"Thiamine(Vitamin B1)",s:"CC1=C(CCO)SC=[N+]1CC1=CN=C(C)N=C1N",imp:1,p:["体内活化为焦磷酸硫胺素(TPP)，作为脱羧酶/转酮醇酶辅酶参与糖代谢，缺乏致脚气病(湿性/干性)及Wernicke-Korsakoff综合征，临床盐酸盐及硝酸盐制剂均常用"],meta:"经硫胺素焦磷酸激酶磷酸化为活性辅酶TPP；过量水溶性维生素经尿直接排出，体内储存量很少需持续补充。"}
+    ]},
+   {name:"维生素B2(核黄素,riboflavin)",core:"",coreSmiles:"CC1=CC2=C(C=C1C)N(CC(O)C(O)C(O)CO)C3=NC(=O)NC(=O)C3=N2",
+    sar:["核黄素为三环异咯嗪(isoalloxazine)环连接核糖醇侧链构成，黄色结晶，遇光易分解(碱性条件下更快)，故制剂需避光保存","体内经黄素激酶/FAD合成酶依次磷酸化、腺苷化为活性辅酶黄素单核苷酸(FMN)及黄素腺苷二核苷酸(FAD)，是体内众多氧化还原酶(琥珀酸脱氢酶等呼吸链酶)的辅酶，缺乏致口角炎、舌炎及脂溢性皮炎"],
+    drugs:[
+     {n:"维生素B2(核黄素)",en:"Riboflavin(Vitamin B2)",s:"CC1=CC2=C(C=C1C)N(CC(O)C(O)C(O)CO)C3=NC(=O)NC(=O)C3=N2",imp:1,p:["体内转化为FMN/FAD作为呼吸链氧化还原辅酶，遇光极易分解失活，制剂及输液均需避光，缺乏致口角炎/唇炎/舌炎"],meta:"经黄素激酶磷酸化为FMN，再经FAD合成酶腺苷化为FAD；尿液呈黄色是大剂量补充后的正常现象(核黄素本身随尿排出致尿色加深)。"}
+    ]},
+   {name:"维生素PP(烟酸及烟酰胺)",core:"",coreSmiles:"OC(=O)c1cccnc1",
+    sar:["烟酸(尼克酸)及其酰胺烟酰胺(尼克酰胺)统称维生素PP，体内可相互转化，并作为辅酶NAD⁺/NADP⁺的合成前体，广泛参与糖、脂肪、蛋白质代谢及DNA修复相关的氧化还原反应","缺乏致癞皮病(糙皮病，皮炎+腹泻+痴呆三联征)；烟酸大剂量还可降低血浆甘油三酯及LDL-C、升高HDL-C(机制为抑制脂肪组织激素敏感性脂肪酶)，但大剂量易致颜面潮红(前列腺素介导的血管扩张)及肝毒性，烟酰胺无此降脂作用及潮红反应"],
+    drugs:[
+     {n:"烟酸",en:"Nicotinic acid(Niacin)",s:"OC(=O)c1cccnc1",imp:1,p:["体内转化为NAD⁺/NADP⁺辅酶前体，大剂量(远超维生素补充剂量)可调节血脂(降TG/LDL-C，升HDL-C)，但常致颜面潮红、瘙痒及肝功能异常，需缓释制剂或联合阿司匹林预处理减轻潮红反应"],meta:"经核糖化、腺苷化等多步反应转化为NAD⁺，过量经甲基化代谢为N-甲基烟酸胺随尿排出。"},
+     {n:"烟酰胺",en:"Nicotinamide(Niacinamide)",s:"NC(=O)c1cccnc1",imp:0,p:["烟酸的酰胺形式，同样转化为NAD⁺/NADP⁺辅酶，但无烟酸的降血脂作用及颜面潮红不良反应，常作为复合维生素制剂中的首选形式"],meta:"代谢途径与烟酸类似，经甲基化等代谢后随尿排出。"}
+    ]},
+   {name:"维生素B6(吡哆醇/吡哆醛/吡哆胺)",core:"",coreSmiles:"Cc1ncc(CO)c(CO)c1O",
+    sar:["维生素B6包括吡哆醇(醇)、吡哆醛(醛)、吡哆胺(胺)三种同分异构体，体内可相互转化，均经磷酸化为活性辅酶磷酸吡哆醛(PLP)，是氨基酸转氨酶、脱羧酶等众多氨基酸代谢酶的辅酶","缺乏可致周围神经炎及脂溢性皮炎；异烟肼(第十一章抗结核药)可与磷酸吡哆醛结合形成腙类物从而拮抗其辅酶活性，长期应用异烟肼需常规补充维生素B6预防周围神经炎——两章可前后呼应记忆"],
+    drugs:[
+     {n:"维生素B6(吡哆醇)",en:"Pyridoxine(Vitamin B6)",s:"Cc1ncc(CO)c(CO)c1O",imp:1,p:["体内磷酸化、氧化为活性辅酶磷酸吡哆醛(PLP)，参与氨基酸转氨/脱羧代谢，临床用于妊娠呕吐及异烟肼引起的周围神经炎预防"],meta:"经吡哆醇激酶磷酸化、再经醛氧化酶氧化为磷酸吡哆醛；与异烟肼合用时可形成腙类复合物而被消耗，故合用需加量补充。"}
+    ]},
+   {name:"维生素B7(生物素,biotin)",core:"",coreSmiles:"C1C2C(C(S1)CCCCC(=O)O)NC(=O)N2",
+    sar:["生物素由噻吩环与脲基环并合的双环系统(四氢呋喃噻吩并咪唑酮)构成，侧链为戊酸，是体内羧化酶(丙酮酸羧化酶、乙酰辅酶A羧化酶等)的辅酶，通过其脲基环上的N原子携带活化CO2参与羧化反应","生鸡蛋白中的卵白素(avidin)可与生物素强力结合(亲和力极高、几乎不可逆)而阻止其吸收，长期大量食用生鸡蛋白可致生物素缺乏(蛋白质来源食物加热可破坏卵白素的此种结合活性)"],
+    drugs:[
+     {n:"维生素B7(生物素)",en:"Biotin(Vitamin B7/H)",s:"C1C2C(C(S1)CCCCC(=O)O)NC(=O)N2",imp:0,p:["作为羧化酶辅酶参与脂肪酸合成及糖代谢中的羧化反应，肠道细菌可合成，缺乏少见，长期大量食用生鸡蛋白可致缺乏(脱发、皮炎)"],meta:"与羧化酶蛋白共价结合发挥辅酶作用，代谢产物经尿排出；卵白素(avidin)经加热变性后失去对生物素的结合能力。"}
+    ]},
+   {name:"维生素B9(叶酸)及维生素B12(钴胺素)",core:"",coreSmiles:"",
+    sar:["叶酸(folic acid)由蝶啶环、对氨基苯甲酸(PABA)及谷氨酸三部分构成(蝶酰谷氨酸)，体内经二氢叶酸还原酶(DHFR)还原为四氢叶酸，作为一碳单位(甲基/甲烯基/甲炔基)转移的辅酶，参与嘌呤、胸苷酸及甲硫氨酸合成；缺乏致巨幼细胞贫血及神经管畸形(孕早期需常规补充)——甲氨蝶呤(第九章抗肿瘤药)正是通过竭争性抑制DHFR阻断叶酸活化而发挥抗肿瘤/抗炎作用，两章呼应记忆","维生素B12(钴胺素,cobalamin)结构核心为含钴离子的咕啉(corrin)大环(与血红素的卓啉环类似但少一个亚甲基桥)，是体内唯一含金属钴的维生素；其辅酶形式甲基钴胺素及5'-脱氧腺苷钴胺素分别参与甲硫氨酸合成酶及甲基丙二酰辅酶A变位酶催化的反应，缺乏致恶性贫血(常因内因子缺乏致吸收障碍)及不可逆的神经系统损害(亚急性联合变性)","叶酸与维生素B12缺乏均可致巨幼细胞贫血，但单纯补充叶酸可掩盖B12缺乏的贫血表现而神经损害仍进展，临床鉴别及联合用药是易错考点；二者结构均为稠环/大环复杂体系，无网络核实，本卡仅文字记忆，不画具体结构"],drugs:[]}
+  ]},
+ {id:"vitaminC",ic:"🍊",name:"维生素C类",desc:"L-苏阿糖型己酮糖酸内酯，C2-C3位烯二醇结构为强还原性(抗氧化)活性基团，易被可逆氧化为脱氢抗坏血酸。",
+  classes:[
+   {name:"维生素C母核——抗坏血酸(ascorbic acid)及其氧化型",core:"五元γ-内酯环，C2-C3位为烯二醇结构(强还原性基团)，C5位连接含两个羟基的二碳侧链",coreSmiles:"OC1=C(O)C(=O)OC1C(O)CO",
+    sar:["抗坏血酸C2-C3位烯二醇结构是其强还原性(抗氧化)活性的分子基础，可逆性失去2个电子及2个H⁺被氧化为脱氢抗坏血酸(仍保留生理活性，可被谷胱甘肽等还原剂还原复原)，是体内重要的水溶性抗氧化剂及多种羟化酶(胶原合成中的脱氢酶)的辅助因子","维生素C促进胶原蛋白合成中脯氨酸/赖氨酸残基的羟化(羟化酶需Fe²⁺及维生素C维持还原态)，缺乏致坏血病(牙龈出血、伤口不愈、毛细血管脆性增加)；还可促进肠道Fe³⁺还原为Fe²⁺而增强铁吸收，与铁剂同服可提高生物利用度","维生素C水溶液在中性/碱性条件下及金属离子(Cu²⁺/Fe³⁺)存在下易被空气中氧气氧化分解(经脱氢抗坏血酸进一步水解为草酸及苏阿糖酸而失去活性)，制剂需控制pH偏酸性、避光、避免接触金属离子并添加依地酸盐等金属离子螯合剂以提高稳定性"],
+    drugs:[
+     {n:"维生素C(抗坏血酸)",en:"Ascorbic acid(Vitamin C)",s:"OC1=C(O)C(=O)OC1C(O)CO",imp:1,p:["强还原性水溶性维生素，促进胶原合成及肠道铁吸收，为重要抗氧化剂，缺乏致坏血病；制剂需注意避光、防氧化、控制pH及避免接触金属离子催化氧化"],meta:"可逆氧化为脱氢抗坏血酸(仍有活性)，脱氢抗坏血酸进一步不可逆水解为2,3-二酮古洛糖酸，再分解为草酸及L-苏阿糖酸随尿排出。"},
+     {n:"脱氢抗坏血酸",en:"Dehydroascorbic acid",s:"O=C1OC(C(O)CO)C(=O)C1=O",imp:0,p:["抗坏血酸可逆氧化产物(C2-C3位烯二醇氧化为邻二酮)，体内可被还原型谷胱甘肽等还原剂还原复原为抗坏血酸，仍具部分生理活性，是判断维生素C制剂氧化变质程度的指标性产物"],meta:"可被谷胱甘肽/硫醇类还原剂还原为抗坏血酸；若进一步不可逆水解则生成2,3-二酮古洛糖酸而完全失去活性。"}
+    ]}
+  ]}
+];
+
+const CHAPTERS=[
+  // pdf = 该章学习卡 PDF 路径；新章把对应 PDF 路径填上即可（没有就 null，不显示按钮）
+  {no:"第四章",name:"中枢神经系统药物",diseases:DATA,  pdf:"chapters/第04章-中枢神经系统药物.pdf"},
+  {no:"第五章",name:"外周神经系统药物",diseases:DATA5, pdf:"chapters/第05章-外周神经系统药物.pdf"},
+  {no:"第六章",name:"循环系统药物",  diseases:DATA6, pdf:"chapters/第06章-循环系统药物.pdf"},
+  {no:"第七章",name:"消化系统药物",  diseases:DATA7, pdf:"chapters/第07章-消化系统药物.pdf"},
+  {no:"第八章",name:"解热镇痛药、非甾体抗炎药及抗痛风药",diseases:DATA8, pdf:"chapters/第08章-解热镇痛非甾体抗炎抗痛风药.pdf"},
+  {no:"第九章",name:"抗肿瘤药",diseases:DATA9, pdf:"chapters/第09章-抗肿瘤药.pdf"},
+  {no:"第十章",name:"抗生素",diseases:DATA10, pdf:"chapters/第10章-抗生素.pdf"},
+  {no:"第十一章",name:"合成抗菌药及其他抗感染药",diseases:DATA11, pdf:"chapters/第11章-合成抗菌药及其他抗感染药.pdf"},
+  {no:"第十二章",name:"降血糖药、骨质疏松症治疗药物及利尿药",diseases:DATA12, pdf:"chapters/第12章-降血糖药骨质疏松症治疗药物及利尿药.pdf"},
+  {no:"第十三章",name:"激素类药物",diseases:DATA13, pdf:"chapters/第13章-激素类药物.pdf"},
+  {no:"第十四章",name:"维生素",diseases:DATA14, pdf:"chapters/第14章-维生素.pdf"}
+];
+let state={ch:null,d:null,c:null,drug:null};
+const $=id=>document.getElementById(id);
+
+function drawMolInto(div,smi,w,h){
+  if(!window.RDKit){ div.innerHTML='<span class="hint">加载渲染引擎…</span>'; setTimeout(function(){drawMolInto(div,smi,w,h);},250); return; }
+  try{
+    var m=window.RDKit.get_mol(smi);
+    div.innerHTML=m.get_svg_with_highlights(JSON.stringify({width:w,height:h,kekulize:true}));
+    m.delete();
+  }catch(e){ div.innerHTML='<span class="err">结构渲染失败</span>'; console.error("draw fail:",smi,e); }
+}
+
+function renderCrumb(){
+  let h='<a onclick="go()">全部章节</a>';
+  if(state.ch!=null){ var ch=CHAPTERS[state.ch];
+    h+='<span class="sep">/</span><a onclick="go('+state.ch+')">'+ch.no+'·'+ch.name+'</a>';
+    if(state.d!=null){ h+='<span class="sep">/</span><a onclick="go('+state.ch+','+state.d+')">'+ch.diseases[state.d].name+'</a>'; }
+    if(state.c!=null){ h+='<span class="sep">/</span>'+ch.diseases[state.d].classes[state.c].name; }
+  }
+  $('crumb').innerHTML=h;
+}
+function go(ch,d,c){
+  state.ch=(ch==null?null:ch); state.d=(d==null?null:d); state.c=(c==null?null:c); state.drug=null; renderCrumb();
+  if(state.ch==null) return viewChapters();
+  if(state.d==null) return viewDiseases();
+  if(state.c==null) return viewClasses();
+  viewDetail();
+}
+function viewChapters(){
+  $('app').innerHTML='<div class="sectit">选择章节</div><div class="grid">'+
+    CHAPTERS.map((c,i)=>'<div class="card" onclick="go('+i+')"><div class="ic">📘</div><div class="t">'+c.no+'</div><div class="d">'+c.name+'</div></div>').join('')+'</div>';
+}
+function viewDiseases(){
+  var ch=CHAPTERS[state.ch];
+  $('app').innerHTML='<div class="back" onclick="go()">← 返回章节</div>'+
+    (ch.pdf?'<a class="pptlink" href="'+ch.pdf+'" target="_blank">📄 本章学习卡 PDF（点击打开）</a>':'')+
+    '<div class="sectit">'+ch.no+'·'+ch.name+' — 第一步：选择疾病 / 适应症</div><div class="grid">'+
+    ch.diseases.map((x,i)=>'<div class="card" onclick="go('+state.ch+','+i+')"><div class="ic">'+x.ic+'</div><div class="t">'+x.name+'</div><div class="d">'+x.desc+'</div></div>').join('')+'</div>';
+}
+function viewClasses(){
+  var ch=CHAPTERS[state.ch], dz=ch.diseases[state.d];
+  $('app').innerHTML='<div class="back" onclick="go('+state.ch+')">← 返回疾病列表</div>'+
+    '<div class="sectit">第二步：选择「'+dz.name+'」的治疗药物类型</div><div class="grid">'+
+    dz.classes.map((c,i)=>'<div class="card" onclick="go('+state.ch+','+state.d+','+i+')"><div class="t">'+c.name+'</div><div class="d">母核：'+c.core+'</div></div>').join('')+'</div>';
+}
+function viewDetail(){
+  var c=CHAPTERS[state.ch].diseases[state.d].classes[state.c];
+  $('app').innerHTML='<div class="back" onclick="go('+state.ch+','+state.d+')">← 返回药物类型</div><div class="detail">'+
+    '<div class="panel"><span class="label">基本母核（数字＝原子在母核上的位置编号）</span><h3>'+c.core+'</h3>'+
+      '<div class="molbox" id="coreBox"></div>'+
+      '<p class="poshint">如 C:5 表示第 5 位碳、N:1 表示第 1 位氮，对照下面构效关系看。</p>'+
+      '<span class="label">构效关系 (SAR)</span><ul class="sar">'+c.sar.map(s=>'<li>'+s+'</li>').join('')+'</ul></div>'+
+    '<div class="panel"><span class="label">代表药物（<span style="color:var(--core-tx)">红色=重点药</span>，点击查看）</span>'+
+      '<div class="drugbtns" id="dbtns">'+c.drugs.map((d,i)=>'<button class="dbtn'+(d.imp?' imp':'')+'" onclick="pickDrug('+i+')">'+d.n+'</button>').join('')+'</div>'+
+      '<div id="drugView"><p class="hint">↑ 点上面任意一个代表药查看结构、考点与代谢</p></div></div>'+
+    '</div>';
+  drawMolInto($('coreBox'),c.coreSmiles,330,220);
+}
+function pickDrug(i){
+  state.drug=i;
+  var c=CHAPTERS[state.ch].diseases[state.d].classes[state.c], d=c.drugs[i];
+  document.querySelectorAll('#dbtns .dbtn').forEach((b,j)=>b.classList.toggle('active',j===i));
+  $('drugView').innerHTML='<h3 class="drugtitle'+(d.imp?' imp':'')+'" style="margin:6px 0 0">'+d.n+(d.imp?' <span style="font-size:12px">★重点</span>':'')+'</h3>'+
+    '<div class="en">'+d.en+'</div>'+
+    '<div class="molbox" id="drugBox"></div>'+
+    '<span class="label">考点</span><ul class="points">'+d.p.map(p=>'<li>'+p+'</li>').join('')+'</ul>'+
+    (d.meta?'<div class="meta"><div class="mt">代谢过程</div><div class="mc">'+d.meta+'</div></div>':'');
+  drawMolInto($('drugBox'),d.s,330,220);
+}
+function fromHash(){
+  var p=(location.hash||'').replace('#','').split('-').map(function(x){return x===''?null:parseInt(x,10);});
+  if(p[0]==null||isNaN(p[0])){ go(); return; }
+  go(p[0], (p[1]==null||isNaN(p[1]))?undefined:p[1], (p[2]==null||isNaN(p[2]))?undefined:p[2]);
+  if(p.length>3 && p[3]!=null && !isNaN(p[3])) pickDrug(p[3]);
+}
+window.addEventListener('hashchange',fromHash);
+window.CHAPTERS=CHAPTERS; window.DATA=DATA;
+
+// 界面立即渲染，与 RDKit 加载完全解耦（RDKit 脚本 async，慢也不挡界面）
+fromHash();
+(function initRD(tries){
+  if(window.initRDKitModule){
+    window.initRDKitModule().then(function(rk){ window.RDKit=rk; })
+      .catch(function(e){ console.error('RDKit init fail',e); });
+  } else if((tries||0)<150){
+    setTimeout(function(){ initRD((tries||0)+1); },200);
+  } else {
+    console.error('RDKit 脚本超时未加载（可能无网络）。界面与考点正常，结构式暂不可用。');
+  }
+})(0);
+</script>
+</body>
+</html>

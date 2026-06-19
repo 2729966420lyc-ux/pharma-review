@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第六章 循环系统药物 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第六章 · 循环系统药物</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Circulatory System Drugs</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材九节，主线＝高血压/心绞痛/心律失常/心衰/血脂/血栓五大临床问题对应的药物类别）：
+  <ol>
+    <li>第一节 <b>β受体阻断剂</b>——芳氧丙醇胺类构效关系</li>
+    <li>第二节 <b>钙通道阻滞剂</b>——1,4-二氢吡啶类 + 非二氢吡啶类</li>
+    <li>第三节 <b>钠/钾通道阻滞剂</b>（抗心律失常药）——Ⅰ类/Ⅲ类</li>
+    <li>第四节 <b>ACEI / ARB</b>——血管紧张素转换酶抑制剂及Ⅱ受体阻滞剂</li>
+    <li>第五节 <b>抗心绞痛药</b>——硝酸酯类（NO 供体）</li>
+    <li>第六节 <b>强心药</b>——强心苷类</li>
+    <li>第七节 <b>调血脂药</b>——他汀类 + 贝特类</li>
+    <li>第八节 <b>抗血栓药</b>——抗血小板药 + 抗凝血药</li>
+    <li>第九节 <b>其他循环系统药物</b>——血管活性药、交感神经末梢药</li>
+  </ol>
+  <span class="note">⚠ 全章最易混的两组：①<b>二氢吡啶类</b>（血管选择性，几乎不影响心脏）与<b>非二氢吡啶类</b>（地尔硫䓬/维拉帕米，明显抑制心脏）；②<b>ACEI 致干咳</b>（缓激肽蓄积）而<b>ARB 不致干咳</b>（不影响缓激肽代谢）。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 β受体阻断剂</h2>
+<ul>
+  <li><span class="core">基本药效团：芳氧丙醇胺 ArO–CH₂CH(OH)CH₂–NHR</span>——在苯乙醇胺与芳环间插入 –OCH₂–，活性显著增强。</li>
+  <li>N 上多为<b>异丙基/叔丁基</b>（大体积取代基）。</li>
+  <li><b>芳环对位取代→β₁选择性</b>：美托洛尔、阿替洛尔；非选择性：普萘洛尔（萘环）。</li>
+  <li>用途：抗高血压、抗心绞痛（降心肌耗氧）、抗心律失常（Ⅱ类）。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">普萘洛尔</div><div class="en">Propranolol</div>
+    <div class="paper"><canvas data-smiles="CC(C)NCC(O)COc1cccc2ccccc12" width="230" height="150"></canvas></div>
+    <div class="pt">萘氧丙醇胺，非选择性 β 阻断</div></div>
+  <div class="mol"><div class="name">美托洛尔</div><div class="en">Metoprolol</div>
+    <div class="paper"><canvas data-smiles="COCCc1ccc(OCC(O)CNC(C)C)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">对位取代→β₁选择性</div></div>
+  <div class="mol"><div class="name">阿替洛尔</div><div class="en">Atenolol</div>
+    <div class="paper"><canvas data-smiles="CC(C)NCC(O)COc1ccc(CC(N)=O)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">对位酰胺，β₁选择，水溶性大不入中枢</div></div>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 钙通道阻滞剂 <span class="tag t-core">二氢吡啶环必考</span></h2>
+<h3>一、1,4-二氢吡啶类</h3>
+<ul>
+  <li><span class="core">1,4-二氢吡啶环</span>为必需药效团；<b>4位芳基</b>（邻/间位吸电子取代增效，不宜对位取代）；<b>3,5位酯基</b>不对称取代产生手性、影响血管选择性；2,6位甲基。</li>
+  <li>主要扩张<b>血管平滑肌</b>，对心脏作用弱→治疗高血压/心绞痛为主。</li>
+</ul>
+<h3>二、非二氢吡啶类</h3>
+<ul>
+  <li>苯硫氮䓬类（<b>地尔硫䓬</b>）、苯烷基胺类（<b>维拉帕米</b>），结合位点与二氢吡啶不同，对<b>心脏</b>作用更强（负性肌力/负性传导）→兼抗心律失常。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">硝苯地平</div><div class="en">Nifedipine</div>
+    <div class="paper"><canvas data-smiles="COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-]" width="230" height="150"></canvas></div>
+    <div class="pt">4-(2-硝基苯基)，短效，可反射性心动过速</div></div>
+  <div class="mol"><div class="name">氨氯地平</div><div class="en">Amlodipine</div>
+    <div class="paper"><canvas data-smiles="CCOC(=O)C1=C(COCCN)NC(C)=C(C(=O)OC)C1c1ccccc1Cl" width="230" height="150"></canvas></div>
+    <div class="pt">2位侧链带氨基（碱性）→长效平稳</div></div>
+  <div class="mol"><div class="name">地尔硫䓬</div><div class="en">Diltiazem</div>
+    <div class="paper"><canvas data-smiles="CC(=O)OC1C(c2ccc(OC)cc2)Sc2ccccc2N(CCN(C)C)C1=O" width="230" height="150"></canvas></div>
+    <div class="pt">苯硫氮䓬类，抗心绞痛/抗室上速</div></div>
+  <div class="mol"><div class="name">维拉帕米</div><div class="en">Verapamil</div>
+    <div class="paper"><canvas data-smiles="COc1ccc(CCN(C)CCCC(C#N)(C(C)C)c2ccc(OC)c(OC)c2)cc1OC" width="230" height="150"></canvas></div>
+    <div class="pt">苯烷基胺类，抗室上性心律失常</div></div>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 钠/钾通道阻滞剂（抗心律失常药）</h2>
+<ul>
+  <li><span class="core">Ⅰ类（钠通道阻滞剂）</span>：奎尼丁、<b>普鲁卡因胺</b>（普鲁卡因的酰胺类似物，更稳定，Ⅰa类）、利多卡因（Ⅰb，兼局麻）、普罗帕酮（Ⅰc）。</li>
+  <li><span class="core">Ⅲ类（钾通道阻滞剂）</span>：<b>胺碘酮</b>，阻断钾通道延长复极。含碘苯并呋喃结构，<b>脂溶性极高、半衰期极长</b>，注意甲状腺/肺/角膜毒性。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">普鲁卡因胺</div><div class="en">Procainamide</div>
+    <div class="paper"><canvas data-smiles="CCN(CC)CCNC(=O)c1ccc(N)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">普鲁卡因酰胺类似物，Ⅰa类</div></div>
+  <div class="mol"><div class="name">胺碘酮</div><div class="en">Amiodarone</div>
+    <div class="paper"><canvas data-smiles="CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1" width="230" height="150"></canvas></div>
+    <div class="pt">Ⅲ类，含碘，半衰期数十天</div></div>
+</div>
+
+<!-- ============ 第四节 ============ -->
+<h2>第四节 ACEI / ARB <span class="tag t-core">干咳对比必考</span></h2>
+<ul>
+  <li><span class="core">ACEI</span>：与 ACE 活性中心 <b>Zn²⁺</b> 结合——巯基（卡托普利）/羧基（依那普利拉）/膦酸基。多为<b>前药</b>（羧酸酯，体内水解为活性二羧酸）。因抑制缓激肽降解、缓激肽蓄积→<b>易致干咳</b>。</li>
+  <li><span class="core">ARB（沙坦类）</span>：多含<b>联苯四氮唑</b>(酸性基，模拟羧基)，直接阻断 AT₁ 受体，<b>不影响缓激肽代谢，不致干咳</b>。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">卡托普利</div><div class="en">Captopril</div>
+    <div class="paper"><canvas data-smiles="CC(CS)C(=O)N1CCCC1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">含巯基，干咳/皮疹/味觉障碍</div></div>
+  <div class="mol"><div class="name">依那普利</div><div class="en">Enalapril</div>
+    <div class="paper"><canvas data-smiles="CCOC(=O)C(CCc1ccccc1)NC(C)C(=O)N1CCCC1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">酯前药，体内水解为依那普利拉</div></div>
+  <div class="mol"><div class="name">氯沙坦</div><div class="en">Losartan</div>
+    <div class="paper"><canvas data-smiles="CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">联苯四氮唑+咪唑，AT₁拮抗，不致干咳</div></div>
+</div>
+
+<!-- ============ 第五节 ============ -->
+<h2>第五节 抗心绞痛药（硝酸酯类）</h2>
+<ul>
+  <li>体内释放 <b>NO</b> → 激活鸟苷酸环化酶 → 血管扩张。多元醇硝酸酯，<b>首过效应大</b>→舌下/贴剂给药。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">硝酸甘油</div><div class="en">Nitroglycerin</div>
+    <div class="paper"><canvas data-smiles="O=[N+]([O-])OCC(O[N+](=O)[O-])CO[N+](=O)[O-]" width="230" height="150"></canvas></div>
+    <div class="pt">丙三醇三硝酸酯，舌下含服速效</div></div>
+  <div class="mol"><div class="name">硝酸异山梨酯</div><div class="en">Isosorbide dinitrate</div>
+    <div class="paper"><canvas data-smiles="O=[N+]([O-])OC1COC2C(O[N+](=O)[O-])COC12" width="230" height="150"></canvas></div>
+    <div class="pt">二硝酸酯，作用较持久</div></div>
+</div>
+
+<!-- ============ 第六节 ============ -->
+<h2>第六节 强心药（强心苷类）</h2>
+<ul>
+  <li>结构＝<b>甾体核 + C17-α,β-不饱和内酯环 + C3-糖</b>。抑制 Na⁺/K⁺-ATP 酶→正性肌力；<b>治疗窗窄</b>，低血钾增敏易中毒。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">地高辛</div><div class="en">Digoxin（图示苷元）</div>
+    <div class="paper"><canvas data-smiles="CC12CCC(O)CC1CCC1C2C(O)CC2(C)C(C3=CC(=O)OC3)CCC12O" width="230" height="150"></canvas></div>
+    <div class="pt">治疗窗窄，需监测血药浓度</div></div>
+</div>
+
+<!-- ============ 第七节 ============ -->
+<h2>第七节 调血脂药</h2>
+<ul>
+  <li><span class="core">他汀类</span>：含 <b>3,5-二羟基戊酸（或其δ-内酯）</b>，模拟 HMG-CoA 中间体，竞争性抑制 HMG-CoA 还原酶→降 LDL。<b>洛伐他汀为内酯前药</b>，体内开环为活性 β-羟酸；<b>阿托伐他汀为全合成开环结构（非前药）</b>。</li>
+  <li><span class="key">贝特类</span>（苯氧基烷酸）激活 PPARα→降甘油三酯；其他：烟酸、依折麦布、考来烯胺。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">洛伐他汀</div><div class="en">Lovastatin</div>
+    <div class="paper"><canvas data-smiles="CCC(C)C(=O)OC1CC(C)C=C2C=CC(C)C(CCC3CC(O)CC(=O)O3)C12" width="230" height="150"></canvas></div>
+    <div class="pt">δ-内酯前药，体内开环为活性β-羟酸</div></div>
+  <div class="mol"><div class="name">阿托伐他汀</div><div class="en">Atorvastatin</div>
+    <div class="paper"><canvas data-smiles="CC(C)c1c(-c2ccc(F)cc2)c(-c2ccccc2)c(C(=O)Nc2ccccc2)n1CCC(O)CC(O)CC(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">全合成二羟酸，非前药，强效长效</div></div>
+  <div class="mol"><div class="name">非诺贝特</div><div class="en">Fenofibrate</div>
+    <div class="paper"><canvas data-smiles="CC(C)OC(=O)C(C)(C)Oc1ccc(C(=O)c2ccc(Cl)cc2)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">贝特类，主要降甘油三酯</div></div>
+</div>
+
+<!-- ============ 第八节 ============ -->
+<h2>第八节 抗血栓药</h2>
+<ul>
+  <li><span class="core">抗血小板药</span>：阿司匹林乙酰基<b>不可逆乙酰化 COX-1 Ser530</b>，阻断血栓素A₂合成；<b>氯吡格雷为前药</b>，经肝 CYP2C19 活化为含游离硫醇的活性代谢物，不可逆阻断 P2Y₁₂ 受体（<b>CYP2C19 慢代谢者疗效降低</b>，易考点）。</li>
+  <li><span class="core">抗凝血药</span>：<b>华法林</b>为香豆素类，结构与维生素K相似，竞争性抑制 VKORC1，阻断凝血因子Ⅱ/Ⅶ/Ⅸ/Ⅹ γ-羧化（起效慢、治疗窗窄，需监测INR，与 CYP2C9/VKORC1 基因多态性密切相关）；<span class="info">肝素为天然黏多糖硫酸酯（大分子），激活抗凝血酶Ⅲ间接抑酶。</span></li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">阿司匹林</div><div class="en">Aspirin</div>
+    <div class="paper"><canvas data-smiles="CC(=O)Oc1ccccc1C(=O)O" width="230" height="150"></canvas></div>
+    <div class="pt">小剂量不可逆抑制COX-1，抗血小板</div></div>
+  <div class="mol"><div class="name">氯吡格雷</div><div class="en">Clopidogrel</div>
+    <div class="paper"><canvas data-smiles="COC(=O)C(N1CCc2sccc2C1)c1ccccc1Cl" width="230" height="150"></canvas></div>
+    <div class="pt">前药，需CYP2C19活化</div></div>
+  <div class="mol"><div class="name">华法林</div><div class="en">Warfarin</div>
+    <div class="paper"><canvas data-smiles="CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O" width="230" height="150"></canvas></div>
+    <div class="pt">维生素K拮抗剂，需监测INR</div></div>
+</div>
+
+<!-- ============ 第九节 ============ -->
+<h2>第九节 其他循环系统药物</h2>
+<ul>
+  <li><span class="info">α/β受体激动剂用于血管</span>：间羟胺等直接收缩血管升压，用于休克/低血压。</li>
+  <li><span class="info">作用于血管平滑肌</span>：硝普钠（NO供体，无机配合物），静脉用于高血压急症。</li>
+  <li><span class="info">作用于交感神经末梢</span>：胍乙啶进入神经末梢耗竭去甲肾上腺素，曾用于重度高血压，现少用。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">间羟胺</div><div class="en">Metaraminol</div>
+    <div class="paper"><canvas data-smiles="CC(N)C(O)c1cccc(O)c1" width="230" height="150"></canvas></div>
+    <div class="pt">直接激动α受体，升压</div></div>
+  <div class="mol"><div class="name">胍乙啶</div><div class="en">Guanethidine</div>
+    <div class="paper"><canvas data-smiles="NC(=N)NCCN1CCCCCCC1" width="230" height="150"></canvas></div>
+    <div class="pt">耗竭交感末梢去甲肾上腺素</div></div>
+</div>
+
+<!-- ============ 考点盒 ============ -->
+<h2>易考点 · 易错点 · 难点</h2>
+
+<div class="box exam">
+  <h4>★ 易考点（最常出）</h4>
+  <ul>
+    <li>二氢吡啶钙拮抗剂构效：4位芳基取代位置、3,5位酯基不对称、2,6位甲基；与非二氢吡啶类（地尔硫䓬/维拉帕米）作用部位不同。</li>
+    <li>ACEI vs ARB：均阻断 RAAS，但 ACEI 致干咳（缓激肽蓄积）、ARB 不致干咳。</li>
+    <li>他汀类前药 vs 非前药：洛伐他汀/辛伐他汀（内酯前药）vs 阿托伐他汀（开环非前药）。</li>
+    <li>抗血小板药：阿司匹林不可逆抑制COX-1；氯吡格雷前药需CYP2C19活化，慢代谢基因型疗效降低。</li>
+    <li>胺碘酮Ⅲ类抗心律失常，含碘、半衰期极长，需关注甲状腺/肺毒性。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点（容易混）</h4>
+  <ul>
+    <li><b>β受体阻断剂选择性</b>：对位取代→β₁选择性（美托洛尔、阿替洛尔），不要与非选择性的普萘洛尔混淆。</li>
+    <li><b>强心苷正性肌力 ≠ 安全</b>：治疗窗窄，低血钾时更易中毒，别记成"安全范围大"。</li>
+    <li><b>华法林起效慢</b>（需数日体内现有凝血因子耗竭），不是即刻抗凝；维生素K丰富食物会拮抗其疗效。</li>
+    <li>地尔硫䓬/维拉帕米对心脏作用强（负性肌力/传导），而二氢吡啶类几乎不影响心脏，二者用途不同不要混。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>◆ 难点解析</h4>
+  <ul>
+    <li><b>ACEI 前药机制：</b>多数 ACEI 含羧酸酯（脂溶性大、易吸收），体内经肝酯酶水解为活性二羧酸（如依那普利→依那普利拉），提升口服生物利用度。</li>
+    <li><b>PPI 类比记忆：</b>ACEI 与 Zn²⁺结合基团（巯基/羧基/膦酸基）决定亚类与不良反应谱（巯基类卡托普利特有的味觉障碍/皮疹）。</li>
+    <li><b>药物基因组学：</b>氯吡格雷（CYP2C19）、华法林（CYP2C9/VKORC1）的基因多态性是个体化用药的经典案例，需结合基因检测调整剂量或换药。</li>
+  </ul>
+</div>
+
+<h2>自测题（15 题）</h2>
+<p class="note">建议：先盖住答案做完，再对照解析。错题回看对应小节。</p>
+<ol class="quiz">
+  <li>β受体阻断剂的基本药效团是：
+    <div class="opts"><span>A. 苯乙胺</span><span>B. 芳氧丙醇胺</span><span>C. 二氢吡啶</span><span>D. 香豆素</span></div></li>
+  <li>美托洛尔、阿替洛尔具有β₁选择性的结构原因是：
+    <div class="opts"><span>A. N上取代基小</span><span>B. 苯环对位取代</span><span>C. 含联苯四氮唑</span><span>D. 含巯基</span></div></li>
+  <li>1,4-二氢吡啶类钙拮抗剂4位芳基取代的规律是：
+    <div class="opts"><span>A. 宜对位吸电子取代</span><span>B. 邻/间位吸电子取代增效，不宜对位</span><span>C. 必须无取代</span><span>D. 必须是烷基</span></div></li>
+  <li>对心脏负性肌力/负性传导作用更强的钙通道阻滞剂是：
+    <div class="opts"><span>A. 硝苯地平</span><span>B. 氨氯地平</span><span>C. 维拉帕米</span><span>D. 尼莫地平</span></div></li>
+  <li>胺碘酮属于抗心律失常药的：
+    <div class="opts"><span>A. Ⅰ类钠通道阻滞剂</span><span>B. Ⅲ类钾通道阻滞剂</span><span>C. Ⅱ类β阻断剂</span><span>D. Ⅳ类钙拮抗剂</span></div></li>
+  <li>ACEI 类药物容易引起干咳的原因是：
+    <div class="opts"><span>A. 抑制COMT</span><span>B. 缓激肽降解受阻而蓄积</span><span>C. 阻断AT₁受体</span><span>D. 抑制COX</span></div></li>
+  <li>沙坦类（ARB）常见的共同结构特征是：
+    <div class="opts"><span>A. 巯基</span><span>B. 联苯四氮唑</span><span>C. 内酯环</span><span>D. 二氢吡啶环</span></div></li>
+  <li>硝酸甘油给药途径常选舌下含服，主要原因是：
+    <div class="opts"><span>A. 起效慢</span><span>B. 首过效应大、口服易失活</span><span>C. 不溶于水</span><span>D. 需冷藏</span></div></li>
+  <li>强心苷类的结构特征是：
+    <div class="opts"><span>A. 苯乙胺+酯基</span><span>B. 甾体核+C17不饱和内酯+C3糖</span><span>C. 二氢吡啶环</span><span>D. 香豆素环</span></div></li>
+  <li>下列属于内酯前药、体内需开环为活性β-羟酸的是：
+    <div class="opts"><span>A. 阿托伐他汀</span><span>B. 洛伐他汀</span><span>C. 非诺贝特</span><span>D. 氯沙坦</span></div></li>
+  <li>阿司匹林抗血小板作用的机制是：
+    <div class="opts"><span>A. 抑制VKORC1</span><span>B. 不可逆乙酰化COX-1，阻断血栓素A₂合成</span><span>C. 激活抗凝血酶Ⅲ</span><span>D. 阻断P2Y₁₂受体</span></div></li>
+  <li>氯吡格雷需要经哪种酶活化才能发挥抗血小板作用：
+    <div class="opts"><span>A. CYP2C19</span><span>B. CYP2D6</span><span>C. COMT</span><span>D. 胆碱酯酶</span></div></li>
+  <li>华法林的作用机制是：
+    <div class="opts"><span>A. 直接抑制凝血酶</span><span>B. 竞争性抑制维生素K还原酶VKORC1</span><span>C. 激活抗凝血酶Ⅲ</span><span>D. 抑制血小板COX-1</span></div></li>
+  <li>用于高血压急症、属NO供体的血管平滑肌松弛药是：
+    <div class="opts"><span>A. 硝普钠</span><span>B. 胺碘酮</span><span>C. 华法林</span><span>D. 间羟胺</span></div></li>
+  <li>胍乙啶降压的机制是：
+    <div class="opts"><span>A. 阻断β受体</span><span>B. 耗竭交感神经末梢去甲肾上腺素</span><span>C. 阻断钙通道</span><span>D. 抑制ACE</span></div></li>
+</ol>
+
+<h3>参考答案与解析</h3>
+<div class="answers">
+  <div><b>1. B</b>　β受体阻断剂母核为芳氧丙醇胺 ArO–CH₂CH(OH)CH₂–NHR。</div>
+  <div><b>2. B</b>　苯环对位取代决定β₁选择性。</div>
+  <div><b>3. B</b>　4位芳基邻/间位吸电子取代增效，对位取代不利。</div>
+  <div><b>4. C</b>　维拉帕米（苯烷基胺类）对心脏作用强；二氢吡啶类主要扩血管。</div>
+  <div><b>5. B</b>　胺碘酮阻断钾通道延长复极，属Ⅲ类。</div>
+  <div><b>6. B</b>　ACE被抑制后缓激肽降解受阻而蓄积，刺激咳嗽反射。</div>
+  <div><b>7. B</b>　沙坦类多含联苯四氮唑模拟羧基。</div>
+  <div><b>8. B</b>　硝酸甘油首过效应极大，舌下给药避开肝脏首过。</div>
+  <div><b>9. B</b>　强心苷＝甾体核+C17α,β-不饱和内酯环+C3糖。</div>
+  <div><b>10. B</b>　洛伐他汀（及辛伐他汀）为δ-内酯前药，需体内开环活化。</div>
+  <div><b>11. B</b>　阿司匹林不可逆乙酰化COX-1 Ser530，阻断血栓素A₂生成。</div>
+  <div><b>12. A</b>　氯吡格雷为前药，需肝CYP2C19代谢活化为含硫醇活性体。</div>
+  <div><b>13. B</b>　华法林竞争性抑制VKORC1，阻断维生素K依赖凝血因子的γ-羧化激活。</div>
+  <div><b>14. A</b>　硝普钠为NO供体类血管平滑肌松弛药，用于高血压急症。</div>
+  <div><b>15. B</b>　胍乙啶进入交感神经末梢并耗竭囊泡内去甲肾上腺素。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），线段交点为碳。本卡按《药物化学》第9版第六章九节编排；如某节老师没要求或有补充，告诉我增删。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>

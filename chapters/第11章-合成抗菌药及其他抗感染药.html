@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>第十一章 合成抗菌药及其他抗感染药 · 药物化学复习卡</title>
+<style>
+  :root{
+    --core-bg:#fdecec; --core-tx:#b3261e;
+    --key-bg:#fff3da;  --key-tx:#9a6700;
+    --info-bg:#e8f1fd; --info-tx:#1456a0;
+    --ink:#1f2630; --muted:#5b6470; --line:#e6e9ef; --paper:#fff;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{margin:0;background:#eef1f6;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;line-height:1.75;}
+  .sheet{max-width:920px;margin:0 auto;background:var(--paper);padding:34px 40px 70px;
+    box-shadow:0 2px 24px rgba(0,0,0,.06);}
+  h1{font-size:27px;margin:0 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  h2{font-size:21px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink);}
+  h3{font-size:17px;margin:22px 0 6px;color:#2b3a55;}
+  h4{font-size:15px;margin:14px 0 4px;color:#3a4560;}
+  p,li{font-size:15px;}
+  ul{margin:6px 0 6px;padding-left:22px;} li{margin:3px 0;}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:10px;}
+  .legend b{padding:1px 8px;border-radius:5px;}
+  .core{background:var(--core-bg);color:var(--core-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .key{background:var(--key-bg);color:var(--key-tx);padding:0 4px;border-radius:4px;font-weight:600;}
+  .info{background:var(--info-bg);color:var(--info-tx);padding:0 4px;border-radius:4px;}
+  .frame{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;}
+  .frame ol{margin:4px 0;padding-left:20px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0;}
+  .mol{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);}
+  .mol .name{padding:8px 12px 2px;font-weight:600;font-size:15px;}
+  .mol .en{padding:0 12px;color:var(--muted);font-size:12px;}
+  .mol .paper{background:#fff;text-align:center;padding:6px;margin:6px;border:1px solid var(--line);border-radius:8px;}
+  .mol canvas{max-width:100%;height:auto;}
+  .mol .pt{padding:4px 12px 12px;font-size:13px;color:#43505f;}
+  .textonly{border:1px dashed var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:#fafbfd;}
+  .textonly h4{margin:0 0 6px;color:#5b6470;}
+  .box{border:1px solid;border-radius:10px;padding:12px 16px;margin:14px 0;}
+  .box h4{margin:0 0 6px;}
+  .exam{background:#eefaf0;border-color:#bfe6c8;} .exam h4{color:#1c7a37;}
+  .trap{background:#fef4ec;border-color:#f6d3b3;} .trap h4{color:#b5560f;}
+  .hard{background:#f2effb;border-color:#d6cdf0;} .hard h4{color:#5b3fa8;}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-right:6px;vertical-align:1px;}
+  .t-core{background:var(--core-bg);color:var(--core-tx);}
+  .t-key{background:var(--key-bg);color:var(--key-tx);}
+  .t-info{background:var(--info-bg);color:var(--info-tx);}
+  .note{color:var(--muted);font-size:13px;}
+  .quiz{padding-left:24px;} .quiz li{margin:11px 0;font-size:15px;}
+  .quiz .opts{color:#3a4560;font-size:14px;margin-top:2px;}
+  .quiz .opts span{display:inline-block;margin-right:18px;}
+  .answers{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px;}
+  .answers div{margin:5px 0;} .answers b{color:var(--core-tx);}
+  @page{margin:14mm;}
+  @media print{body{background:#fff;} .sheet{box-shadow:none;max-width:100%;padding:0;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<h1>第十一章 · 合成抗菌药及其他抗感染药</h1>
+<div class="sub">《药物化学》第9版 · 复习卡 &nbsp;|&nbsp; Synthetic Antibacterials &amp; Other Anti-infectives</div>
+
+<div class="legend">
+  <span><b class="core">必考核心</b> 母核 / 构效关系 / 代表药 / 代谢</span>
+  <span><b class="key">重点</b> 需掌握的对比与特性</span>
+  <span><b class="info">了解</b> 拓展、机制背景</span>
+</div>
+
+<div class="frame">
+  <b>本章框架</b>（按教材六节）：
+  <ol>
+    <li>第一节 <b>喹诺酮类抗菌药物</b></li>
+    <li>第二节 <b>磺胺类抗菌药及抗菌增效剂</b></li>
+    <li>第三节 <b>抗结核药</b>——合成抗结核药、抗结核抗生素</li>
+    <li>第四节 <b>抗真菌药</b>——抗真菌抗生素、唑类、棒白菌素类、其他</li>
+    <li>第五节 <b>抗病毒药</b>——抑制病毒复制初始期药物、干扰病毒核酸复制药物、抗艾滋病药物、丙肝病毒药物</li>
+    <li>第六节 <b>抗寄生虫药</b>——驱肠虫药、抗血吸虫药、抗疟药</li>
+  </ol>
+  <span class="note">⚠ 本章涉及大量结构复杂的天然/半合成大环及多环肽样化合物（喹诺酮三环结构、利福平等氨基苯并萘醌大环、灰黄霉素/两性霉素B、棒白菌素类、HIV蛋白酶抑制剂/NNRTIs、HCV直接抗病毒药、奎宁、青蒿素等），因无网络核实，<b>本卡延续前几章策略，仅以文字记忆描述其结构特征与构效关系，不强行画出原子级结构式</b>；其余结构相对简单明确的代表药均配有结构式。</span>
+</div>
+
+<!-- ============ 第一节 ============ -->
+<h2>第一节 喹诺酮类抗菌药物</h2>
+<p>共同机制：抑制细菌<b>DNA促旋酶（拓扑异构酶Ⅱ）</b>及<b>拓扑异构酶Ⅳ</b>，阻断DNA复制而杀菌（速效杀菌剂）。喹诺酮母核为4-喹诺酮-3-羧酸（吡酮酸）骨架，<b>[1]位N取代</b>、<b>[3]位羧基+[4]位酮基</b>（与酶结合的药效基团）、<b>[6]位F</b>、<b>[7]位含氮杂环</b>共同构成喹诺酮类的核心构效要素。</p>
+<ul>
+  <li><b>[6]位引入F</b>使第二代"氟喹诺酮"较第一代抗菌活性、组织穿透性大幅提升，是新老喹诺酮分代的关键突破。</li>
+  <li><b>[7]位哌嗪基</b>增强抗革兰阴性菌活性及与DNA促旋酶的结合；<b>[1]位环丙基</b>（环丙沙星）进一步增强抗菌活性及抗假单胞菌作用。</li>
+  <li><b>[3]位羧基、[4]位酮基</b>为与DNA促旋酶结合的必需药效基团，不可被替换；本类药物可与Mg²⁺、Ca²⁺等金属离子螫合，导致与含金属离子制剂同服时吸收下降，并是软骨毒性（儿童慎用）的结构基础。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">氟喹诺酮母核</div><div class="en">骨架</div>
+    <div class="paper"><canvas data-smiles="CCN1C=C(C(=O)O)C(=O)c2cc(F)c(N3CCNCC3)cc21" width="230" height="150"></canvas></div>
+    <div class="pt">[1]位N取代、[3]位羧基、[4]位酮基、[6]位F、[7]位哌嗪</div></div>
+  <div class="mol"><div class="name">诺氟沙星</div><div class="en">Norfloxacin</div>
+    <div class="paper"><canvas data-smiles="CCN1C=C(C(=O)O)C(=O)c2cc(F)c(N3CCNCC3)cc21" width="230" height="150"></canvas></div>
+    <div class="pt">第三代氟喹诺酮代表，[1]位为乙基</div></div>
+  <div class="mol"><div class="name">环丙沙星</div><div class="en">Ciprofloxacin</div>
+    <div class="paper"><canvas data-smiles="C1CC1N2C=C(C(=O)O)C(=O)c3cc(F)c(N4CCNCC4)cc32" width="230" height="150"></canvas></div>
+    <div class="pt">[1]位环丙基取代乙基，活性更强，抗假单胞菌</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">三环氟喹诺酮类（吡啶并苯并噁嗪结构）<span class="tag t-info">结构复杂仅文字记忆</span></h4>
+  <ul>
+    <li>氧氟沙星、左氧氟沙星在[1]位N与[8]位之间额外缩合形成第三个含氧杂环（吡啶并苯并噁嗪三环结构），因融合环立体构型复杂未单独画出结构式；左氧氟沙星为氧氟沙星的活性S(-)异构体单方，活性约为氧氟沙星的2倍，不良反应相对更少，是其重要的"光学异构体拆分提升活性"易考点。</li>
+  </ul>
+</div>
+
+<!-- ============ 第二节 ============ -->
+<h2>第二节 磺胺类抗菌药及抗菌增效剂</h2>
+<p>共同机制：化学结构与对氨基苯甲酸（PABA）相似，竭争性抑制细菌二氢叶酸合成酶，阻断叶酸合成而抑菌（人体可直接利用食物叶酸，故选择性作用于细菌）。</p>
+<ul>
+  <li>母核为对氨基苯磺酰胺，<b>[4]位游离氨基</b>（与PABA结构相似的药效基团，不可被酰化或取代，否则失去抑菌活性，但可作前药）、<b>[1]位磺酰胺基上的N取代基</b>影响抗菌强度、溶解度及体内代谢。</li>
+  <li>磺胺甲噁唑（SMZ）的异噁唑环N取代提高了脂溶性及与血浆蛋白结合率，半衰期适中，是与甲氧苄啶（TMP）复方（复方新诺明）的常用组分。</li>
+  <li>TMP通过抑制细菌<b>二氢叶酸还原酶</b>，作用于叶酸合成的下一步骤，与磺胺类联用产生"序贯抑制"协同杀菌效应，是经典的"磺菌增效"考点。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">磺胺类母核</div><div class="en">骨架</div>
+    <div class="paper"><canvas data-smiles="Nc1ccc(S(=O)(=O)N)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">[4]位游离氨基不可取代，[1]位磺酰胺N可修饰</div></div>
+  <div class="mol"><div class="name">磺胺嘧啶</div><div class="en">Sulfadiazine</div>
+    <div class="paper"><canvas data-smiles="Nc1ccc(S(=O)(=O)Nc2ncccn2)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">嘧啶环取代，曾用于流脑，现少用</div></div>
+  <div class="mol"><div class="name">磺胺甲噁唑（SMZ）</div><div class="en">Sulfamethoxazole</div>
+    <div class="paper"><canvas data-smiles="Cc1cc(NS(=O)(=O)c2ccc(N)cc2)on1" width="230" height="150"></canvas></div>
+    <div class="pt">异噁唑环取代，与TMP复方（复方新诺明）</div></div>
+  <div class="mol"><div class="name">甲氧苄啶（TMP）</div><div class="en">Trimethoprim</div>
+    <div class="paper"><canvas data-smiles="COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC" width="230" height="150"></canvas></div>
+    <div class="pt">二氢叶酸还原酶抑制剂，抗菌增效剂</div></div>
+</div>
+
+<!-- ============ 第三节 ============ -->
+<h2>第三节 抗结核药</h2>
+<h3>一、合成抗结核药</h3>
+<ul>
+  <li><b>异烟肼（雷米封）</b>为吡啶-4-甲酰肼，体内经结核分枝杆菌特有的<b>katG催化的过氧化氢酶激活</b>，生成活性代谢物与NAD⁺形成共价加合物，抑制InhA酶阻断分枝菌酸合成而杀菌——是经典的"前药需细菌自身酶激活"考点；与异烟肼分子中肼基相关的不良反应为肝毒性及周围神经炎（维生素B6拮抗，需同服维生素B6预防）。</li>
+  <li><b>对氨基水杨酸（PAS）</b>结构与PABA相似，通过竭争性干扰叶酸代谢抑制结核菌（机制与磺胺类思路相通），现已少用，主要因消化道不良反应及耐药问题。</li>
+  <li><b>乙胺丁醇</b>通过螫合Mg²⁺抑制阿拉伯糖基转移酶，阻断细胞壁阿拉伯半乳聚糖合成；特征不良反应为剂量相关的视神经炎（视力下降、红绿色盲），用药需定期检查视力。</li>
+  <li><b>吡嗪酰胺</b>为吡嗪-2-甲酰胺，需经结核菌自身的吡嗪酰胺酶水解为活性代谢物吡嗪酸才能起效（与异烟肼同属前药思路），对静止期及酸性环境（如巨噬细胞内）中的结核菌尤为有效，是与异烟肼、利福平联合的一线短程化疗组分。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">异烟肼</div><div class="en">Isoniazid</div>
+    <div class="paper"><canvas data-smiles="NNC(=O)c1ccncc1" width="230" height="150"></canvas></div>
+    <div class="pt">前药需katG酶激活，肝毒性+周围神经炎</div></div>
+  <div class="mol"><div class="name">对氨基水杨酸（PAS）</div><div class="en">Aminosalicylic acid</div>
+    <div class="paper"><canvas data-smiles="Nc1ccc(C(=O)O)c(O)c1" width="230" height="150"></canvas></div>
+    <div class="pt">结构似PABA，竭争干扰叶酸代谢</div></div>
+  <div class="mol"><div class="name">乙胺丁醇</div><div class="en">Ethambutol</div>
+    <div class="paper"><canvas data-smiles="CCC(CO)NCCNC(CC)CO" width="230" height="150"></canvas></div>
+    <div class="pt">螫合Mg²⁺，特征不良反应视神经炎</div></div>
+  <div class="mol"><div class="name">吡嗪酰胺</div><div class="en">Pyrazinamide</div>
+    <div class="paper"><canvas data-smiles="NC(=O)c1cnccn1" width="230" height="150"></canvas></div>
+    <div class="pt">前药需吡嗪酰胺酶激活，对静止期菌有效</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">新型抗结核药：贝达喹啉、德拉马尼<span class="tag t-info">结构复杂仅文字记忆</span></h4>
+  <ul>
+    <li>贝达喹啉为二芳基喹啉类，抑制结核菌ATP合酶；德拉马尼为硝基双氢咪唑噁唑类，抑制分枝菌酸合成；均用于耐多药结核病，结构含多环及复杂立体中心，未画出结构式。</li>
+  </ul>
+</div>
+
+<h3>二、抗结核抗生素</h3>
+<div class="textonly">
+  <h4 class="t-info">利福平<span class="tag t-info">结构复杂仅文字记忆</span></h4>
+  <ul>
+    <li>利福平为氨基苯并萘醌大环内酰胺（ansamycin安沙霉素）结构，通过结合细菌<b>DNA依赖性RNA多聚酶β亚基</b>抑制RNA合成而杀菌，是抗结核一线联合用药核心组分之一；特征性不良反应为体液（尿、汗、泪）橙红色染色及肝毒性，是肝药酶（CYP3A4）强诱导剂，与多种药物（如华法林、口服避孕药）存在显著相互作用——结构复杂的大环内酰胺骨架未画出。</li>
+  </ul>
+</div>
+
+<!-- ============ 第四节 ============ -->
+<h2>第四节 抗真菌药</h2>
+<div class="textonly">
+  <h4 class="t-info">抗真菌抗生素：灰黄霉素、两性霉素B<span class="tag t-info">结构复杂仅文字记忆</span></h4>
+  <ul>
+    <li>灰黄霉素为螺环苯并呋喃酮类，干扰真菌纺锤体微管功能；两性霉素B为多烯大环内酯，与真菌细胞膜麦角固醇结合形成离子通道致膜通透性破坏（杀菌），肾毒性显著，二者结构均为多环/多烯复杂体系，未画出结构式。</li>
+  </ul>
+</div>
+
+<h3>唑类抗真菌药</h3>
+<ul>
+  <li>母核为唑环（咪唑/三氮唑），通过<b>唑环N原子与真菌细胞色素P450 14α-脱甲基酶（CYP51）血红素铁配位结合</b>，阻断14α-脱甲基化反应而抑制麦角固醇合成（抑菌/杀菌）。</li>
+  <li>咪唑类（酮康唑、咪康唑、益康唑）咪唑环上的N原子与CYP450血红素铁结合，因对人体CYP450选择性较低，全身毒性（肝毒性、内分泌干扰）较明显，目前以局部外用为主。</li>
+  <li>三氮唑类（氟康唑、伊曲康唑、伏立康唑、泊沙康唑）在唑环上多一个N原子，对真菌CYP450选择性显著提高于人体CYP450，全身毒性降低，可口服/静脉全身用药；氟康唑水溶性好、可透过血脑屏障，是隐球菌脑膜炎的常用/首选药物之一。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">酮康唑</div><div class="en">Ketoconazole</div>
+    <div class="paper"><canvas data-smiles="CC(=O)N1CCN(c2ccc(OCC3COC(Cn4ccnc4)(c5ccc(Cl)cc5Cl)O3)cc2)CC1" width="230" height="150"></canvas></div>
+    <div class="pt">咪唑类，全身毒性较明显，现以外用为主</div></div>
+  <div class="mol"><div class="name">氟康唑</div><div class="en">Fluconazole</div>
+    <div class="paper"><canvas data-smiles="OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F" width="230" height="150"></canvas></div>
+    <div class="pt">三氮唑类，水溶性好，可透血脑屏障</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">伊曲康唑、伏立康唑、泊沙康唑<span class="tag t-info">结构复杂仅文字记忆</span></h4>
+  <ul>
+    <li>三者侧链/三环结构较复杂多变，伊曲康唑抗菌谱较氟康唑更广（覆盖部分霉菌），伏立康唑、泊沙康唑对侵袭性曲霉菌活性突出，结构未画出。</li>
+  </ul>
+</div>
+
+<h3>棒白菌素类抗真菌药</h3>
+<div class="textonly">
+  <h4 class="t-info">卡泊芬净<span class="tag t-info">结构复杂仅文字记忆</span></h4>
+  <ul>
+    <li>卡泊芬净为环状脂肽（echinocandin棒白菌素类）结构，抑制真菌细胞壁特有的<b>1,3-β-D-葡聚糖合酶</b>，因人体细胞无细胞壁、选择性高、不良反应少，是侵袭性念珠菌/曲霉菌感染重要用药，结构为复杂环肽未画出。</li>
+  </ul>
+</div>
+
+<h3>其他抗真菌药：丙烯胺类</h3>
+<div class="grid">
+  <div class="mol"><div class="name">特比萘芬</div><div class="en">Terbinafine</div>
+    <div class="paper"><canvas data-smiles="CC(C)(C)C#CC=CCN(C)Cc1cccc2ccccc12" width="230" height="150"></canvas></div>
+    <div class="pt">丙烯胺类，抑制角鲨烯环氧化酶，用于皮肤癣菌</div></div>
+</div>
+
+<!-- ============ 第五节 ============ -->
+<h2>第五节 抗病毒药</h2>
+<h3>一、抑制病毒复制初始期的药物</h3>
+<ul>
+  <li>金刚烷胺通过阻断流感病毒M2蛋白离子通道，抑制病毒脱壳，干扰病毒复制初始阶段；其金刚烷骨架同时具多巴胺释放作用，临床也用于轻症帕金森病——是"一药两用"的经典考点。</li>
+  <li>奥司他韦为神经氨酸酶抑制剂，阻断病毒释放期子代病毒颗粒从宿主细胞表面解离，临床为口服前药，经肝脏酯酶水解为活性羧酸代谢物。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">金刚烷胺</div><div class="en">Amantadine</div>
+    <div class="paper"><canvas data-smiles="NC1CC2CC3CC1CC(C2)C3" width="230" height="150"></canvas></div>
+    <div class="pt">阻断流感病毒M2离子通道，兼用于帕金森病</div></div>
+  <div class="mol"><div class="name">奥司他韦</div><div class="en">Oseltamivir</div>
+    <div class="paper"><canvas data-smiles="CCC(CC)OC1C=C(C(=O)OCC)CC(N)C1NC(C)=O" width="230" height="150"></canvas></div>
+    <div class="pt">神经氨酸酶抑制剂前药，肝酯酶水解激活</div></div>
+</div>
+
+<h3>二、干扰病毒核酸复制的药物</h3>
+<ul>
+  <li>阿昔洛韦为无环鸟苷类似物，选择性优势在于：<b>单磷酸化第一步主要依赖HSV/VZV病毒自身编码的胸苷激酶完成</b>（细胞胸苷激酶效率极低），因此优先在感染细胞内被活化、磷酸化为三磷酸酯后竭争性抑制病毒DNA多聚酶并造成链终止（因无3'-OH，无法继续延伸），对未感染细胞毒性很低——这种"病毒选择性激活"机制是无环苷类抗病毒药的共同设计核心。</li>
+  <li>更昔洛韦在阿昔洛韦侧链多一羟甲基，对巨细胞病毒（CMV）活性显著提高，是CMV视网膜炎/肺炎的首选治疗药物；伐昔洛韦为阿昔洛韦的L-丙氨酸酯前药，口服吸收大幅提高（可达55%，阿昔洛韦仅15-20%），体内迅速水解为阿昔洛韦发挥作用。</li>
+  <li>利巴韦林为合成核苷类广谱抗病毒药，机制复杂（涉及抑制肌苷单磷酸脱氢酶及干扰病毒mRNA加帽），曾与干扰素联用治疗丙肝（现已被直接抗病毒药取代），仍用于呼吸道合胞病毒等感染。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">无环核苷母核</div><div class="en">骨架</div>
+    <div class="paper"><canvas data-smiles="Nc1nc2c(ncn2COCCO)c(=O)[nH]1" width="230" height="150"></canvas></div>
+    <div class="pt">嘌呤碱基+开链醇代替环状核糖</div></div>
+  <div class="mol"><div class="name">阿昔洛韦</div><div class="en">Aciclovir</div>
+    <div class="paper"><canvas data-smiles="Nc1nc2c(ncn2COCCO)c(=O)[nH]1" width="230" height="150"></canvas></div>
+    <div class="pt">需病毒胸苷激酶激活，选择性抑制病毒DNA多聚酶</div></div>
+  <div class="mol"><div class="name">更昔洛韦</div><div class="en">Ganciclovir</div>
+    <div class="paper"><canvas data-smiles="Nc1nc2c(ncn2COC(CO)CO)c(=O)[nH]1" width="230" height="150"></canvas></div>
+    <div class="pt">多一羟甲基，对CMV活性显著提高</div></div>
+  <div class="mol"><div class="name">伐昔洛韦</div><div class="en">Valaciclovir</div>
+    <div class="paper"><canvas data-smiles="CC(N)C(=O)OCCOCn1cnc2c1nc(N)[nH]c2=O" width="230" height="150"></canvas></div>
+    <div class="pt">阿昔洛韦的L-丙氨酸酯前药，口服吸收大幅提高</div></div>
+  <div class="mol"><div class="name">利巴韦林</div><div class="en">Ribavirin</div>
+    <div class="paper"><canvas data-smiles="NC(=O)c1ncn(n1)C2OC(CO)C(O)C2O" width="230" height="150"></canvas></div>
+    <div class="pt">三氮唑核苷，广谱，机制复杂</div></div>
+</div>
+
+<h3>三、抗艾滋病药物</h3>
+<ul>
+  <li>核苷类反转录酶抑制剂（NRTIs）共同机制：经细胞激酶磷酸化为三磷酸酯后，竭争性抑制HIV<b>反转录酶</b>并因2',3'位无羟基造成DNA链终止；齐多夫定（AZT）[3']位为叠氮基，拉米夫定（3TC）以硫原子替代呋喃环氧原子（噁硫戊烷环），司他夫定（d4T）[2',3']间为双键，三者均属此类经典结构改造思路。</li>
+  <li>临床采用多种机制药物联合的"高效抗反转录病毒治疗"（HAART），是降低耐药、提高疗效的核心策略——NRTIs常与非核苷类反转录酶抑制剂（NNRTIs）、蛋白酶抑制剂（PIs）或整合酶抑制剂联用。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">齐多夫定（AZT）</div><div class="en">Zidovudine</div>
+    <div class="paper"><canvas data-smiles="Cc1cn(C2CC(N=[N+]=[N-])C(CO)O2)c(=O)[nH]c1=O" width="230" height="150"></canvas></div>
+    <div class="pt">[3']叠氮基，最早上市的抗HIV药</div></div>
+  <div class="mol"><div class="name">拉米夫定（3TC）</div><div class="en">Lamivudine</div>
+    <div class="paper"><canvas data-smiles="Nc1ccn(C2CSC(CO)O2)c(=O)n1" width="230" height="150"></canvas></div>
+    <div class="pt">噁硫戊烷环（S代替呋喃环O），同时抗乙肝病毒</div></div>
+  <div class="mol"><div class="name">司他夫定（d4T）</div><div class="en">Stavudine</div>
+    <div class="paper"><canvas data-smiles="Cc1cn(C2C=CC(CO)O2)c(=O)[nH]c1=O" width="230" height="150"></canvas></div>
+    <div class="pt">[2',3']间双键代替羟基，链终止机制相同</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">非核苷类反转录酶抑制剂、蛋白酶抑制剂、融合抑制剂、整合酶抑制剂、CCR5拮抗剂<span class="tag t-info">结构复杂仅文字记忆</span></h4>
+  <ul>
+    <li>NNRTIs（如奈韦拉平、依非韦伦）非竭争性结合反转录酶变构口袋；蛋白酶抑制剂（如洛匹那韦、利托那韦）多为肽样化合物，模拟HIV gag-pol前体蛋白裂解位点的过渡态；融合抑制剂（恩夫韦肽）为36个氨基酸的合成肽；整合酶抑制剂（拉替拉韦、多替拉韦）含金属螫合药效基团；CCR5拮抗剂（马拉韦罗）阻断病毒进入辅助受体——以上各类结构复杂（多肽/多环/螫合基团），均仅文字记忆机制，未画出结构式。</li>
+  </ul>
+</div>
+
+<h3>四、抗丙型肝炎病毒药物</h3>
+<div class="textonly">
+  <h4 class="t-info">直接抗病毒药（DAAs）<span class="tag t-info">结构复杂仅文字记忆</span></h4>
+  <ul>
+    <li>现代丙肝治疗以"直接抗病毒药"（DAAs）联合方案（无干扰素）为主，按靶点分三类：NS3/4A蛋白酶抑制剂（如格拉瑞韦）、NS5B聚合酶抑制剂（如索磷布韦，核苷类前药）、NS5A复制复合体抑制剂（如雷迪帕韦），多为结构复杂的肽样/多环化合物，未画出结构式；联合方案（如索磷布韦/雷迪帕韦）治愈率可达95%以上，是肝病治疗的里程碑进展。</li>
+  </ul>
+</div>
+
+<!-- ============ 第六节 ============ -->
+<h2>第六节 抗寄生虫药</h2>
+<h3>一、驱肠虫药：苯并咪唑类</h3>
+<ul>
+  <li>母核为苯并咪唑-2-氨基甲酸酯，通过选择性结合线虫体内<b>β-微管蛋白</b>、阻断微管聚合，干扰虫体细胞骨架及葡萄糖摄取而杀虫；对人体微管蛋白亲和力远低于虫体，选择性较好。</li>
+  <li>阿苯达唑[5]位丙硫基侧链增强广谱驱虫活性（蛔虫、钩虫、蛲虫、绦虫、囊虫均有效）；甲苯达唑[5]位苯甲酰基取代，水溶性差、口服吸收少，肠道局部浓度高，适用于肠道寄生虫感染。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">苯并咪唑母核</div><div class="en">骨架</div>
+    <div class="paper"><canvas data-smiles="COC(=O)Nc1nc2ccccc2[nH]1" width="230" height="150"></canvas></div>
+    <div class="pt">2-氨基甲酸酯为药效基团，结合β-微管蛋白</div></div>
+  <div class="mol"><div class="name">阿苯达唑</div><div class="en">Albendazole</div>
+    <div class="paper"><canvas data-smiles="CCCSc1ccc2nc(NC(=O)OC)[nH]c2c1" width="230" height="150"></canvas></div>
+    <div class="pt">丙硫基侧链，广谱驱虫（含囊虫病）</div></div>
+  <div class="mol"><div class="name">甲苯达唑</div><div class="en">Mebendazole</div>
+    <div class="paper"><canvas data-smiles="COC(=O)Nc1nc2cc(C(=O)c3ccccc3)ccc2[nH]1" width="230" height="150"></canvas></div>
+    <div class="pt">苯甲酰基取代，口服吸收少，肠道局部高浓度</div></div>
+</div>
+
+<h3>二、抗血吸虫药</h3>
+<ul>
+  <li>吡喹酮为吡嗪异喹啉酮类，通过提高血吸虫体被Ca²⁺通透性、致虫体肌肉持续挛缩麻痹及体表损伤，暴露虫体抗原而被宿主免疫系统清除，对各期血吸虫均有效，是目前血吸虫病治疗的首选/几乎唯一临床用药。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">吡喹酮</div><div class="en">Praziquantel</div>
+    <div class="paper"><canvas data-smiles="O=C1N2CCc3ccccc3C2CN1C(=O)C1CCCCC1" width="230" height="150"></canvas></div>
+    <div class="pt">吡嗪异喹啉酮类，致虫体肌肉挛缩麻痹</div></div>
+</div>
+
+<h3>三、抗疟药：喹啉类</h3>
+<ul>
+  <li>氯喹为4-氨基喹啉类代表，与疟原虫食物泡内血红素结合，阻止其解毒聚合为无毒疟色素，使游离血红素蓄积产生细胞毒性而杀虫，对红细胞内期疟原虫（裂殖体）杀灭作用强、起效快，但因疟原虫食物泡膜药物外排泵介导的耐药已在全球广泛流行；不良反应包括视网膜病变（长期大剂量）及心脏传导阻滞。</li>
+  <li>伯氨喹为8-氨基喹啉类，对肝细胞内迟发型子孢子/休眠体（间日疟/卵形疟）有独特的根治作用（其他抗疟药对此无效），是疟疾"根治"复发的关键药物；但可致G6PD缺乏症患者发生急性溶血性贫血——经典的药物基因组学/个体化用药考点。</li>
+  <li>乙胺嘧啶为二氨基嘧啶类，竭争性抑制疟原虫<b>二氢叶酸还原酶</b>（机制与TMP类似），起效慢，主要用于疟疾病因性预防及与磺胺类联合治疗耐药虫株。</li>
+  <li>奎宁（金鸡纳树提取的喹啉甲醇类生物碱）及青蒿素（倍半萜内酯类，含独特的过氧桥结构，是疟原虫体内血红素铁活化产生自由基杀虫的关键基团）因结构复杂（多环/过氧桥/多立体中心）未单独画出结构式，仅文字记忆其机制与历史地位。</li>
+</ul>
+<div class="grid">
+  <div class="mol"><div class="name">喹啉类母核</div><div class="en">骨架</div>
+    <div class="paper"><canvas data-smiles="CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12" width="230" height="150"></canvas></div>
+    <div class="pt">4-氨基喹啉母核，与血红素结合阻止解毒</div></div>
+  <div class="mol"><div class="name">氯喹</div><div class="en">Chloroquine</div>
+    <div class="paper"><canvas data-smiles="CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12" width="230" height="150"></canvas></div>
+    <div class="pt">4-氨基喹啉类，对红内期疟原虫杀灭快，耐药广泛</div></div>
+  <div class="mol"><div class="name">伯氨喹</div><div class="en">Primaquine</div>
+    <div class="paper"><canvas data-smiles="COc1ccc2nccc(NC(C)CCCN)c2c1" width="230" height="150"></canvas></div>
+    <div class="pt">8-氨基喹啉类，根治肝内期，可致G6PD缺乏者溶血</div></div>
+  <div class="mol"><div class="name">乙胺嘧啶</div><div class="en">Pyrimethamine</div>
+    <div class="paper"><canvas data-smiles="CCc1nc(N)nc(N)c1-c1ccc(Cl)cc1" width="230" height="150"></canvas></div>
+    <div class="pt">二氢叶酸还原酶抑制剂，用于病因性预防</div></div>
+</div>
+<div class="textonly">
+  <h4 class="t-info">奎宁、青蒿素<span class="tag t-info">结构复杂仅文字记忆</span></h4>
+  <ul>
+    <li>奎宁为喹啉甲醇类天然生物碱，曾是抗疟首选；青蒿素含独特过氧桥结构，被血红素铁活化产生自由基杀灭疟原虫，是中国原创的重大抗疟药物发现（2015年诺贝尔生理学或医学奖），现代联合疗法（ACT，青蒿素类联合疗法）是WHO推荐的一线抗疟方案；两者结构均较复杂，未画出结构式。</li>
+  </ul>
+</div>
+
+<!-- ============ 易考点/易错点/难点 ============ -->
+<div class="box exam">
+  <h4>📌 易考点</h4>
+  <ul>
+    <li>氟喹诺酮类[6]位F、[7]位哌嗪基、[1]位环丙基（环丙沙星）与抗菌活性增强的对应关系；[3]位羧基+[4]位酮基为不可替换的药效基团。</li>
+    <li>磺胺类[4]位游离氨基为活性必需基团（不可酰化/取代），TMP与磺胺类"序贯抑制"叶酸合成两个不同步骤的协同杀菌机制。</li>
+    <li>异烟肼、吡嗪酰胺均需细菌自身特异酶激活的"前药"机制；乙胺丁醇螫合Mg²⁺抑制阿拉伯糖基转移酶及其特征性视神经炎。</li>
+    <li>唑类抗真菌药咪唑类vs三氮唑类对人体/真菌CYP450选择性差异，决定了外用vs全身用药的临床定位。</li>
+    <li>阿昔洛韦"病毒胸苷激酶选择性激活"机制是无环核苷类抗病毒药的设计核心；NRTIs共同的2',3'-脱氧/无羟基链终止机制。</li>
+    <li>氯喹（红内期杀灭）vs伯氨喹（肝内期根治）vs乙胺嘧啶（病因性预防+叶酸还原酶抑制）三种喹啉/嘧啶类抗疟药的不同作用环节。</li>
+  </ul>
+</div>
+
+<div class="box trap">
+  <h4>⚠ 易错点</h4>
+  <ul>
+    <li>磺胺类与TMP机制不同：磺胺类抑制二氢叶酸合成酶（叶酸合成上游），TMP抑制二氢叶酸还原酶（叶酸合成下游），二者是"序贯"而非"相同"靶点，不要混为一谈。</li>
+    <li>异烟肼的肝毒性/周围神经炎机制与维生素B6拮抗相关，而非直接肝细胞毒性，需鉴别记忆，不要与利福平的肝毒性机制（CYP酶诱导相关）混淆。</li>
+    <li>氯喹与伯氨喹均为氨基喹啉类，但氯喹为4-氨基喹啉（作用红内期），伯氨喹为8-氨基喹啉（作用肝内期），氨基位置与作用环节须对应记忆，不可混淆。</li>
+    <li>核苷类（NRTIs）与非核苷类（NNRTIs）反转录酶抑制剂作用机制本质不同：前者需磷酸化后竭争性底物类似物造成链终止，后者直接变构结合酶蛋白，非竭争性、无需磷酸化激活。</li>
+  </ul>
+</div>
+
+<div class="box hard">
+  <h4>🧠 难点解析</h4>
+  <p>本章贯穿的核心方法论是"选择性毒性"（selective toxicity）：喹诺酮类利用细菌DNA促旋酶/拓扑异构酶Ⅳ与人体拓扑异构酶结构差异；磺胺类/TMP/乙胺嘧啶均竭争性抑制叶酸合成通路中人体不具备或结构不同的细菌/疟原虫特有酶（PABA竭争、二氢叶酸还原酶）；唑类抗真菌药利用真菌CYP51与人体CYP450结构差异（三氮唑类选择性显著优于咪唑类）；阿昔洛韦/更昔洛韦利用病毒特异性激酶（胸苷激酶）优先磷酸化激活——这些都是"利用病原体与宿主生化通路或酶结构差异实现选择性毒性"思路的不同体现，可与第十章抗生素的细胞壁/核糖体选择性毒性思路相呼应，形成贯穿全书抗感染药物设计的统一框架。</p>
+  <p>另一组难点是"前药需特异性激活"的多重变体：异烟肼/吡嗪酰胺需结核菌自身特异酶（katG/吡嗪酰胺酶）激活；伐昔洛韦/奥司他韦需人体酯酶水解为活性形式（提高口服吸收的"经典前药"思路，与第七章质子泵抑制剂前药思路不同，是"提高生物利用度"而非"靶向激活"）；NRTIs需细胞激酶磷酸化为三磷酸酯才能竭争底物——三类前药激活机制的"激活场所"和"激活目的"各不相同（细菌特异酶杀菌 vs 提高吸收 vs 转化为竭争性底物），是本章最容易混淆但也最具命题价值的比较点。</p>
+</div>
+
+<!-- ============ 自测题 ============ -->
+<h2>自测题（19题）</h2>
+<p class="note">说明：先独立答题再看答案。</p>
+<ol class="quiz">
+  <li>氟喹诺酮类[6]位引入F的主要意义是：
+    <div class="opts"><span>A. 增加溶解度</span><span>B. 大幅提升抗菌活性及组织穿透性</span><span>C. 降低毒性</span><span>D. 增强金属螫合</span></div></li>
+  <li>喹诺酮类抗菌的不可替换药效基团是：
+    <div class="opts"><span>A. [1]位N取代基</span><span>B. [7]位哌嗪基</span><span>C. [3]位羧基+[4]位酮基</span><span>D. [6]位F</span></div></li>
+  <li>磺胺类抗菌的活性必需基团是：
+    <div class="opts"><span>A. [1]位磺酰胺N取代基</span><span>B. [4]位游离氨基</span><span>C. 苯环</span><span>D. 异噁唑环</span></div></li>
+  <li>甲氧苄啶（TMP）的作用靶点是：
+    <div class="opts"><span>A. 二氢叶酸合成酶</span><span>B. 二氢叶酸还原酶</span><span>C. DNA促旋酶</span><span>D. 核糖体30S亚基</span></div></li>
+  <li>异烟肼发挥抗结核活性需要：
+    <div class="opts"><span>A. 人体肝酶代谢激活</span><span>B. 结核菌katG酶激活为活性代谢物</span><span>C. 不需要任何激活，直接起效</span><span>D. 胃酸激活</span></div></li>
+  <li>乙胺丁醇的作用机制是：
+    <div class="opts"><span>A. 抑制DNA促旋酶</span><span>B. 螫合Mg²⁺抑制阿拉伯糖基转移酶</span><span>C. 抑制蛋白质合成</span><span>D. 抑制RNA多聚酶</span></div></li>
+  <li>三氮唑类（如氟康唑）较咪唑类抗真菌药的主要优势是：
+    <div class="opts"><span>A. 抗菌谱更广</span><span>B. 对真菌CYP450选择性更高、全身毒性更低</span><span>C. 价格更低</span><span>D. 起效更快</span></div></li>
+  <li>特比萘芬的作用机制是：
+    <div class="opts"><span>A. 抑制14α-脱甲基酶</span><span>B. 抑制角鲨烯环氧化酶</span><span>C. 结合细胞膜麦角固醇</span><span>D. 抑制葡聚糖合酶</span></div></li>
+  <li>阿昔洛韦选择性抑制病毒而对人体细胞毒性低的关键在于：
+    <div class="opts"><span>A. 优先被病毒胸苷激酶磷酸化激活</span><span>B. 直接抑制人体DNA多聚酶</span><span>C. 不需要磷酸化</span><span>D. 与人体细胞膜结合更强</span></div></li>
+  <li>更昔洛韦相对阿昔洛韦的结构改造及意义是：
+    <div class="opts"><span>A. 去除羟基，降低毒性</span><span>B. 多一羟甲基，对CMV活性显著提高</span><span>C. 引入叠氮基</span><span>D. 成酯前药提高吸收</span></div></li>
+  <li>伐昔洛韦相对阿昔洛韦的改造目的是：
+    <div class="opts"><span>A. 提高口服生物利用度（酯前药）</span><span>B. 提高抗CMV活性</span><span>C. 降低耐药</span><span>D. 延长半衰期至一周一次</span></div></li>
+  <li>核苷类反转录酶抑制剂（NRTIs）造成DNA链终止的结构基础是：
+    <div class="opts"><span>A. 2',3'位无羟基</span><span>B. 含叠氮基</span><span>C. 嘌呤碱基修饰</span><span>D. 五元环变六元环</span></div></li>
+  <li>拉米夫定（3TC）的结构特点是：
+    <div class="opts"><span>A. 噁硫戊烷环（S代替呋喃环O）</span><span>B. 2',3'间双键</span><span>C. 3'叠氮基</span><span>D. 无环核苷骨架</span></div></li>
+  <li>非核苷类反转录酶抑制剂（NNRTIs）与核苷类（NRTIs）的根本机制区别是：
+    <div class="opts"><span>A. NNRTIs需磷酸化激活，NRTIs不需要</span><span>B. NNRTIs非竭争性变构结合酶，NRTIs需磷酸化后竭争底物造成链终止</span><span>C. 两者机制完全相同</span><span>D. NNRTIs抑制蛋白酶</span></div></li>
+  <li>苯并咪唑类驱肠虫药的作用靶点是：
+    <div class="opts"><span>A. 神经氨酸酶</span><span>B. β-微管蛋白</span><span>C. DNA促旋酶</span><span>D. 二氢叶酸还原酶</span></div></li>
+  <li>吡喹酮治疗血吸虫病的机制是：
+    <div class="opts"><span>A. 抑制蛋白质合成</span><span>B. 提高虫体Ca²⁺通透性致肌肉挛缩麻痹</span><span>C. 抑制DNA复制</span><span>D. 阻断微管聚合</span></div></li>
+  <li>氯喹的作用环节及机制是：
+    <div class="opts"><span>A. 肝内期子孢子，抑制叶酸合成</span><span>B. 红细胞内期裂殖体，阻止血红素解毒聚合</span><span>C. 蚊体内期，阻断传播</span><span>D. 病因性预防，抑制二氢叶酸还原酶</span></div></li>
+  <li>伯氨喹的独特临床价值及风险分别是：
+    <div class="opts"><span>A. 根治肝内期休眠体；可致G6PD缺乏者溶血</span><span>B. 杀灭红内期裂殖体；肝毒性</span><span>C. 预防性用药；心脏毒性</span><span>D. 退热作用；皮疹</span></div></li>
+  <li>乙胺嘧啶抗疟的作用靶点与下列哪个药物相同（机制类似）：
+    <div class="opts"><span>A. 甲氧苄啶（TMP）</span><span>B. 异烟肼</span><span>C. 氯喹</span><span>D. 阿昔洛韦</span></div></li>
+</ol>
+
+<h2>参考答案与解析</h2>
+<div class="answers">
+  <div><b>1. B</b>　[6]位F是氟喹诺酮分代的关键结构突破，大幅提升活性及组织穿透性。</div>
+  <div><b>2. C</b>　[3]位羧基+[4]位酮基是与DNA促旋酶结合的必需药效基团，不可替换。</div>
+  <div><b>3. B</b>　[4]位游离氨基与PABA结构相似，是抑制二氢叶酸合成酶的必需活性基团。</div>
+  <div><b>4. B</b>　TMP抑制二氢叶酸还原酶，与磺胺类（抑制合成酶）序贯抑制叶酸合成。</div>
+  <div><b>5. B</b>　异烟肼为前药，需结核菌katG催化的过氧化氢酶激活生成活性代谢物。</div>
+  <div><b>6. B</b>　乙胺丁醇螫合Mg²⁺，抑制阿拉伯糖基转移酶阻断细胞壁阿拉伯半乳聚糖合成。</div>
+  <div><b>7. B</b>　三氮唑类对真菌CYP450选择性显著优于人体CYP450，全身毒性更低。</div>
+  <div><b>8. B</b>　特比萘芬为丙烯胺类，抑制角鲨烯环氧化酶。</div>
+  <div><b>9. A</b>　阿昔洛韦优先被病毒（HSV/VZV）胸苷激酶磷酸化激活，对未感染细胞毒性低。</div>
+  <div><b>10. B</b>　更昔洛韦侧链多一羟甲基，对CMV活性显著提高。</div>
+  <div><b>11. A</b>　伐昔洛韦为L-丙氨酸酯前药，提高口服生物利用度。</div>
+  <div><b>12. A</b>　NRTIs共同的2',3'位无羟基结构造成DNA链延伸终止。</div>
+  <div><b>13. A</b>　拉米夫定为噁硫戊烷环（S替代呋喃环氧原子）。</div>
+  <div><b>14. B</b>　NNRTIs非竭争性变构结合反转录酶，不需磷酸化激活；NRTIs需磷酸化后竭争底物。</div>
+  <div><b>15. B</b>　苯并咪唑类结合线虫β-微管蛋白，阻断微管聚合。</div>
+  <div><b>16. B</b>　吡喹酮提高虫体Ca²⁺通透性，致肌肉持续挛缩麻痹。</div>
+  <div><b>17. B</b>　氯喹作用于红细胞内期裂殖体，阻止血红素解毒聚合产生细胞毒性。</div>
+  <div><b>18. A</b>　伯氨喹独特根治肝内期休眠体，但可致G6PD缺乏症患者急性溶血。</div>
+  <div><b>19. A</b>　乙胺嘧啶与TMP均竭争性抑制二氢叶酸还原酶，机制相同（作用物种不同）。</div>
+</div>
+
+<p class="note" style="margin-top:26px">说明：结构式按惯例着色——红=O，蓝=N，黄=S，绿=卤素（Cl/F），线段交点为碳。本卡按《药物化学》第9版第十一章六节编排，部分结构复杂的天然/半合成大环、多环及肽样化合物（喹诺酮三环结构、利福平、灰黄霉素/两性霉素B、棒白菌素类、HIV蛋白酶抑制剂/NNRTIs/融合抑制剂/整合酶抑制剂/CCR5拮抗剂、HCV直接抗病毒药、奎宁、青蒿素等）因无网络核实未画出具体结构式，重点记忆其机制、构效关系与临床定位即可。</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2/dist/smiles-drawer.min.js"></script>
+<script>
+(function(){
+  function render(){
+    if(!window.SmilesDrawer){ setTimeout(render,150); return; }
+    var opts={width:230,height:150,padding:12,bondThickness:1.1,terminalCarbons:false};
+    var drawer=new SmilesDrawer.Drawer(opts);
+    document.querySelectorAll('canvas[data-smiles]').forEach(function(cv){
+      var smi=cv.getAttribute('data-smiles');
+      try{
+        SmilesDrawer.parse(smi,function(tree){ drawer.draw(tree,cv,'light',false); },
+        function(err){ console.error('parse fail:',smi,err); });
+      }catch(e){ console.error(e); }
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>
