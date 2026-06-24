@@ -74,7 +74,7 @@
   <div id="app"></div>
 </div>
 
-<script async src="./lib/rdkit/RDKit_minimal.js"></script>
+<script src="./lib/smiles-drawer/smiles-drawer.min.js"></script>
 <script>
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
@@ -1098,13 +1098,17 @@ const CHAPTERS=[
 let state={ch:null,d:null,c:null,drug:null};
 const $=id=>document.getElementById(id);
 
+function stripMapNums(smi){
+  return smi.replace(/\[([A-Z][a-z]?|[a-z])H?(@{0,2})(:(\d+))?\]/g, function(_,atom,chiral){ return atom; })
+            .replace(/([A-Za-z]):\d+/g,'$1');
+}
 function drawMolInto(div,smi,w,h){
-  if(!window.RDKit){ div.innerHTML='<span class="hint">加载渲染引擎…</span>'; setTimeout(function(){drawMolInto(div,smi,w,h);},250); return; }
-  try{
-    var m=window.RDKit.get_mol(smi);
-    div.innerHTML=m.get_svg_with_highlights(JSON.stringify({width:w,height:h,kekulize:true}));
-    m.delete();
-  }catch(e){ div.innerHTML='<span class="err">结构渲染失败</span>'; console.error("draw fail:",smi,e); }
+  var cv=document.createElement('canvas');
+  cv.width=w; cv.height=h; cv.style.maxWidth='100%';
+  div.innerHTML=''; div.appendChild(cv);
+  var drawer=new SmilesDrawer.Drawer({width:w,height:h,bondThickness:1.4,fontSizeLarge:5,shortBondLength:0.85});
+  SmilesDrawer.parse(stripMapNums(smi),function(tree){ drawer.draw(tree,cv,'light',false); },
+    function(err){ div.innerHTML='<span class="err">结构渲染失败</span>'; console.error('draw fail:',smi,err); });
 }
 
 function renderCrumb(){
@@ -1173,18 +1177,7 @@ function fromHash(){
 window.addEventListener('hashchange',fromHash);
 window.CHAPTERS=CHAPTERS; window.DATA=DATA;
 
-// 界面立即渲染，与 RDKit 加载完全解耦（RDKit 脚本 async，慢也不挡界面）
 fromHash();
-(function initRD(tries){
-  if(window.initRDKitModule){
-    window.initRDKitModule().then(function(rk){ window.RDKit=rk; })
-      .catch(function(e){ console.error('RDKit init fail',e); });
-  } else if((tries||0)<150){
-    setTimeout(function(){ initRD((tries||0)+1); },200);
-  } else {
-    console.error('RDKit 脚本超时未加载（可能无网络）。界面与考点正常，结构式暂不可用。');
-  }
-})(0);
 </script>
 </body>
 </html>

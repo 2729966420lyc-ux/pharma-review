@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'pharma-review-v1';
+const CACHE_VERSION = 'pharma-review-v2';
 
 const PRECACHE_URLS = [
   './',
@@ -10,8 +10,7 @@ const PRECACHE_URLS = [
   './icon-192.png',
   './icon-512.png',
   './第04章-中枢神经-交互复习.html',
-  './lib/rdkit/RDKit_minimal.js',
-  './lib/rdkit/RDKit_minimal.wasm',
+  './lib/smiles-drawer/smiles-drawer.min.js',
   './chapters/第04章-中枢神经系统药物.html',
   './chapters/第04章-中枢神经系统药物.pdf',
   './chapters/第05章-外周神经系统药物.html',
